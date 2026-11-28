@@ -218,5 +218,16 @@
     "headline": "Which CMS or framework powers your main website?",
     "pillar": "engagement",
     "captionHash": "143564380"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": 101,
+    "template": "T06-quote-card",
+    "palette": "electric-indigo",
+    "decoration": "glow-orb",
+    "layoutVariant": 1,
+    "headline": "Code gives you the power to build global solutions from anywhere on Earth.",
+    "pillar": "engagement",
+    "captionHash": "1580113168"
   }
 ]
