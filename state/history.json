@@ -229,5 +229,16 @@
     "headline": "Code gives you the power to build global solutions from anywhere on Earth.",
     "pillar": "engagement",
     "captionHash": "1580113168"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": 2,
+    "template": "T23-pricing-tier",
+    "palette": "mint-fresh",
+    "decoration": "mesh-gradient",
+    "layoutVariant": 2,
+    "headline": "Power Up Your Trading Desk",
+    "pillar": "engagement",
+    "captionHash": "1753605797"
   }
 ]
