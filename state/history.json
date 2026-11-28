@@ -207,5 +207,16 @@
     "headline": "Your Business Needs a Home Online",
     "pillar": "growth",
     "captionHash": "5119696"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": 2,
+    "template": "T10-question-poll",
+    "palette": "coral-pop",
+    "decoration": "dots-grid",
+    "layoutVariant": 2,
+    "headline": "Which CMS or framework powers your main website?",
+    "pillar": "engagement",
+    "captionHash": "143564380"
   }
 ]
