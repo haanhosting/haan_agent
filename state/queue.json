@@ -38,8 +38,12 @@
       "#DigitalPakistan"
     ],
     "altText": "Browser mockup showcasing local SEO benefits for brick-and-mortar stores with verified websites.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-11-30/slot1-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-30/slot1-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -80,8 +84,12 @@
       "#OnlineBusiness"
     ],
     "altText": "Bold editorial statement highlighting the importance of website ownership versus relying on social media algorithms.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-11-30/slot2-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-30/slot2-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -124,8 +132,12 @@
       "#StorageTech"
     ],
     "altText": "Hardware comparison showing PCIe-connected NVMe speeds outperforming legacy SATA SSD drives by over 600%.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-11-30/slot3-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-30/slot3-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -169,8 +181,12 @@
       "#DigitalPakistan"
     ],
     "altText": "Browser mockup showcasing local SEO benefits for brick-and-mortar stores with verified websites.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-11-30/slot4-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-30/slot4-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -248,8 +264,16 @@
       "#RDPGuide"
     ],
     "altText": "3-slide carousel explaining Windows Remote Desktop capabilities for Forex trading, SEO automation, and remote work.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-11-30/slot5-b2-1.jpg",
+      "media/2026-11-30/slot5-b2-2.jpg",
+      "media/2026-11-30/slot5-b2-3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-30/slot5-b2-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-11-30/slot5-b2-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-11-30/slot5-b2-3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
