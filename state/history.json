@@ -240,5 +240,16 @@
     "headline": "Power Up Your Trading Desk",
     "pillar": "engagement",
     "captionHash": "1753605797"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": 1,
+    "template": "T21-steps-timeline",
+    "palette": "sunset-violet",
+    "decoration": "isometric-cube",
+    "layoutVariant": 1,
+    "headline": "Launch a WordPress Site in 4 Steps",
+    "pillar": "tips",
+    "captionHash": "1829855836"
   }
 ]
