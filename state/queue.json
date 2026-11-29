@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-11-29-ai1",
+    "date": "2026-11-29",
+    "slot": 101,
+    "scheduledAt": "2026-11-29T11:39:41Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T20-stat-dashboard",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 2773134518,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "badge": "By the Numbers",
+        "category": "Cloud VPS",
+        "headline": "Port Speed That Keeps Up",
+        "statNumber": "10 Gbps",
+        "statLabel": "Network Port",
+        "items": [
+          "4 CPU Cores",
+          "8 GB RAM",
+          "50 GB NVMe"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Starter Cloud VPS — $11.99/mo 🚀\n\n✅ 4 Cores CPU\n✅ 8 GB RAM\n✅ 50 GB NVMe\n✅ 10 Gbps port\n\n👉 Deploy your VPS at haanhosting.store\n\n#HaanHosting #CloudVPS #NVMe #10Gbps #VPSHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#NVMe",
+      "#10Gbps",
+      "#VPSHosting"
+    ],
+    "altText": "Dashboard-style post with a 10 Gbps gauge and Starter Cloud VPS specs: 4 CPU cores, 8 GB RAM, 50 GB NVMe.",
+    "images": [
+      "media/2026-11-29/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-11-29/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-11-30-slot1",
     "date": "2026-11-30",
     "slot": 1,
