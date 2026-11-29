@@ -1,5 +1,260 @@
 [
   {
+    "id": "2026-11-30-slot1-b2",
+    "date": "2026-11-30",
+    "slot": 1,
+    "scheduledAt": "2026-11-30T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 1795955270573,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "Local Business",
+        "category": "Growth",
+        "headline": "Why Every Local Shop in Pakistan Needs a Website in 2026",
+        "urlDomain": "haanhosting.store",
+        "statusText": "Ranked on Google Maps",
+        "contentTitle": "Customers Search Google Before Visiting",
+        "body": "Over 82% of smartphone users search for local products before making an in-person purchase. A fast business website captures high-intent local buyers.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Think your local physical shop doesn’t need a website? Think again. 📍\n\nWhen customers in Lahore, Karachi, or Islamabad look for services, they search Google first. Having a verified website linked to your Google Business Profile puts you at the top of local search results.\n\nLaunch your website with free SSL starting at $3.99/mo.\n\n👉 Visit haanhosting.store (link in bio)!\n\n#HaanHosting #LocalBusinessPK #PakistanEntrepreneurs #LahoreBusiness #KarachiStartups #LocalSEO",
+    "hashtags": [
+      "#HaanHosting",
+      "#LocalBusinessPK",
+      "#PakistanEntrepreneurs",
+      "#LahoreBusiness",
+      "#KarachiStartups",
+      "#LocalSEO",
+      "#DigitalPakistan"
+    ],
+    "altText": "Browser mockup showcasing local SEO benefits for brick-and-mortar stores with verified websites.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-11-30-slot2-b2",
+    "date": "2026-11-30",
+    "slot": 2,
+    "scheduledAt": "2026-11-30T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 1795955270574,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "badge": "Digital Ownership",
+        "category": "Business",
+        "headline": "Social media algorithms change. Your website is the only asset you truly own.",
+        "body": "Don’t build your entire business on rented land. A professional domain and fast hosting give you permanent customer relationships.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "What happens if your Instagram or Facebook account gets restricted tomorrow? 🛑\n\nRelying 100% on social media algorithms means your business is at someone else’s mercy. A dedicated website with your own domain gives you permanent control over your brand, products, and customer data.\n\nLaunch your professional business site for just $3.99/mo.\n\n👉 Link in bio to get started at haanhosting.store!\n\n#HaanHosting #DigitalOwnership #SmallBusinessPK #EcommercePakistan #Entrepreneurs #BuildYourBrand",
+    "hashtags": [
+      "#HaanHosting",
+      "#DigitalOwnership",
+      "#SmallBusinessPK",
+      "#EcommercePakistan",
+      "#Entrepreneurs",
+      "#BuildYourBrand",
+      "#OnlineBusiness"
+    ],
+    "altText": "Bold editorial statement highlighting the importance of website ownership versus relying on social media algorithms.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-11-30-slot3-b2",
+    "date": "2026-11-30",
+    "slot": 3,
+    "scheduledAt": "2026-11-30T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1795955270575,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "badge": "Storage Tech",
+        "category": "Hardware",
+        "headline": "SATA SSD vs Gen4 NVMe Storage",
+        "myth": "All SSD storage drives perform identically when hosting websites.",
+        "fact": "NVMe drives communicate directly over PCIe lanes, offering up to 3,500+ MB/s speeds compared to SATA SSD limits of 550 MB/s.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Not all SSD hosting is created equal! ⚡\n\nTraditional SATA SSDs are limited by older cables to ~550 MB/s transfer rates. Gen4 NVMe storage connects directly to PCIe lanes, achieving over 3,500 MB/s read/write speeds.\n\nThat means databases respond in an instant and pages render seamlessly.\n\nExperience genuine NVMe performance starting at $11.99/mo.\n\n👉 Visit haanhosting.store to deploy!\n\n#HaanHosting #NVMeStorage #HardwareFacts #ServerHardware #CloudVPS #TechNerds #SpeedMatters",
+    "hashtags": [
+      "#HaanHosting",
+      "#NVMeStorage",
+      "#HardwareFacts",
+      "#ServerHardware",
+      "#CloudVPS",
+      "#TechNerds",
+      "#SpeedMatters",
+      "#StorageTech"
+    ],
+    "altText": "Hardware comparison showing PCIe-connected NVMe speeds outperforming legacy SATA SSD drives by over 600%.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-11-30-slot4-b2",
+    "date": "2026-11-30",
+    "slot": 4,
+    "scheduledAt": "2026-11-30T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 1795955270576,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "Local Business",
+        "category": "Growth",
+        "headline": "Why Every Local Shop in Pakistan Needs a Website in 2026",
+        "urlDomain": "haanhosting.store",
+        "statusText": "Ranked on Google Maps",
+        "contentTitle": "Customers Search Google Before Visiting",
+        "body": "Over 82% of smartphone users search for local products before making an in-person purchase. A fast business website captures high-intent local buyers.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Think your local physical shop doesn’t need a website? Think again. 📍\n\nWhen customers in Lahore, Karachi, or Islamabad look for services, they search Google first. Having a verified website linked to your Google Business Profile puts you at the top of local search results.\n\nLaunch your website with free SSL starting at $3.99/mo.\n\n👉 Visit haanhosting.store (link in bio)!\n\n#HaanHosting #LocalBusinessPK #PakistanEntrepreneurs #LahoreBusiness #KarachiStartups #LocalSEO",
+    "hashtags": [
+      "#HaanHosting",
+      "#LocalBusinessPK",
+      "#PakistanEntrepreneurs",
+      "#LahoreBusiness",
+      "#KarachiStartups",
+      "#LocalSEO",
+      "#DigitalPakistan"
+    ],
+    "altText": "Browser mockup showcasing local SEO benefits for brick-and-mortar stores with verified websites.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-11-30-slot5-b2",
+    "date": "2026-11-30",
+    "slot": 5,
+    "scheduledAt": "2026-11-30T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 1795955270577,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "slideIndex": 1,
+        "totalSlides": 3,
+        "isCover": true,
+        "badge": "RDP Guide",
+        "category": "Remote Desktop",
+        "headline": "3 Things You Can Do With a Dedicated Windows RDP",
+        "body": "A Windows Remote Desktop gives you a cloud computer online 24/7 that you can access from your laptop, Mac, or phone.",
+        "bullets": [
+          "Run Forex EA automated trading 24/5",
+          "Keep SEO and crawler tools active non-stop",
+          "Work remotely with dedicated clean USA/UK IPs"
+        ],
+        "cta": "haanhosting.store"
+      },
+      {
+        "slideIndex": 2,
+        "totalSlides": 3,
+        "badge": "Feature Breakdown",
+        "category": "Trading & SEO",
+        "headline": "Forex MT4/MT5 & Heavy Automation",
+        "body": "Running automation tools on your home PC ties up your system and risks power cuts. An RDP server stays connected with 10 Gbps speeds.",
+        "bullets": [
+          "Low latency to London LD4 & NY4 brokers",
+          "Clean dedicated IP addresses",
+          "No home internet disconnects"
+        ],
+        "cta": "haanhosting.store"
+      },
+      {
+        "slideIndex": 3,
+        "totalSlides": 3,
+        "badge": "Deployment",
+        "category": "Get Started",
+        "headline": "Ready in Minutes with Full Admin Access",
+        "body": "Unlike shared desktop sellers on social media, HAAN HOSTING provides fresh, isolated Windows Server installations with full administrator rights.",
+        "bullets": [
+          "Starting from $11.99/mo",
+          "USA, UK & Singapore datacenters",
+          "Order at haanhosting.store"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "What is a Windows RDP and why does every online business need one? 🖥️\n\nSwipe to explore how a cloud Windows server allows you to run Forex robots, automated SEO suites, and remote workloads without tying up your personal PC.\n\nPlans start at $11.99/mo with full admin access.\n\n📌 Save this guide & visit haanhosting.store (link in bio)!\n\n#HaanHosting #WindowsRDP #ForexVPS #RemoteWork #AutomationTools #MT4Trading #PakistanTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#ForexVPS",
+      "#RemoteWork",
+      "#AutomationTools",
+      "#MT4Trading",
+      "#PakistanTech",
+      "#RDPGuide"
+    ],
+    "altText": "3-slide carousel explaining Windows Remote Desktop capabilities for Forex trading, SEO automation, and remote work.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
     "id": "2026-11-29-ai1",
     "date": "2026-11-29",
     "slot": 101,
