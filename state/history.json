@@ -251,5 +251,16 @@
     "headline": "Launch a WordPress Site in 4 Steps",
     "pillar": "tips",
     "captionHash": "1829855836"
+  },
+  {
+    "date": "2026-11-30",
+    "slot": 2,
+    "template": "T01-bold-statement",
+    "palette": "navy-sky",
+    "decoration": "none",
+    "layoutVariant": 1,
+    "headline": "Social media algorithms change. Your website is the only asset you truly own.",
+    "pillar": "growth",
+    "captionHash": "1272106467"
   }
 ]
