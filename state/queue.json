@@ -1,5 +1,56 @@
 [
   {
+    "id": "2026-12-02-ai1",
+    "date": "2026-12-02",
+    "slot": 101,
+    "scheduledAt": "2026-12-02T11:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 4069780198,
+      "decoration": "dots-grid",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "badge": "Hosting Upgrade",
+        "category": "Comparison",
+        "headline": "Why Growing Brands Leave Cheap Shared Hosting",
+        "beforeText": "Crowded CPUs, slow 5-second checkout pages, and sudden traffic suspension.",
+        "afterText": "Dedicated NVMe Gen4 storage, guaranteed RAM, and 10 Gbps network speed from $11.99/mo.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "When your marketing campaign takes off, cheap shared hosting becomes your biggest bottleneck. 📈\n\nUpgrade to dedicated NVMe Cloud VPS resources so every visitor gets instant page loads and smooth checkouts.\n\n👉 Compare plans at haanhosting.store (link in bio)!\n\n#HaanHosting #VPSvsShared #EcommerceGrowth #WebSpeed #CloudVPS #SmallBusinessPK #DigitalPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#VPSvsShared",
+      "#EcommerceGrowth",
+      "#WebSpeed",
+      "#CloudVPS",
+      "#SmallBusinessPK",
+      "#DigitalPakistan",
+      "#OnlineStore"
+    ],
+    "altText": "Comparison graphic contrasting ordinary budget shared hosting against HAAN NVMe Cloud and RDP.",
+    "images": [
+      "media/2026-12-02/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-02-slot1-b2",
     "date": "2026-12-02",
     "slot": 1,
