@@ -38,8 +38,12 @@
       "#TechExplainers"
     ],
     "altText": "Browser mockup diagram showing the 4 steps of a DNS lookup process from domain name to server IP.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot1-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot1-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -83,8 +87,12 @@
       "#PowerHosting"
     ],
     "altText": "Big number graphic highlighting 16GB RAM on the Business Cloud VPS plan for $16.99/mo.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot2-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot2-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -136,8 +144,12 @@
       "#ProHosting"
     ],
     "altText": "Poster for the Professional Cloud VPS featuring 8 Cores, 32GB RAM, and 200GB NVMe storage for $21.99/mo.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot3-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot3-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -179,8 +191,12 @@
       "#TrustMatters"
     ],
     "altText": "Editorial card emphasizing transparent pricing without teaser rates or unexpected renewal spikes.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot4-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot4-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -258,8 +274,16 @@
       "#RDPGuide"
     ],
     "altText": "3-slide carousel explaining Windows Remote Desktop capabilities for Forex trading, SEO automation, and remote work.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot5-b2-1.jpg",
+      "media/2026-12-02/slot5-b2-2.jpg",
+      "media/2026-12-02/slot5-b2-3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-b2-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-b2-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-b2-3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
