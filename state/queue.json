@@ -304,8 +304,12 @@
       "#TrustedHosting"
     ],
     "altText": "Guarantee seal post showing 24/7 support with three service promises from Haan Hosting.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot1.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -348,8 +352,12 @@
       "#ServerSpeed"
     ],
     "altText": "Cyber hero graphic with low-opacity server rack background and HAAN Hosting logo crest highlighting dedicated NVMe power.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -395,8 +403,12 @@
       "#BackupRule"
     ],
     "altText": "Checklist detailing the industry standard 3-2-1 data backup rule for website and database safety.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -439,8 +451,12 @@
       "#WordPressEducation"
     ],
     "altText": "Myth vs Fact graphic clarifying that plugin code quality and database efficiency matter far more than total plugin count.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot4.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -532,8 +548,18 @@
       "#CarouselTips"
     ],
     "altText": "4-slide carousel guide demonstrating image compression, Redis caching, and NVMe hosting for WordPress acceleration.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-02/slot5-1.jpg",
+      "media/2026-12-02/slot5-2.jpg",
+      "media/2026-12-02/slot5-3.jpg",
+      "media/2026-12-02/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-02/slot5-4.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
