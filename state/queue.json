@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-04-ai1",
+    "date": "2026-12-04",
+    "slot": 101,
+    "scheduledAt": "2026-12-04T11:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 3027247664,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "badge": "Protected",
+        "category": "Security",
+        "headline": "DDoS Protection Included",
+        "statNumber": "DDoS",
+        "statLabel": "Protected",
+        "items": [
+          "Protection included on every server",
+          "Keep your site online during attacks",
+          "No extra add-on to buy"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Attacks happen. Downtime doesn't have to. 🛡️\n\nEvery Haan Hosting server comes with DDoS protection built in, so your business keeps running.\n\n👉 Stay protected at haanhosting.store\n\n#HaanHosting #DDoSProtection #CyberSecurity #CloudVPS #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#DDoSProtection",
+      "#CyberSecurity",
+      "#CloudVPS",
+      "#BusinessGrowth"
+    ],
+    "altText": "Guarantee seal post stating that DDoS protection is included on every Haan Hosting server.",
+    "images": [
+      "media/2026-12-04/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-04/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-05-slot1",
     "date": "2026-12-05",
     "slot": 1,
