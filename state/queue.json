@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-05-ai1",
+    "date": "2026-12-05",
+    "slot": 101,
+    "scheduledAt": "2026-12-05T11:44:31Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 1881779273,
+      "decoration": "circuit-lines",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "How To",
+        "category": "WordPress",
+        "headline": "Launch a WordPress Site in 4 Steps",
+        "items": [
+          "Pick the Starter Web Hosting plan",
+          "Point your domain to Haan Hosting",
+          "Install WordPress with 1 click",
+          "Free SSL turns on automatically"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Website banana mushkil nahi! 💻\n\n1️⃣ Pick Starter Web Hosting ($3.99/mo)\n2️⃣ Point your domain\n3️⃣ 1-Click WordPress\n4️⃣ Free SSL — done\n\n👉 Start today at haanhosting.store\n\n#HaanHosting #WordPress #WebHosting #HowTo #PakistanIT",
+    "hashtags": [
+      "#HaanHosting",
+      "#WordPress",
+      "#WebHosting",
+      "#HowTo",
+      "#PakistanIT"
+    ],
+    "altText": "Step-by-step timeline showing how to launch a WordPress site in four steps with Haan Hosting.",
+    "images": [
+      "media/2026-12-05/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-05/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-06-slot1",
     "date": "2026-12-06",
     "slot": 1,
