@@ -1,5 +1,56 @@
 [
   {
+    "id": "2026-12-06-ai1",
+    "date": "2026-12-06",
+    "slot": 101,
+    "scheduledAt": "2026-12-06T11:35:40Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 2197136826,
+      "decoration": "circuit-lines",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "badge": "Daily Motivation",
+        "category": "Builders",
+        "headline": "The best time to launch your project was yesterday. The next best time is right now.",
+        "author": "HAAN Creators Circle",
+        "role": "Build in Public",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Stop waiting for the \"perfect\" moment to launch your idea. 🚀\n\nShip your MVP, test with real users, gather feedback, and iterate. The builders who win are the ones who put their work into the world.\n\nLaunch your project today at haanhosting.store.\n\n👉 Link in bio to deploy!\n\n#HaanHosting #BuildInPublic #MakerMindset #ShipIt #FounderLife #PakistaniEntrepreneurs #CodingMotivation",
+    "hashtags": [
+      "#HaanHosting",
+      "#BuildInPublic",
+      "#MakerMindset",
+      "#ShipIt",
+      "#FounderLife",
+      "#PakistaniEntrepreneurs",
+      "#CodingMotivation",
+      "#DailyInspo"
+    ],
+    "altText": "Inspirational quote card encouraging builders and entrepreneurs to launch their digital projects today.",
+    "images": [
+      "media/2026-12-06/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-06/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-07-slot1",
     "date": "2026-12-07",
     "slot": 1,
