@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026-12-08-ai1",
+    "date": "2026-12-08",
+    "slot": 101,
+    "scheduledAt": "2026-12-08T14:11:28Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 2644536276,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "Enterprise Stack",
+        "category": "Why HAAN",
+        "headline": "4 Reasons Developers Trust Haan Hosting",
+        "bentoItems": [
+          "10 Gbps Dedicated Network Ports",
+          "Pure Gen4 NVMe SSD Arrays",
+          "USA, UK LD4 & Singapore Nodes",
+          "24/7 WhatsApp Support in Lahore"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Built by engineers, backed by real human support in Lahore. 🛡️\n\nWhether you are deploying a production Node.js API, WordPress store, or Windows RDP workstation, HAAN HOSTING delivers enterprise hardware without the enterprise markup.\n\n👉 Chat with us 24/7 or launch at haanhosting.store!\n\n#HaanHosting #PakistaniDevelopers #WebHostingPakistan #CloudVPS #WindowsRDP #TechSupport #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#PakistaniDevelopers",
+      "#WebHostingPakistan",
+      "#CloudVPS",
+      "#WindowsRDP",
+      "#TechSupport",
+      "#LahoreTech",
+      "#ServerHosting"
+    ],
+    "altText": "4-card Bento grid displaying 10 Gbps ports, Gen4 NVMe SSDs, global nodes, and 24/7 WhatsApp support.",
+    "images": [
+      "media/2026-12-08/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-08/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-09-slot1",
     "date": "2026-12-09",
     "slot": 1,
