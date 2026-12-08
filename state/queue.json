@@ -422,7 +422,7 @@
     "date": "2026-12-08",
     "slot": 2,
     "scheduledAt": "2026-12-08T12:30:00+05:00",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "engagement",
     "format": "single",
@@ -479,9 +479,10 @@
     "imageUrls": [
       "https://haan-agent.pages.dev/media/2026-12-08/slot2.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "18201976972400268",
     "attempts": 0,
-    "error": null
+    "error": null,
+    "postedAt": "2026-12-08T08:37:43.508Z"
   },
   {
     "id": "2026-12-08-slot3",

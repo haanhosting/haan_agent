@@ -306,5 +306,16 @@
     "headline": "Your Business Needs a Home Online",
     "pillar": "growth",
     "captionHash": "5119696"
+  },
+  {
+    "date": "2026-12-08",
+    "slot": 2,
+    "template": "T10-question-poll",
+    "palette": "coral-pop",
+    "decoration": "glow-orb",
+    "layoutVariant": 1,
+    "headline": "Which OS do you prefer for your production server?",
+    "pillar": "engagement",
+    "captionHash": "162539299"
   }
 ]
