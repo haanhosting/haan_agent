@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-09-ai1",
+    "date": "2026-12-09",
+    "slot": 101,
+    "scheduledAt": "2026-12-09T16:11:18Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 2772860013,
+      "decoration": "circuit-lines",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "Go Online",
+        "category": "Business",
+        "headline": "Your Business Needs a Home Online",
+        "subline": "Customers search before they buy. A fast website with free SSL builds trust from the first click.",
+        "highlight": "Starter Web Hosting · $3.99/mo",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Apka business Google pe nazar aata hai? 🌐\n\n✅ 1-Click WordPress\n✅ Free SSL certificate\n✅ cPanel access + 24/7 support\n\n👉 Start your website at haanhosting.store\n\n#HaanHosting #SmallBusiness #WebHosting #WordPress #PakistanBusiness",
+    "hashtags": [
+      "#HaanHosting",
+      "#SmallBusiness",
+      "#WebHosting",
+      "#WordPress",
+      "#PakistanBusiness"
+    ],
+    "altText": "Neon hero post encouraging small businesses to launch a website with Starter Web Hosting at $3.99 per month.",
+    "images": [
+      "media/2026-12-09/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-09/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null
+  },
+  {
     "id": "2026-12-10-slot1",
     "date": "2026-12-10",
     "slot": 1,
