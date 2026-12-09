@@ -317,5 +317,16 @@
     "headline": "Which OS do you prefer for your production server?",
     "pillar": "engagement",
     "captionHash": "162539299"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": 1,
+    "template": "T21-steps-timeline",
+    "palette": "sand-terracotta",
+    "decoration": "dots-grid",
+    "layoutVariant": 0,
+    "headline": "Launch a WordPress Site in 4 Steps",
+    "pillar": "tips",
+    "captionHash": "1829855836"
   }
 ]
