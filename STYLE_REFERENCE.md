@@ -1,5 +1,11 @@
 # STYLE_REFERENCE.md – the EXACT look the owner approved
 
+> **Current look (supersedes the flat/no-photo rules below):** every post is rendered with the clean theme in
+> `templates/_shared/clean-theme.css` — a photo from `templates/_shared/backgrounds/photos/` at low opacity behind a
+> dark tone, plain type, a small brand signature and the web address. No buttons ("Order Now", "Swipe"), pills,
+> feature strips or glows. Photo, tone, type style and layout vary per post from its seed.
+
+
 The owner approved this look: **flat, bold, high-contrast cards, one idea per post, big readable text, solid colors,
 small label top-left, brand footer bottom-left.** The four designs below are the baseline templates (T01, T03, T07, T10).
 All other templates (T02, T04–T06, T08, T09, T11, T12) MUST follow the same visual language: same spacing, same type

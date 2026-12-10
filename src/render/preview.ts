@@ -371,12 +371,14 @@ export async function generatePreviews(): Promise<{
 
   console.log(`Rendering ${SAMPLE_POSTS.length} template previews (STYLE_REFERENCE.md flat style)...`);
 
-  for (const sample of SAMPLE_POSTS) {
+  for (const [index, sample] of SAMPLE_POSTS.entries()) {
     const filename = `${sample.templateId}.jpg`;
     const outputPath = path.join(rendersDir, filename);
     await renderSlide({
       templateId: sample.templateId,
       paletteId: sample.paletteId,
+      // A different seed per sample, so the gallery shows the photo/tone/type variety.
+      seed: 7919 * (index + 1) + 13,
       decoration: sample.decoration,
       layoutVariant: sample.layoutVariant,
       data: sample.data,

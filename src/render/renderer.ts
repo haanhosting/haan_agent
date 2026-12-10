@@ -11,7 +11,7 @@ let cachedBundledCss: string | null = null;
 let cachedLogoDataUri: string | null = null;
 const cachedBgDataUris: Record<string, string> = {};
 
-const BG_NAMES = [
+const LEGACY_BG_NAMES = [
   'bg-datacenter',
   'bg-globe-network',
   'bg-forex-chart',
@@ -39,37 +39,60 @@ function getLogoDataUri(): string {
   return cachedLogoDataUri;
 }
 
-function getBgDataUri(templateId: string, seed = 1000): string {
-  let bgKey = BG_NAMES[Math.abs(seed) % BG_NAMES.length];
-  if (templateId.includes('T19') || templateId.includes('T23')) {
-    bgKey = 'bg-datacenter';
-  } else if (templateId.includes('T20')) {
-    bgKey = 'bg-forex-chart';
-  } else if (templateId.includes('T21')) {
-    bgKey = 'bg-cloud-matrix';
-  } else if (templateId.includes('T22')) {
-    bgKey = 'bg-cyber-shield';
-  } else if (templateId.includes('T24')) {
-    bgKey = 'bg-globe-network';
-  } else if (templateId.includes('T13') || templateId.includes('T18') || templateId.includes('T05')) {
-    bgKey = 'bg-datacenter';
-  } else if (templateId.includes('T14') || templateId.includes('T08')) {
-    bgKey = 'bg-globe-network';
-  } else if (templateId.includes('T17') || templateId.includes('T11') || templateId.includes('T04')) {
-    bgKey = 'bg-forex-chart';
-  } else if (templateId.includes('T16') || templateId.includes('T03') || templateId.includes('T07')) {
-    bgKey = 'bg-cyber-shield';
-  } else if (templateId.includes('T15') || templateId.includes('T09') || templateId.includes('T02')) {
-    bgKey = 'bg-cloud-matrix';
-  }
+/** Cheap integer hash so one post seed yields several independent design choices. */
+export function mixSeed(seed: number, salt: number): number {
+  let x = ((seed >>> 0) ^ Math.imul(salt + 1, 0x9e3779b9)) >>> 0;
+  x = Math.imul(x ^ (x >>> 16), 0x85ebca6b) >>> 0;
+  x = Math.imul(x ^ (x >>> 13), 0xc2b2ae35) >>> 0;
+  return (x ^ (x >>> 16)) >>> 0;
+}
 
-  if (cachedBgDataUris[bgKey]) return cachedBgDataUris[bgKey];
-  const bgPath = path.resolve(process.cwd(), 'templates/_shared/backgrounds', `${bgKey}.jpg`);
-  if (fs.existsSync(bgPath)) {
-    cachedBgDataUris[bgKey] = `data:image/jpeg;base64,${fs.readFileSync(bgPath).toString('base64')}`;
-    return cachedBgDataUris[bgKey];
+/**
+ * Background photo library: templates/_shared/backgrounds/photos/<category>-<id>.jpg
+ * Categories: work (desks, laptops), city (skylines, streets), light (abstract).
+ * Drop more JPEGs in the folder with one of those prefixes to extend it.
+ */
+let cachedPhotoList: string[] | null = null;
+function listBackgroundPhotos(): string[] {
+  if (cachedPhotoList === null) {
+    const dir = path.resolve(process.cwd(), 'templates/_shared/backgrounds/photos');
+    cachedPhotoList = fs.existsSync(dir)
+      ? fs.readdirSync(dir).filter(f => /\.(jpe?g|png|webp)$/i.test(f)).sort()
+      : [];
   }
-  return '';
+  return cachedPhotoList;
+}
+
+const CITY_TOPICS = /forex|trad|mt4|mt5|broker|latency|slippage|global|location|datacenter|data center|uptime|network|gbps|ddos|business|brand|grow|customer|shop|\brdp\b/;
+const WORK_TOPICS = /wordpress|website|site|domain|dns|ssl|cpanel|php|code|developer|launch|backup|plugin|email|cms|server|vps|hosting/;
+
+/** Picks a photo that suits the post's topic; the seed decides which one. */
+export function pickBackgroundPhoto(topicText: string, seed: number): string | null {
+  const photos = listBackgroundPhotos();
+  if (!photos.length) return null;
+  const text = topicText.toLowerCase();
+  const category = CITY_TOPICS.test(text) ? 'city' : WORK_TOPICS.test(text) ? 'work' : null;
+  // Abstract "light" photos suit any topic, so they join every pool.
+  const pool = category
+    ? photos.filter(f => f.startsWith(`${category}-`) || f.startsWith('light-'))
+    : photos;
+  const list = pool.length ? pool : photos;
+  return list[mixSeed(seed, 0) % list.length];
+}
+
+function getBgDataUri(topicText: string, seed = 1000): string {
+  const photo = pickBackgroundPhoto(topicText, seed);
+  const bgPath = photo
+    ? path.resolve(process.cwd(), 'templates/_shared/backgrounds/photos', photo)
+    : path.resolve(
+        process.cwd(),
+        'templates/_shared/backgrounds',
+        `${LEGACY_BG_NAMES[Math.abs(seed) % LEGACY_BG_NAMES.length]}.jpg`
+      );
+  if (cachedBgDataUris[bgPath]) return cachedBgDataUris[bgPath];
+  const uri = fileToDataUri(bgPath);
+  if (uri) cachedBgDataUris[bgPath] = uri;
+  return uri || '';
 }
 
 function getBundledCss(): string {
@@ -94,91 +117,38 @@ function getBundledCss(): string {
   return cachedBundledCss;
 }
 
-let cachedNeonCss: string | null = null;
-function getNeonThemeCss(): string {
-  if (cachedNeonCss === null) {
-    const p = path.resolve(process.cwd(), 'templates/_shared/neon-theme.css');
-    cachedNeonCss = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : '';
+let cachedCleanCss: string | null = null;
+function getCleanThemeCss(): string {
+  if (cachedCleanCss === null) {
+    const p = path.resolve(process.cwd(), 'templates/_shared/clean-theme.css');
+    cachedCleanCss = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : '';
   }
-  return cachedNeonCss;
+  return cachedCleanCss;
 }
 
-const FEATURE_ICONS: Array<[string, string]> = [
-  ['Instant Setup', '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'],
-  ['DDoS Protection', '<path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/>'],
-  ['NVMe SSD', '<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 11h6M7 14h3"/><circle cx="17" cy="12" r="1.2"/>'],
-  ['99.9% Uptime', '<path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/>'],
-  ['24/7 Support', '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-2 2.5-5 2.5"/>']
-];
+const BRAND_MARK_HTML = '<div class="brand-mark"><img src="{{logoDataUri}}" alt="" /><span>Haan Hosting</span></div>';
 
-const featureItem = ([label, svg]: [string, string], cls: string) =>
-  `<div class="${cls}"><svg viewBox="0 0 24 24">${svg}</svg><span>${label}</span></div>`;
+// Minimal chrome: a small signature and plain category text on top, the web
+// address at the bottom. Which parts show where is decided by the hdr-* class.
+const CLEAN_HEADER = `<div class="label">${BRAND_MARK_HTML}<span class="tag">{{label}}</span></div>`;
+const CLEAN_FOOTER =
+  '<div class="footer clean-footer">' +
+  BRAND_MARK_HTML +
+  '<span class="tag">{{label}}</span>' +
+  '<span class="site">{{cta}}</span>' +
+  '{{#if slideCounter}}<span class="counter">{{slideCounter}}</span>{{/if}}' +
+  '</div>';
 
-const BRAND_LEFT_HTML =
-  '<div class="brand-footer-left"><img src="{{logoDataUri}}" alt="HAAN" /><div><div class="brand-footer-title">HAAN HOSTING</div><div class="brand-footer-sub">haanhosting.store</div></div></div>';
-
-type HeaderVariant = 'split' | 'center' | 'ribbon' | 'bar';
-type FooterVariant = 'strip' | 'compact' | 'centered' | 'chips';
-
-const NEON_FOOTERS: Record<FooterVariant, string> = {
-  // Full feature strip + crest row + ORDER NOW
-  strip:
-    '<div class="footer neon-footer f-strip">' +
-    '<div class="feature-strip">' + FEATURE_ICONS.map(f => featureItem(f, 'feature-item')).join('') + '</div>' +
-    '<div class="neon-footer-row">' + BRAND_LEFT_HTML + '<div class="order-btn">{{footerCtaLabel}}</div></div>' +
-    '</div>',
-  // Single glass bar: crest + name | ORDER NOW
-  compact:
-    '<div class="footer neon-footer f-compact">' +
-    '<div class="neon-footer-row">' + BRAND_LEFT_HTML + '<div class="order-btn">{{footerCtaLabel}}</div></div>' +
-    '</div>',
-  // Inline feature line, wide centred ORDER NOW, url underneath
-  centered:
-    '<div class="footer neon-footer f-centered">' +
-    '<div class="feature-line">' + FEATURE_ICONS.slice(0, 4).map(f => featureItem(f, 'feature-inline')).join('') + '</div>' +
-    '<div class="order-btn">{{footerCtaLabel}}</div>' +
-    '<div class="footer-url"><img src="{{logoDataUri}}" alt="HAAN" /><span>HAAN HOSTING</span><i></i><span>haanhosting.store</span></div>' +
-    '</div>',
-  // Feature chips, then url + ORDER NOW
-  chips:
-    '<div class="footer neon-footer f-chips">' +
-    '<div class="feature-chips">' + FEATURE_ICONS.slice(0, 4).map(f => featureItem(f, 'feature-chip')).join('') + '</div>' +
-    '<div class="neon-footer-row">' + BRAND_LEFT_HTML + '<div class="order-btn">{{footerCtaLabel}}</div></div>' +
-    '</div>'
-};
-
-// Per-template header/footer pairing so the feed doesn't repeat one frame.
-// Content-heavy templates get the slimmer footers.
-const LAYOUT_VARIANTS: Record<string, [HeaderVariant, FooterVariant]> = {
-  T01: ['center', 'centered'],
-  T02: ['split', 'strip'],
-  T03: ['ribbon', 'chips'],
-  T04: ['bar', 'centered'],
-  T05: ['center', 'compact'],
-  T06: ['ribbon', 'centered'],
-  T07: ['split', 'chips'],
-  T08: ['bar', 'strip'],
-  T09: ['ribbon', 'compact'],
-  T10: ['center', 'strip'],
-  T11: ['split', 'chips'],
-  T12: ['ribbon', 'centered'],
-  T13: ['bar', 'compact'],
-  T14: ['center', 'compact'],
-  T15: ['split', 'compact'],
-  T16: ['ribbon', 'chips'],
-  T17: ['bar', 'compact'],
-  T18: ['center', 'compact'],
-  T19: ['split', 'strip'],
-  T20: ['center', 'compact'],
-  T21: ['ribbon', 'compact'],
-  T22: ['bar', 'centered'],
-  T23: ['center', 'compact'],
-  T24: ['split', 'compact']
-};
-
-function getLayoutVariant(templateId: string): [HeaderVariant, FooterVariant] {
-  const key = (templateId.match(/T\d{2}/) || [''])[0];
-  return LAYOUT_VARIANTS[key] || ['split', 'strip'];
+/** Design classes derived from the post seed, so consecutive posts don't share a frame. */
+export function getDesignClasses(seed: number): string {
+  return [
+    'clean',
+    `tone-${mixSeed(seed, 1) % 6}`,
+    `shade-${mixSeed(seed, 2) % 3}`,
+    `hdr-${mixSeed(seed, 3) % 3}`,
+    `type-${mixSeed(seed, 4) % 3}`,
+    `pos-${mixSeed(seed, 5) % 3}`
+  ].join(' ');
 }
 
 export async function getBrowser(): Promise<Browser> {
@@ -251,32 +221,26 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
   );
 
   // Inject low-opacity background image layer into templates that don't explicitly declare it
-  if (!rawHtml.includes('bg-image-layer')) {
+  if (!rawHtml.includes('class="bg-image-layer"')) {
     rawHtml = rawHtml.replace(
       /(<div\s+class=["'][^"']*canvas[^"']*["'][^>]*>)/i,
       `$1\n    <div class="bg-image-layer" style="{{bgImageStyle}}"></div>\n    <div class="bg-vignette-layer"></div>`
     );
   }
 
-  // Upgrade top .label and bottom .footer to include the official HAAN HOSTING logo.png crest
-  rawHtml = rawHtml.replace(
-    /<div class="label">{{label}}<\/div>/g,
-    `<div class="label"><span class="brand-top-pill">{{label}}</span><div class="brand-top-logo"><img src="{{logoDataUri}}" alt="HAAN" /><span>HAAN HOSTING</span></div></div>`
-  );
-
-  // HAAN neon brand footer (variant per template; replaces every template's footer)
-  const [headerVariant, footerVariant] = getLayoutVariant(templateId);
+  // Minimal brand header and footer (replace each template's own label/footer)
+  rawHtml = rawHtml.replace(/<div class="label">{{label}}<\/div>/g, CLEAN_HEADER);
   rawHtml = rawHtml.replace(
     /<div class="footer">[\s\S]*?<\/div>(?=\s*<\/div>\s*<\/body>)/,
-    NEON_FOOTERS[footerVariant]
+    CLEAN_FOOTER
   );
 
-  // Neon theme: class + header variant on canvas, glow layer, and theme CSS after template styles
+  // Clean theme: design classes on the canvas, theme CSS after the template's own styles
   rawHtml = rawHtml.replace(
     /(<div\s+class=["'])([^"']*\bcanvas\b[^"']*)(["'][^>]*>)/i,
-    `$1$2 neon hdr-${headerVariant}$3\n    <div class="neon-glow"></div>`
+    `$1$2 ${getDesignClasses(seed)}$3`
   );
-  rawHtml = rawHtml.replace(/<\/head>/i, `<style>\n${getNeonThemeCss()}\n</style>\n</head>`);
+  rawHtml = rawHtml.replace(/<\/head>/i, `<style>\n${getCleanThemeCss()}\n</style>\n</head>`);
 
   // Resolve palette
   let palette: Palette;
@@ -297,7 +261,8 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
   }
 
   const logoDataUri = getLogoDataUri();
-  const bgDataUri = (bgImagePath && fileToDataUri(bgImagePath)) || getBgDataUri(templateId, seed);
+  const topicText = [data.label, data.badge, data.category, data.headline, data.question].filter(Boolean).join(' ');
+  const bgDataUri = (bgImagePath && fileToDataUri(bgImagePath)) || getBgDataUri(topicText, seed);
   const bgImageStyle = bgDataUri ? `background-image: url('${bgDataUri}');` : '';
 
   // Normalize options array for T10 poll pills
@@ -336,7 +301,10 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
     afterText: data.afterText || data.fact || 'Isolated NVMe Cloud VPS & Dedicated Windows RDP with 10 Gbps port speed and 99.9% SLA.',
     priceBadge: data.priceBadge || data.price || data.statNumber || 'Plans from $3.99/mo',
     cta: data.cta || 'haanhosting.store',
-    footerCtaLabel: data.isCover && Number(data.totalSlides) > 1 ? 'Swipe »' : 'Order Now »',
+    slideCounter:
+      Number(data.totalSlides) > 1
+        ? `${String(data.slideIndex || 1).padStart(2, '0')} / ${String(data.totalSlides).padStart(2, '0')}`
+        : '',
     badge: data.badge || data.label || 'Haan Hosting'
   };
 

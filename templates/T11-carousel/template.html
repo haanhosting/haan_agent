@@ -83,10 +83,7 @@
 <body>
   <div class="canvas post t11 {{variantClass}}" style="{{cssVariables}}">
     <div class="decoration-layer" style="{{decorationStyle}}"></div>
-    <div class="label">
-      <span class="brand-top-pill">{{label}} {{#if slideIndex}}· {{slideIndex}}/{{totalSlides}}{{/if}}</span>
-      <div class="brand-top-logo"><img src="{{logoDataUri}}" alt="HAAN" /><span>HAAN HOSTING</span></div>
-    </div>
+    <div class="label">{{label}}</div>
     <div class="mid">
       <h1 class="auto-shrink">{{headline}}</h1>
       <div class="bar"></div>
@@ -99,10 +96,7 @@
       </ul>
       {{/if}}
     </div>
-    <div class="footer">
-      <div class="brand-footer-left"><img src="{{logoDataUri}}" alt="HAAN" /><div><div class="brand-footer-title">HAAN HOSTING</div><div class="brand-footer-sub">{{cta}}</div></div></div>
-      {{#if isCover}}<span class="brand-footer-cta">Swipe →</span>{{/if}}
-    </div>
+    <div class="footer">Haan Hosting · {{cta}}</div>
   </div>
 </body>
 </html>

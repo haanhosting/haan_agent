@@ -1,0 +1,438 @@
+/* =====================================================================
+   HAAN CLEAN THEME
+   Applied on top of every T-template by the renderer. A quiet, editorial
+   look: a real photo at low opacity behind a dark tone, plain type, and
+   a small brand signature. No buttons, pills, feature strips or glows.
+   Variety comes from the canvas classes the renderer derives from each
+   post's seed: tone-*, shade-*, hdr-*, type-*, pos-* (plus the photo).
+   NOTE: never use !important on font-size — the text-fit script shrinks
+   headings via inline styles.
+   ===================================================================== */
+
+/* ---------- Tones (background colour + one accent) ---------- */
+.canvas.clean.tone-0 { --tone-bg: #071226; --tone-accent: #5aa9ff; }
+.canvas.clean.tone-1 { --tone-bg: #0a0b10; --tone-accent: #8cc8ff; }
+.canvas.clean.tone-2 { --tone-bg: #06201f; --tone-accent: #4fd8c2; }
+.canvas.clean.tone-3 { --tone-bg: #11102e; --tone-accent: #9a96ff; }
+.canvas.clean.tone-4 { --tone-bg: #15171c; --tone-accent: #f0b755; }
+.canvas.clean.tone-5 { --tone-bg: #0a1d49; --tone-accent: #74c4ff; }
+
+.canvas.clean {
+  --bg: var(--tone-bg) !important;
+  --bg1: var(--tone-bg) !important;
+  --bg2: var(--tone-bg) !important;
+  --ink: #ffffff !important;
+  --muted: rgba(255, 255, 255, 0.76) !important;
+  --accent: var(--tone-accent) !important;
+  --accent2: var(--tone-accent) !important;
+  --card: rgba(255, 255, 255, 0.07) !important;
+  --cardInk: #ffffff !important;
+  --card-border: rgba(255, 255, 255, 0.16) !important;
+  --hair: rgba(255, 255, 255, 0.16);
+  background: var(--tone-bg) !important;
+  color: #ffffff !important;
+  overflow: hidden;
+  padding: 84px 88px 76px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  gap: 40px;
+}
+
+/* ---------- Background photo: low opacity, desaturated into the tone ---------- */
+.canvas.clean .bg-image-layer {
+  opacity: 0.4 !important;
+  filter: grayscale(1) contrast(1.08);
+}
+.canvas.clean .bg-vignette-layer { z-index: 1; }
+.canvas.clean.shade-0 .bg-vignette-layer {
+  background: linear-gradient(180deg,
+    color-mix(in srgb, var(--tone-bg) 30%, transparent) 0%,
+    color-mix(in srgb, var(--tone-bg) 70%, transparent) 55%,
+    color-mix(in srgb, var(--tone-bg) 94%, transparent) 100%) !important;
+}
+.canvas.clean.shade-1 .bg-vignette-layer {
+  background: linear-gradient(100deg,
+    color-mix(in srgb, var(--tone-bg) 92%, transparent) 0%,
+    color-mix(in srgb, var(--tone-bg) 68%, transparent) 55%,
+    color-mix(in srgb, var(--tone-bg) 30%, transparent) 100%) !important;
+}
+.canvas.clean.shade-2 .bg-vignette-layer {
+  background: radial-gradient(110% 80% at 50% 40%,
+    color-mix(in srgb, var(--tone-bg) 45%, transparent) 0%,
+    color-mix(in srgb, var(--tone-bg) 90%, transparent) 100%) !important;
+}
+.canvas.clean .decoration-layer { display: none !important; }
+
+/* ---------- Layout ---------- */
+.canvas.clean > .label,
+.canvas.clean > .footer {
+  flex: 0 0 auto;
+  margin: 0 !important;
+}
+.canvas.clean > .mid {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 !important;
+  width: 100%;
+}
+.canvas.clean.pos-1 > .mid { justify-content: flex-end; }
+.canvas.clean.pos-2 > .mid { justify-content: flex-start; padding-top: 36px; }
+
+/* ---------- Typography ---------- */
+.canvas.clean h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 84px;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  text-transform: none;
+  color: #ffffff;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  filter: none;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.35);
+}
+.canvas.clean.type-1 h1 {
+  font-family: 'Oswald', 'Poppins', sans-serif;
+  font-size: 92px;
+  line-height: 1.08;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+.canvas.clean.type-2 h1 {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 82px;
+  letter-spacing: -0.025em;
+}
+.canvas.clean p,
+.canvas.clean li {
+  color: rgba(255, 255, 255, 0.8);
+}
+.canvas.clean .bar,
+.canvas.clean .thin-rule {
+  background: var(--tone-accent) !important;
+  box-shadow: none !important;
+  height: 5px !important;
+  width: 84px !important;
+  border-radius: 0 !important;
+}
+.canvas.clean .highlight,
+.canvas.clean .stat-number,
+.canvas.clean .price,
+.canvas.clean .metric-val {
+  color: var(--tone-accent) !important;
+  text-shadow: none !important;
+}
+
+/* ---------- Panels: one quiet frosted style, no glow ---------- */
+.canvas.clean .card-box,
+.canvas.clean .browser,
+.canvas.clean .offer-box,
+.canvas.clean .box,
+.canvas.clean .term-box,
+.canvas.clean .glass-panel,
+.canvas.clean .vs-box,
+.canvas.clean .bento-item,
+.canvas.clean .metric-card,
+.canvas.clean .dc-card,
+.canvas.clean .desc-card,
+.canvas.clean .promo-sub,
+.canvas.clean .pill,
+.canvas.clean .tier,
+.canvas.clean .tile,
+.canvas.clean .loc,
+.canvas.clean .promise,
+.canvas.clean .step {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid var(--hair) !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  color: #ffffff !important;
+}
+
+/* ---------- Header: small signature, plain category text ---------- */
+.canvas.clean .label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.brand-mark img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+.clean .tag {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+
+/* ---------- Footer: web address only (plus slide count on carousels) ---------- */
+.canvas.clean .footer.clean-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-top: 1px solid var(--hair) !important;
+  padding-top: 26px !important;
+}
+.clean .site {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.78);
+}
+.clean .counter {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 23px;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.78);
+}
+.clean .clean-footer .brand-mark,
+.clean .clean-footer .tag { display: none; }
+
+/* hdr-1: category top-left behind a short accent rule; brand signs off in the footer */
+.canvas.clean.hdr-1 .label .brand-mark { display: none; }
+.canvas.clean.hdr-1 .label .tag { display: flex; align-items: center; gap: 18px; color: #ffffff; }
+.canvas.clean.hdr-1 .label .tag::before { content: ''; width: 44px; height: 3px; background: var(--tone-accent); }
+.canvas.clean.hdr-1 .clean-footer { border-top: none !important; padding-top: 0 !important; }
+.canvas.clean.hdr-1 .clean-footer .brand-mark { display: flex; }
+
+/* hdr-2: brand centred on top; category moves to the footer */
+.canvas.clean.hdr-2 .label { justify-content: center; }
+.canvas.clean.hdr-2 .label .tag { display: none; }
+.canvas.clean.hdr-2 .clean-footer .tag { display: block; }
+
+/* =====================================================================
+   PER-TEMPLATE CLEANUP
+   Strips the buttons, pills, glows and ornaments the templates carried
+   from the old neon look, leaving text on the photo.
+   ===================================================================== */
+
+/* Call-to-action buttons, promo ribbons and duplicate badges are gone for good */
+.canvas.clean .cta-pill,
+.canvas.clean .buy,
+.canvas.clean .ribbon,
+.canvas.clean .eyebrow-tag,
+.canvas.clean .live-pill,
+.canvas.clean .hero-crest,
+.canvas.clean .kicker,
+.canvas.clean .photo-fade,
+.canvas.clean .diag-line,
+.canvas.clean .grid-lines,
+.canvas.clean .rays,
+.canvas.clean .beam,
+.canvas.clean .radar,
+.canvas.clean .seal svg { display: none !important; }
+
+/* Lists read as plain lines separated by hairlines, not stacked boxes */
+.canvas.clean.t03 li,
+.canvas.clean.t11 li,
+.canvas.clean .promise,
+.canvas.clean .loc {
+  background: none !important;
+  border: none !important;
+  border-top: 1px solid var(--hair) !important;
+  border-radius: 0 !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  padding: 26px 0 !important;
+}
+.canvas.clean.t03 ul,
+.canvas.clean.t11 ul,
+.canvas.clean .promises { gap: 0 !important; }
+.canvas.clean.t03 ul,
+.canvas.clean.t11 ul { border-bottom: 1px solid var(--hair); }
+.canvas.clean.t11 .bar { margin: 0; }
+
+/* T07 myth / fact */
+.canvas.clean.t07 .box small {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+.canvas.clean.t07 .fact small { color: var(--tone-accent) !important; }
+.canvas.clean.t07 .myth b { color: rgba(255, 255, 255, 0.72); font-weight: 500; }
+
+/* T10 poll options */
+.canvas.clean .pill { border-radius: 18px !important; }
+
+/* T13 */
+.canvas.clean .glass-highlight { color: var(--tone-accent) !important; }
+
+/* T14 latency figures as plain accent text */
+.canvas.clean .dc-ping {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: var(--tone-accent) !important;
+}
+
+/* T18 price as a plain line, supporting copy without a box */
+.canvas.clean .price-banner {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: var(--tone-accent) !important;
+  text-shadow: none !important;
+}
+.canvas.clean .promo-sub {
+  background: none !important;
+  border: none !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  padding: 0 !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* T19 */
+.canvas.clean.t19 > .mid { justify-content: flex-end; }
+.canvas.clean.t19 .body {
+  border-left: 3px solid var(--tone-accent) !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+.canvas.clean.t19 .chip {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  color: var(--tone-accent) !important;
+}
+
+/* T20 one large figure, no dial */
+.canvas.clean.t20 .gauge {
+  width: auto !important;
+  height: auto !important;
+  background: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+.canvas.clean.t20 .gauge::before { display: none !important; }
+.canvas.clean.t20 .stat-number { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 150px; letter-spacing: -0.03em; }
+.canvas.clean.t20 .stat-label { color: rgba(255, 255, 255, 0.7) !important; font-family: 'Inter', sans-serif !important; font-weight: 500 !important; font-size: 22px !important; letter-spacing: 0.2em !important; }
+
+/* T21 numbered steps as a plain list */
+.canvas.clean.t21 .steps { gap: 0 !important; padding-left: 0 !important; border-bottom: 1px solid var(--hair); }
+.canvas.clean.t21 .steps::before { display: none !important; }
+.canvas.clean.t21 .step {
+  background: none !important;
+  border: none !important;
+  border-top: 1px solid var(--hair) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  padding: 28px 0;
+  gap: 30px !important;
+}
+.canvas.clean.t21 .step::before {
+  flex: 0 0 64px !important;
+  height: auto !important;
+  justify-content: flex-start !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  font-family: 'Space Grotesk', sans-serif !important;
+  font-weight: 500;
+  font-size: 30px !important;
+  color: var(--tone-accent) !important;
+}
+.canvas.clean.t21 .step-text {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  font-weight: 500 !important;
+  color: #ffffff !important;
+}
+
+/* T22 the promise as a figure, not a badge */
+.canvas.clean.t22 .seal { width: auto !important; height: auto !important; }
+.canvas.clean.t22 .seal-core {
+  width: auto !important;
+  height: auto !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  gap: 10px !important;
+}
+.canvas.clean.t22 .seal-big {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600;
+  font-size: 150px !important;
+  letter-spacing: -0.03em;
+  color: var(--tone-accent) !important;
+  text-shadow: none !important;
+}
+.canvas.clean.t22 .seal-small { font-family: 'Inter', sans-serif !important; font-weight: 500 !important; font-size: 22px !important; letter-spacing: 0.2em !important; color: rgba(255, 255, 255, 0.7) !important; }
+.canvas.clean .promise { font-weight: 500 !important; }
+.canvas.clean .promise::before {
+  background: none !important;
+  box-shadow: none !important;
+  color: var(--tone-accent) !important;
+  flex: 0 0 auto !important;
+  height: auto !important;
+}
+
+/* T23 plan card */
+.canvas.clean .tier { border-radius: 24px !important; }
+.canvas.clean.t23 .plan { font-family: 'Inter', sans-serif !important; font-weight: 500 !important; font-size: 24px !important; letter-spacing: 0.2em !important; color: rgba(255, 255, 255, 0.72) !important; }
+.canvas.clean.t23 .price { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 116px !important; letter-spacing: -0.03em; }
+.canvas.clean.t23 .divider { height: 1px !important; background: var(--hair) !important; margin: 20px 0 14px !important; }
+.canvas.clean.t23 .specs li { font-weight: 500 !important; color: #ffffff !important; }
+.canvas.clean.t23 .specs li::before { color: var(--tone-accent) !important; text-shadow: none !important; }
+
+/* T24 locations */
+.canvas.clean.t24 > .mid { padding-bottom: 0 !important; }
+.canvas.clean .loc { font-weight: 500 !important; }
+.canvas.clean .pin {
+  flex: 0 0 12px !important;
+  height: 12px !important;
+  background: var(--tone-accent) !important;
+  box-shadow: none !important;
+}
+.canvas.clean.t24 .locs { gap: 0 44px !important; border-bottom: 1px solid var(--hair); }
+.canvas.clean.t24 .sub { color: rgba(255, 255, 255, 0.8) !important; }
+
+/* T16 */
+.canvas.clean .bento-dot {
+  width: auto !important;
+  height: auto !important;
+  justify-content: flex-start !important;
+  background: none !important;
+  border: none !important;
+  color: var(--tone-accent) !important;
+}
