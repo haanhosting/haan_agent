@@ -4554,7 +4554,7 @@
     "date": "2026-11-28",
     "slot": 101,
     "scheduledAt": "2026-11-28T11:34:25Z",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "tips",
     "format": "single",
@@ -4590,12 +4590,13 @@
     "imageUrls": [
       "https://haan-agent.pages.dev/media/2026-11-28/ai1.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "18096881981199985",
     "attempts": 0,
     "error": null,
     "source": "ai",
     "aiTextVia": "fallback-chain",
-    "aiBgImage": null
+    "aiBgImage": null,
+    "postedAt": "2026-12-10T12:38:54.294Z"
   },
   {
     "id": "2026-11-29-slot1",

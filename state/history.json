@@ -339,5 +339,16 @@
     "headline": "Which CMS or framework powers your main website?",
     "pillar": "engagement",
     "captionHash": "143564380"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": 101,
+    "template": "T19-photo-diagonal-hero",
+    "palette": "slate-cyan",
+    "decoration": "glow-orb",
+    "layoutVariant": 1,
+    "headline": "Your Website Deserves NVMe Speed",
+    "pillar": "tips",
+    "captionHash": "2846704395"
   }
 ]
