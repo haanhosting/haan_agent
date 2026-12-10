@@ -328,5 +328,16 @@
     "headline": "Launch a WordPress Site in 4 Steps",
     "pillar": "tips",
     "captionHash": "1829855836"
+  },
+  {
+    "date": "2026-12-10",
+    "slot": 2,
+    "template": "T10-question-poll",
+    "palette": "forest-lime",
+    "decoration": "circuit-lines",
+    "layoutVariant": 2,
+    "headline": "Which CMS or framework powers your main website?",
+    "pillar": "engagement",
+    "captionHash": "143564380"
   }
 ]
