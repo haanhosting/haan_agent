@@ -96,6 +96,8 @@ export interface PreparedPost {
     seed: number;
     decoration: string;
     layoutVariant: number;
+    /** Design overrides chosen in the dashboard composer (tone, type, pos, hdr, photo). */
+    style?: { tone?: number; type?: number; pos?: number; hdr?: number; photo?: string };
   };
   slides: any[];
   caption: string;
@@ -110,8 +112,8 @@ export interface PreparedPost {
   rejectedAt?: string | null;
   attempts: number;
   error: string | null;
-  /** 'ai' for AI Studio posts (OpenAI); undefined for regular pipeline posts. */
-  source?: 'ai';
+  /** 'ai' for AI Studio posts, 'custom' for posts made in the dashboard composer. */
+  source?: 'ai' | 'custom';
   aiTextVia?: string;
   /** Repo-relative path of an AI-generated background image, if any. */
   aiBgImage?: string | null;

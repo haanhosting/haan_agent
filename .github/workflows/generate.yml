@@ -5,6 +5,11 @@ on:
     # 19:30 UTC = 00:30 PKT (Asia/Karachi UTC+5)
     - cron: '30 19 * * *'
   workflow_dispatch:
+    inputs:
+      render_only:
+        description: 'Only render posts that have no images yet (skip generating the daily batch)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -48,6 +53,7 @@ jobs:
         run: npx playwright install-deps chromium
 
       - name: Generate and Render Daily Posts
+        if: ${{ inputs.render_only != true }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}

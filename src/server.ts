@@ -7,7 +7,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 import { loadQueue, saveQueue, loadHistory, enqueuePosts, updatePostStatus, markStoryPosted } from './state/stateManager.js';
-import { generateDailyPosts, loadScheduleConfig, loadPillarsConfig } from './content/slotMapper.js';
+import { generateDailyPosts, loadScheduleConfig, loadPillarsConfig, PreparedPost } from './content/slotMapper.js';
 import { loadContentBank } from './content/bank.js';
 import { loadAiConfig } from './content/aiStudio.js';
 import {
@@ -21,6 +21,8 @@ import { publishPost, publishPostAsStory, getActivePublisherType } from './publi
 import { InstagramGraphClient, resolveGraphBaseUrl } from './publish/instagramGraph.js';
 import { loadTokenState } from './publish/tokenRefresh.js';
 import { getNextDayKarachi } from './schedule/scheduler.js';
+import { buildCustomPost } from './content/customPost.js';
+import { fetchInstagramAnalytics } from './publish/instagramAnalytics.js';
 
 const PORT = Number(process.env.PORT || 3000);
 
@@ -63,6 +65,33 @@ function readJsonBody(req: http.IncomingMessage): Promise<any> {
     });
     req.on('error', reject);
   });
+}
+
+/** Renders every slide of a post to media/<date>/ and fills in its image paths. */
+async function renderPostImages(post: PreparedPost): Promise<void> {
+  const dateDir = path.resolve(process.cwd(), 'media', post.date);
+  if (!fs.existsSync(dateDir)) fs.mkdirSync(dateDir, { recursive: true });
+  const images: string[] = [];
+  const imageUrls: string[] = [];
+  const slug = post.id.replace(`${post.date}-`, '');
+  for (let sIdx = 0; sIdx < post.slides.length; sIdx++) {
+    const filename = post.slides.length > 1 ? `${slug}-${sIdx + 1}.jpg` : `${slug}.jpg`;
+    const relPath = `media/${post.date}/${filename}`;
+    await renderSlide({
+      templateId: post.template,
+      paletteId: post.design.palette,
+      seed: post.design.seed,
+      decoration: post.design.decoration,
+      layoutVariant: post.design.layoutVariant,
+      data: post.slides[sIdx],
+      outputPath: path.join(dateDir, filename),
+      style: post.design.style
+    });
+    images.push(relPath);
+    imageUrls.push(getPublicMediaUrl(relPath));
+  }
+  post.images = images;
+  post.imageUrls = imageUrls;
 }
 
 function sendJson(res: http.ServerResponse, status: number, payload: any): void {
@@ -330,6 +359,74 @@ export function getDashboardHtml(): string {
       border-radius: 8px;
       font-size: 14px;
     }
+    input[type="time"], textarea {
+      background: #050914;
+      color: #fff;
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+    textarea { width: 100%; resize: vertical; line-height: 1.45; }
+    .composer {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    .composer.open { display: block; }
+    .composer h3 { margin: 0; font-size: 18px; }
+    .composer-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 12px; flex-wrap: wrap; }
+    .composer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+    .field > span { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .field input, .field select { width: 100%; }
+    .field small { color: var(--muted); font-size: 12px; }
+    .composer-sub { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 20px 0 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .slide-editor { border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 12px; background: rgba(255,255,255,0.02); }
+    .slide-editor-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-weight: 700; }
+    .link-btn { background: none; border: none; color: #f87171; cursor: pointer; font-size: 13px; font-weight: 600; padding: 0; }
+    .composer-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 18px; }
+    .composer-msg { font-size: 13px; color: var(--muted); }
+
+    /* Analytics */
+    .an-notice { background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 12px; padding: 14px 18px; margin-bottom: 20px; font-size: 14px; line-height: 1.55; }
+    .an-notice strong { color: #fbbf24; }
+    .an-kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .an-kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+    .an-kpi.locked { opacity: 0.55; }
+    .an-kpi-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .an-kpi-value { font-size: 28px; font-weight: 800; margin-top: 6px; color: #fff; font-variant-numeric: tabular-nums; }
+    .an-kpi-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .an-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; margin-bottom: 24px; }
+    .an-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; min-width: 0; }
+    .an-card h4 { margin: 0 0 2px; font-size: 15px; }
+    .an-card .an-cap { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+    .an-card svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .an-card svg text { fill: var(--muted); font-size: 11px; font-family: inherit; }
+    .an-bar { fill: #5b9bff; }
+    .an-bar:hover, .an-hit:hover + .an-dot { fill: #9cc3ff; }
+    .an-empty { color: var(--muted); font-size: 13px; padding: 28px 0; text-align: center; }
+    .an-hrow { display: grid; grid-template-columns: 130px 1fr 64px; gap: 12px; align-items: center; padding: 5px 0; font-size: 13px; }
+    .an-hrow .an-hlabel { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .an-htrack { height: 10px; }
+    .an-hfill { height: 10px; border-radius: 0 4px 4px 0; background: #5b9bff; min-width: 2px; }
+    .an-hval { text-align: right; font-variant-numeric: tabular-nums; color: var(--text); }
+    .an-table-wrap { overflow-x: auto; }
+    .an-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .an-table th { text-align: left; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; padding: 8px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; cursor: pointer; }
+    .an-table th.num, .an-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .an-table td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    .an-table img { width: 44px; height: 55px; object-fit: cover; border-radius: 6px; display: block; }
+    .an-table a { color: #7db1ff; text-decoration: none; }
+    .an-post-title { max-width: 360px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+    #an-tip { position: fixed; z-index: 50; pointer-events: none; display: none; background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font-size: 12px; color: var(--text); white-space: pre-line; box-shadow: 0 8px 24px rgba(0,0,0,0.5); max-width: 280px; }
+    .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    .seg button { background: transparent; color: var(--muted); border: none; padding: 8px 14px; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .seg button.on { background: var(--primary); color: #fff; }
     .grid-posts {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
@@ -507,6 +604,7 @@ export function getDashboardHtml(): string {
       <button class="tab-btn" onclick="switchTab('bank')">📚 Content Bank (<span id="tab-bank-count">72</span>)</button>
       <button class="tab-btn" onclick="switchTab('doctor')">🩺 Doctor & Brand</button>
       <button class="tab-btn" onclick="switchTab('ai')">🤖 AI Studio (<span id="tab-ai-count">0</span>)</button>
+      <button class="tab-btn" onclick="switchTab('analytics')">📊 Analytics</button>
     </div>
   </header>
 
@@ -517,13 +615,124 @@ export function getDashboardHtml(): string {
     <section id="sec-queue" class="section active">
       <div class="toolbar">
         <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-          <strong>Generate & Render Posts for Date:</strong>
+          <strong>Generate for date:</strong>
           <input type="date" id="gen-date" />
+          <select id="gen-count" onchange="updateGenerateLabel()" title="How many posts to generate from the daily schedule">
+            <option value="1">1 post</option>
+            <option value="2">2 posts</option>
+            <option value="3">3 posts</option>
+            <option value="4">4 posts</option>
+            <option value="5" selected>5 posts</option>
+          </select>
           <button class="btn" id="btn-generate" onclick="triggerGenerate()">⚡ Generate & Render 5 Posts</button>
+          <button class="btn btn-secondary" onclick="openComposer('single')">＋ Single Post</button>
+          <button class="btn btn-secondary" onclick="openComposer('carousel')">＋ Carousel Post</button>
         </div>
         <div style="display:flex; gap:10px; align-items:center;">
           <span style="font-size:13px; color:var(--muted);">Uploaded & rejected posts are automatically moved to their tabs.</span>
           <button class="btn btn-secondary" onclick="loadState()">↻ Refresh</button>
+        </div>
+      </div>
+
+      <!-- Post composer (single / carousel) -->
+      <div class="composer" id="composer">
+        <div class="composer-head">
+          <h3 id="composer-title">Create a single post</h3>
+          <div class="seg">
+            <button id="composer-src-custom" class="on" onclick="setComposerSource('custom')">Write my own</button>
+            <button id="composer-src-bank" onclick="setComposerSource('bank')">Pick from content bank</button>
+          </div>
+        </div>
+
+        <div class="composer-grid">
+          <label class="field"><span>Date</span><input type="date" id="cp-date" /></label>
+          <label class="field"><span>Time (Pakistan)</span><input type="time" id="cp-time" value="18:00" /></label>
+          <label class="field"><span>Topic</span>
+            <select id="cp-pillar">
+              <option value="">Any topic</option>
+              <option value="tips">Tips</option>
+              <option value="educational">Educational</option>
+              <option value="growth">Growth</option>
+              <option value="offers">Offers</option>
+              <option value="engagement">Engagement</option>
+              <option value="trust">Trust</option>
+              <option value="quotes">Quotes</option>
+            </select>
+          </label>
+          <label class="field" id="cp-template-field"><span>Layout</span>
+            <select id="cp-template" onchange="updateComposerHints()">
+              <option value="auto">Automatic</option>
+              <option value="T01-bold-statement">Bold statement</option>
+              <option value="T12-minimal-editorial">Minimal editorial</option>
+              <option value="T19-photo-diagonal-hero">Photo hero</option>
+              <option value="T02-split-card">Headline + card</option>
+              <option value="T06-quote-card">Quote</option>
+              <option value="T03-checklist">Checklist</option>
+              <option value="T21-steps-timeline">Numbered steps</option>
+              <option value="T10-question-poll">Question poll</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="cp-custom">
+          <div id="cp-slides"></div>
+          <button class="btn btn-secondary" id="cp-add-slide" onclick="addComposerSlide()" style="display:none;">＋ Add slide</button>
+          <div class="composer-grid" style="margin-top:16px;">
+            <label class="field" style="grid-column: 1 / -1;"><span>Caption</span>
+              <textarea id="cp-caption" rows="3" placeholder="Leave empty to build the caption from the headline and text"></textarea>
+            </label>
+            <label class="field" style="grid-column: 1 / -1;"><span>Hashtags</span>
+              <input type="text" id="cp-hashtags" placeholder="#HaanHosting #WebHosting #VPS" />
+            </label>
+          </div>
+        </div>
+        <div id="cp-bank" style="display:none;">
+          <p class="composer-msg" id="cp-bank-info" style="margin:0;"></p>
+        </div>
+
+        <div class="composer-sub">Look</div>
+        <div class="composer-grid">
+          <label class="field"><span>Background photo</span>
+            <select id="cp-photo">
+              <option value="auto">Automatic (matches topic)</option>
+              <option value="work">Desk & laptop</option>
+              <option value="city">City & skyline</option>
+              <option value="light">Abstract lights</option>
+            </select>
+          </label>
+          <label class="field"><span>Colour tone</span>
+            <select id="cp-tone">
+              <option value="auto">Automatic</option>
+              <option value="0">Navy · blue accent</option>
+              <option value="1">Black · sky accent</option>
+              <option value="2">Deep teal · mint accent</option>
+              <option value="3">Indigo · violet accent</option>
+              <option value="4">Graphite · amber accent</option>
+              <option value="5">Royal blue · sky accent</option>
+            </select>
+          </label>
+          <label class="field"><span>Headline style</span>
+            <select id="cp-type">
+              <option value="auto">Automatic</option>
+              <option value="0">Rounded (Poppins)</option>
+              <option value="1">Condensed capitals (Oswald)</option>
+              <option value="2">Geometric (Space Grotesk)</option>
+            </select>
+          </label>
+          <label class="field"><span>Text position</span>
+            <select id="cp-pos">
+              <option value="auto">Automatic</option>
+              <option value="2">Top</option>
+              <option value="0">Centre</option>
+              <option value="1">Bottom</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="composer-actions">
+          <button class="btn" id="cp-submit" onclick="submitComposer()">Create & Render Post</button>
+          <button class="btn btn-secondary" onclick="closeComposer()">Cancel</button>
+          <span class="composer-msg" id="cp-msg"></span>
         </div>
       </div>
       <div class="grid-posts" id="queue-grid"></div>
@@ -688,6 +897,23 @@ export function getDashboardHtml(): string {
       </div>
       <div class="grid-posts" id="ai-grid"></div>
     </section>
+    <!-- TAB 8: ANALYTICS -->
+    <section id="sec-analytics" class="section">
+      <div class="toolbar">
+        <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+          <strong>📊 Instagram Analytics</strong>
+          <div class="seg" id="an-range">
+            <button onclick="loadAnalytics(7)">7 days</button>
+            <button onclick="loadAnalytics(14)">14 days</button>
+            <button class="on" onclick="loadAnalytics(28)">28 days</button>
+          </div>
+          <span style="color:var(--muted); font-size:13px;" id="an-asof"></span>
+        </div>
+        <button class="btn btn-secondary" onclick="loadAnalytics(analyticsDays)">↻ Refresh</button>
+      </div>
+      <div id="an-body"><div class="an-empty">Open this tab to load analytics.</div></div>
+      <div id="an-tip"></div>
+    </section>
   </main>
 
   <div class="modal-backdrop" id="dryrun-modal" onclick="if(event.target===this) closeModal()">
@@ -707,11 +933,12 @@ export function getDashboardHtml(): string {
     function switchTab(tab) {
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-      const map = { queue: 0, published: 1, rejected: 2, templates: 3, bank: 4, doctor: 5, ai: 6 };
+      const map = { queue: 0, published: 1, rejected: 2, templates: 3, bank: 4, doctor: 5, ai: 6, analytics: 7 };
       if (map[tab] !== undefined) {
         document.querySelectorAll('.tab-btn')[map[tab]].classList.add('active');
       }
       document.getElementById('sec-' + tab).classList.add('active');
+      if (tab === 'analytics' && !analyticsData) loadAnalytics(analyticsDays);
     }
 
     // Identifies a post by its content, so a re-generated copy of something
@@ -1128,7 +1355,7 @@ export function getDashboardHtml(): string {
           <div class="post-card">
             <div class="post-top">
               <strong>\${post.id}</strong>
-              <span class="badge \${post.format === 'carousel' ? 'badge-emerald' : ''}">\${post.source === 'ai' ? '🤖 AI · ' : ''}\${post.pillar} · \${post.format}</span>
+              <span class="badge \${post.format === 'carousel' ? 'badge-emerald' : ''}">\${post.source === 'ai' ? '🤖 AI · ' : post.source === 'custom' ? '✍️ Custom · ' : ''}\${post.pillar} · \${post.format}</span>
             </div>
             \${buildPostSlideViewer(post, 'q-')}
             <div class="post-body">
@@ -1339,7 +1566,7 @@ export function getDashboardHtml(): string {
         const res = await fetch('/api/generate', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ date })
+          body: JSON.stringify({ date, count: Number(document.getElementById('gen-count').value) || 5 })
         });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Failed');
@@ -1351,9 +1578,407 @@ export function getDashboardHtml(): string {
         alert('Error: ' + e.message);
       } finally {
         btn.disabled = false;
-        btn.textContent = '⚡ Generate & Render 5 Posts';
+        updateGenerateLabel();
       }
     }
+
+    // ------------------------------------------------------------------
+    // Post composer (single / carousel)
+    // ------------------------------------------------------------------
+    let composerFormat = 'single';
+    let composerSource = 'custom';
+    let composerSlides = [];
+
+    function escAttr(v) {
+      return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function updateGenerateLabel() {
+      const n = Number(document.getElementById('gen-count').value) || 5;
+      document.getElementById('btn-generate').textContent = '⚡ Generate & Render ' + n + (n === 1 ? ' Post' : ' Posts');
+    }
+
+    function blankSlide() {
+      return { label: '', headline: '', body: '', highlight: '', points: '' };
+    }
+
+    function openComposer(format) {
+      composerFormat = format;
+      composerSlides = format === 'carousel' ? [blankSlide(), blankSlide(), blankSlide()] : [blankSlide()];
+      document.getElementById('composer-title').textContent = format === 'carousel' ? 'Create a carousel post' : 'Create a single post';
+      document.getElementById('cp-date').value = document.getElementById('gen-date').value || appState.nextDay;
+      document.getElementById('cp-template-field').style.display = format === 'carousel' ? 'none' : '';
+      document.getElementById('cp-add-slide').style.display = format === 'carousel' ? '' : 'none';
+      document.getElementById('cp-msg').textContent = '';
+      ['cp-template', 'cp-photo', 'cp-tone', 'cp-type', 'cp-pos'].forEach(id => { document.getElementById(id).value = 'auto'; });
+      ['cp-caption', 'cp-hashtags', 'cp-pillar'].forEach(id => { document.getElementById(id).value = ''; });
+      setComposerSource('custom');
+      document.getElementById('composer').classList.add('open');
+      document.getElementById('composer').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function closeComposer() {
+      document.getElementById('composer').classList.remove('open');
+    }
+
+    function setComposerSource(source) {
+      composerSource = source;
+      document.getElementById('composer-src-custom').classList.toggle('on', source === 'custom');
+      document.getElementById('composer-src-bank').classList.toggle('on', source === 'bank');
+      document.getElementById('cp-custom').style.display = source === 'custom' ? '' : 'none';
+      document.getElementById('cp-bank').style.display = source === 'bank' ? '' : 'none';
+      document.getElementById('cp-template-field').style.display = source === 'custom' && composerFormat === 'single' ? '' : 'none';
+      document.getElementById('cp-pillar').onchange = updateBankInfo;
+      if (source === 'custom') renderComposerSlides();
+      updateBankInfo();
+    }
+
+    // How many content-bank posts of this kind are not in the queue yet.
+    function updateBankInfo() {
+      if (composerSource !== 'bank') return;
+      const pillar = document.getElementById('cp-pillar').value;
+      const used = new Set((appState.queue || []).map(postContentKey));
+      const free = (appState.bank || []).filter(b => b.format === composerFormat && (!pillar || b.pillar === pillar) && !used.has(postContentKey(b)));
+      document.getElementById('cp-bank-info').textContent = free.length
+        ? free.length + ' unused ' + composerFormat + ' post' + (free.length === 1 ? '' : 's') + ' available' + (pillar ? ' in "' + pillar + '"' : '') + '. One will be picked, so nothing already queued or posted is repeated.'
+        : 'No unused ' + composerFormat + ' posts left' + (pillar ? ' in "' + pillar + '"' : '') + '. Pick another topic or write your own.';
+    }
+
+    function readComposerSlides() {
+      document.querySelectorAll('#cp-slides .slide-editor').forEach((el, i) => {
+        if (!composerSlides[i]) return;
+        el.querySelectorAll('[data-f]').forEach(input => { composerSlides[i][input.dataset.f] = input.value; });
+      });
+    }
+
+    function updateComposerHints() {
+      const t = document.getElementById('cp-template').value;
+      const hint = document.getElementById('cp-points-hint');
+      if (!hint) return;
+      hint.textContent = t === 'T10-question-poll' ? 'Answer options, one per line (2 to 4).'
+        : t === 'T21-steps-timeline' ? 'Steps in order, one per line (2 to 4).'
+        : t === 'T03-checklist' ? 'Checklist items, one per line (2 to 5).'
+        : 'Optional. One per line; adding points turns an automatic layout into a checklist.';
+      const hl = document.getElementById('cp-highlight-label');
+      if (hl) hl.textContent = t === 'T06-quote-card' ? 'Quote author' : 'Highlight line (optional)';
+    }
+
+    function renderComposerSlides() {
+      const single = composerFormat === 'single';
+      document.getElementById('cp-slides').innerHTML = composerSlides.map((s, i) => {
+        return '<div class="slide-editor">'
+          + (single ? '' : '<div class="slide-editor-head"><span>Slide ' + (i + 1) + (i === 0 ? ' · cover' : '') + '</span>'
+            + (composerSlides.length > 2 ? '<button class="link-btn" onclick="removeComposerSlide(' + i + ')">Remove</button>' : '') + '</div>')
+          + '<div class="composer-grid" style="margin-bottom:0;">'
+          + '<label class="field"><span>Category label</span><input type="text" data-f="label" maxlength="28" placeholder="e.g. WordPress tip" value="' + escAttr(s.label) + '" /></label>'
+          + '<label class="field" style="grid-column: span 2;"><span>Headline</span><input type="text" data-f="headline" maxlength="110" placeholder="The main line on the image" value="' + escAttr(s.headline) + '" /></label>'
+          + '<label class="field" style="grid-column: 1 / -1;"><span>Text</span><textarea data-f="body" rows="2" maxlength="260" placeholder="One or two supporting sentences">' + escAttr(s.body) + '</textarea></label>'
+          + '<label class="field" style="grid-column: span 2;"><span>Points</span><textarea data-f="points" rows="3" placeholder="One per line">' + escAttr(s.points) + '</textarea>'
+          + (single ? '<small id="cp-points-hint"></small>' : '<small>Optional bullet points for this slide, one per line.</small>') + '</label>'
+          + (single ? '<label class="field"><span id="cp-highlight-label">Highlight line (optional)</span><input type="text" data-f="highlight" maxlength="80" value="' + escAttr(s.highlight) + '" /></label>' : '')
+          + '</div></div>';
+      }).join('');
+      updateComposerHints();
+    }
+
+    function addComposerSlide() {
+      readComposerSlides();
+      if (composerSlides.length >= 8) { alert('A carousel can have at most 8 slides.'); return; }
+      composerSlides.push(blankSlide());
+      renderComposerSlides();
+    }
+
+    function removeComposerSlide(i) {
+      readComposerSlides();
+      composerSlides.splice(i, 1);
+      renderComposerSlides();
+    }
+
+    async function submitComposer() {
+      const btn = document.getElementById('cp-submit');
+      const msg = document.getElementById('cp-msg');
+      readComposerSlides();
+      const payload = {
+        format: composerFormat,
+        source: composerSource,
+        date: document.getElementById('cp-date').value,
+        time: document.getElementById('cp-time').value,
+        pillar: document.getElementById('cp-pillar').value,
+        template: document.getElementById('cp-template').value,
+        style: {
+          photo: document.getElementById('cp-photo').value,
+          tone: document.getElementById('cp-tone').value,
+          type: document.getElementById('cp-type').value,
+          pos: document.getElementById('cp-pos').value
+        },
+        slides: composerSlides.map(s => ({
+          label: s.label, headline: s.headline, body: s.body, highlight: s.highlight,
+          points: String(s.points || '').split('\\n').map(p => p.trim()).filter(Boolean)
+        })),
+        caption: document.getElementById('cp-caption').value,
+        hashtags: document.getElementById('cp-hashtags').value
+      };
+      btn.disabled = true;
+      btn.textContent = '⏳ Creating...';
+      msg.textContent = '';
+      try {
+        const data = await postJson('/api/create-post', payload);
+        await loadState();
+        closeComposer();
+        if (data.rendered === false) {
+          alert(data.renderDispatched === false
+            ? 'Post ' + data.postId + ' was added to the queue, but the render workflow could not be started:\\n' + data.renderError
+            : 'Post ' + data.postId + ' was added to the queue. Its image is being rendered on GitHub Actions and appears in about 3-4 minutes; press Refresh to see it.');
+        }
+      } catch (e) {
+        msg.textContent = '⚠️ ' + e.message;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Create & Render Post';
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // Analytics
+    // ------------------------------------------------------------------
+    let analyticsData = null;
+    let analyticsDays = 28;
+    let analyticsSort = 'interactions';
+    const PKT_OFFSET_MS = 5 * 3600 * 1000;
+
+    function fmtNum(n) {
+      if (n === null || n === undefined || isNaN(n)) return '—';
+      const a = Math.abs(n);
+      if (a >= 1000000) return (n / 1000000).toFixed(1).replace('.0', '') + 'M';
+      if (a >= 10000) return (n / 1000).toFixed(1).replace('.0', '') + 'K';
+      return Number.isInteger(n) ? n.toLocaleString('en-US') : n.toFixed(1);
+    }
+
+    async function loadAnalytics(days) {
+      analyticsDays = days || 28;
+      document.querySelectorAll('#an-range button').forEach(b => b.classList.toggle('on', b.textContent.indexOf(analyticsDays + ' ') === 0));
+      const body = document.getElementById('an-body');
+      body.innerHTML = '<div class="an-empty">Loading analytics from Instagram…</div>';
+      try {
+        const res = await fetch('/api/analytics?days=' + analyticsDays);
+        analyticsData = await res.json();
+        if (!res.ok) throw new Error(analyticsData.error || 'Failed');
+      } catch (e) {
+        analyticsData = { ok: false, error: e.message };
+      }
+      renderAnalytics();
+    }
+
+    function pktDate(ts) { return new Date(new Date(ts).getTime() + PKT_OFFSET_MS); }
+    function dayKey(d) { return d.toISOString().slice(0, 10); }
+    function shortDay(key) { const p = key.split('-'); return Number(p[2]) + '/' + Number(p[1]); }
+
+    // Vertical bars: one series, thin rounded marks, hover tooltip per bar.
+    function barChartSvg(items, opts) {
+      opts = opts || {};
+      const W = 560, H = 210, L = 38, R = 8, T = 10, B = 26;
+      let max = Math.max(1, Math.max.apply(null, items.map(i => i.value)));
+      if (Number.isInteger(max) && max % 2 === 1 && max > 1) max += 1; // whole-number midpoint for counts
+      const step = (W - L - R) / Math.max(1, items.length);
+      const bw = Math.max(3, Math.min(26, step - 2));
+      const y = v => T + (H - T - B) * (1 - v / max);
+      let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img">';
+      [0, 0.5, 1].forEach(f => {
+        const yy = y(max * f);
+        svg += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + yy + '" y2="' + yy + '" stroke="rgba(255,255,255,0.08)" />'
+          + '<text x="' + (L - 6) + '" y="' + (yy + 4) + '" text-anchor="end">' + fmtNum(Math.round(max * f * 10) / 10) + '</text>';
+      });
+      const every = Math.ceil(items.length / (opts.maxLabels || 8));
+      items.forEach((it, i) => {
+        const x = L + step * i + (step - bw) / 2;
+        const h = Math.max(it.value > 0 ? 2 : 0, H - B - y(it.value));
+        const r = Math.min(4, bw / 2, h);
+        const top = H - B - h;
+        if (h > 0) {
+          svg += '<path class="an-bar" data-tip="' + escAttr(it.tip || (it.label + ': ' + fmtNum(it.value))) + '" d="M' + x + ' ' + (H - B) + ' V' + (top + r) + ' Q' + x + ' ' + top + ' ' + (x + r) + ' ' + top + ' H' + (x + bw - r) + ' Q' + (x + bw) + ' ' + top + ' ' + (x + bw) + ' ' + (top + r) + ' V' + (H - B) + ' Z" />';
+        }
+        svg += '<rect x="' + (L + step * i) + '" y="' + T + '" width="' + step + '" height="' + (H - T - B) + '" fill="transparent" data-tip="' + escAttr(it.tip || (it.label + ': ' + fmtNum(it.value))) + '" />';
+        if (i % every === 0) svg += '<text x="' + (x + bw / 2) + '" y="' + (H - 8) + '" text-anchor="middle">' + escAttr(it.label) + '</text>';
+      });
+      return svg + '</svg>';
+    }
+
+    // Line: one series, 2px stroke, hover targets wider than the points.
+    function lineChartSvg(points) {
+      const W = 560, H = 210, L = 38, R = 10, T = 10, B = 26;
+      const max = Math.max(1, Math.max.apply(null, points.map(p => p.value)));
+      const x = i => L + (W - L - R) * (points.length === 1 ? 0.5 : i / (points.length - 1));
+      const y = v => T + (H - T - B) * (1 - v / max);
+      let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img">';
+      [0, 0.5, 1].forEach(f => {
+        const yy = y(max * f);
+        svg += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + yy + '" y2="' + yy + '" stroke="rgba(255,255,255,0.08)" />'
+          + '<text x="' + (L - 6) + '" y="' + (yy + 4) + '" text-anchor="end">' + fmtNum(Math.round(max * f)) + '</text>';
+      });
+      svg += '<path d="' + points.map((p, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(p.value)).join(' ') + '" fill="none" stroke="#5b9bff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />';
+      const every = Math.ceil(points.length / 8);
+      const slot = (W - L - R) / Math.max(1, points.length);
+      points.forEach((p, i) => {
+        svg += '<rect class="an-hit" x="' + (x(i) - slot / 2) + '" y="' + T + '" width="' + slot + '" height="' + (H - T - B) + '" fill="transparent" data-tip="' + escAttr(p.label + ': ' + fmtNum(p.value)) + '" />'
+          + '<circle class="an-dot" cx="' + x(i) + '" cy="' + y(p.value) + '" r="' + (points.length > 20 ? 2.5 : 4) + '" fill="#5b9bff" stroke="#0f172a" stroke-width="2" pointer-events="none" />';
+        if (i % every === 0) svg += '<text x="' + x(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + escAttr(p.label) + '</text>';
+      });
+      return svg + '</svg>';
+    }
+
+    // Horizontal bars with direct value labels.
+    function hBarsHtml(rows, unit) {
+      if (!rows.length) return '<div class="an-empty">No data yet.</div>';
+      const max = Math.max(1, Math.max.apply(null, rows.map(r => r.value)));
+      return rows.map(r => '<div class="an-hrow" data-tip="' + escAttr(r.label + ': ' + fmtNum(r.value) + (unit ? ' ' + unit : '') + (r.note ? '\\n' + r.note : '')) + '">'
+        + '<span class="an-hlabel">' + escAttr(r.label) + '</span>'
+        + '<div class="an-htrack"><div class="an-hfill" style="width:' + (r.value / max * 100) + '%"></div></div>'
+        + '<span class="an-hval">' + fmtNum(r.value) + '</span></div>').join('');
+    }
+
+    function anCard(title, caption, inner) {
+      return '<div class="an-card"><h4>' + title + '</h4><div class="an-cap">' + caption + '</div>' + inner + '</div>';
+    }
+
+    function kpi(label, value, sub, locked) {
+      return '<div class="an-kpi' + (locked ? ' locked' : '') + '"><div class="an-kpi-label">' + label + '</div><div class="an-kpi-value">'
+        + (locked ? '—' : fmtNum(value)) + '</div><div class="an-kpi-sub">' + (locked ? 'Needs insights permission' : (sub || '&nbsp;')) + '</div></div>';
+    }
+
+    function sortAnalytics(key) { analyticsSort = key; renderAnalytics(); }
+
+    function renderAnalytics() {
+      const d = analyticsData;
+      const body = document.getElementById('an-body');
+      if (!d) return;
+      if (!d.ok) {
+        body.innerHTML = '<div class="an-notice"><strong>Analytics are not available here.</strong><br>' + escAttr(d.error || 'Unknown error')
+          + '<br>Analytics read from Instagram with the same token used for publishing. On the hosted dashboard, add <code>IG_ACCESS_TOKEN</code> and <code>IG_USER_ID</code> to the Cloudflare Pages environment variables.</div>';
+        document.getElementById('an-asof').textContent = '';
+        return;
+      }
+      document.getElementById('an-asof').textContent = 'As of ' + new Date(d.fetchedAt).toLocaleString() + (d.account ? ' · @' + d.account.username : '');
+
+      const cutoff = Date.now() - d.days * 86400000;
+      const byMediaId = {};
+      (appState.queue || []).forEach(p => { if (p.igMediaId) byMediaId[p.igMediaId] = p; });
+      const posts = (d.media || []).map(m => {
+        const q = byMediaId[m.id];
+        const ins = m.insights || {};
+        return {
+          id: m.id, permalink: m.permalink, timestamp: m.timestamp,
+          title: (q && q.slides && q.slides[0] && (q.slides[0].headline || q.slides[0].question)) || m.caption || '(no caption)',
+          image: q && q.images && q.images[0] ? '/' + q.images[0] : '',
+          pillar: q ? q.pillar : 'other', format: m.type === 'CAROUSEL_ALBUM' ? 'Carousel' : m.type === 'VIDEO' ? 'Video' : 'Image',
+          likes: m.likes, comments: m.comments,
+          interactions: ins.total_interactions !== undefined ? ins.total_interactions : m.likes + m.comments,
+          reach: ins.reach, views: ins.views, shares: ins.shares, saved: ins.saved
+        };
+      });
+      const inRange = posts.filter(p => new Date(p.timestamp).getTime() >= cutoff);
+      const sum = (arr, k) => arr.reduce((a, p) => a + (Number(p[k]) || 0), 0);
+      const followers = d.account ? d.account.followers_count : null;
+      const likes = sum(inRange, 'likes'), comments = sum(inRange, 'comments');
+      const avgInteractions = inRange.length ? sum(inRange, 'interactions') / inRange.length : 0;
+      const locked = !d.insightsAvailable;
+      const t = d.totals || {};
+      const dayLabel = 'last ' + d.days + ' days';
+
+      let html = '';
+      if (locked) {
+        html += '<div class="an-notice"><strong>Views, reach, saves and shares are locked.</strong> Instagram answered: “' + escAttr(d.insightsError) + '”.<br>'
+          + 'The access token can publish and read likes and comments, but it was created without the insights permission. To unlock the full dashboard, add <code>instagram_manage_insights</code> '
+          + '(or <code>instagram_business_manage_insights</code> for an Instagram-Login token) to the app in the Meta developer portal, generate a new token, and replace <code>IG_ACCESS_TOKEN</code>. '
+          + 'Everything below already works from the data Instagram does allow.</div>';
+      }
+      if (d.accountError) html += '<div class="an-notice"><strong>Account details could not be read:</strong> ' + escAttr(d.accountError) + '</div>';
+      if (d.mediaError) html += '<div class="an-notice"><strong>Posts could not be read:</strong> ' + escAttr(d.mediaError) + '</div>';
+
+      html += '<div class="an-kpis">'
+        + kpi('Followers', followers, d.account ? 'Following ' + fmtNum(d.account.follows_count) : '')
+        + kpi('Posts published', inRange.length, dayLabel + ' · ' + fmtNum(d.account ? d.account.media_count : null) + ' all time')
+        + kpi('Likes', likes, dayLabel)
+        + kpi('Comments', comments, dayLabel)
+        + kpi('Avg. interactions / post', Math.round(avgInteractions * 10) / 10, dayLabel)
+        + kpi('Engagement rate', null, '', false).replace('—', followers && inRange.length ? (avgInteractions / followers * 100).toFixed(2) + '%' : '—').replace('&nbsp;', 'avg. interactions ÷ followers')
+        + kpi('Views', t.views, dayLabel, locked)
+        + kpi('Reach', t.reach, 'accounts, ' + dayLabel, locked)
+        + kpi('Accounts engaged', t.accounts_engaged, dayLabel, locked)
+        + kpi('Total interactions', t.total_interactions, dayLabel, locked)
+        + kpi('Shares', t.shares, dayLabel, locked)
+        + kpi('Saves', t.saves, dayLabel, locked)
+        + kpi('Profile link taps', t.profile_links_taps, dayLabel, locked)
+        + kpi('New followers', t.follows, t.unfollows !== undefined ? fmtNum(t.unfollows) + ' unfollowed' : dayLabel, locked)
+        + '</div>';
+
+      // Daily buckets (Pakistan time)
+      const days = [];
+      for (let i = d.days - 1; i >= 0; i--) days.push(dayKey(new Date(Date.now() + PKT_OFFSET_MS - i * 86400000)));
+      const perDay = {}; days.forEach(k => { perDay[k] = { posts: 0, interactions: 0 }; });
+      inRange.forEach(p => { const k = dayKey(pktDate(p.timestamp)); if (perDay[k]) { perDay[k].posts++; perDay[k].interactions += p.interactions; } });
+
+      let charts = '';
+      if (d.series && d.series.reach && d.series.reach.length) {
+        charts += anCard('Daily reach', 'Accounts that saw any of your content, per day', lineChartSvg(d.series.reach.map(p => ({ label: shortDay(p.date), value: p.value }))));
+      }
+      if (d.series && d.series.follower_count && d.series.follower_count.length) {
+        charts += anCard('New followers per day', 'Follows gained each day', barChartSvg(d.series.follower_count.map(p => ({ label: shortDay(p.date), value: p.value }))));
+      }
+      charts += anCard('Interactions per day', 'Likes and comments on posts published that day (Pakistan time)',
+        inRange.length ? barChartSvg(days.map(k => ({ label: shortDay(k), value: perDay[k].interactions, tip: k + '\\n' + perDay[k].interactions + ' interactions on ' + perDay[k].posts + ' post(s)' }))) : '<div class="an-empty">No posts in this period.</div>');
+      charts += anCard('Posts published per day', 'How consistently the account posted',
+        inRange.length ? barChartSvg(days.map(k => ({ label: shortDay(k), value: perDay[k].posts, tip: k + ': ' + perDay[k].posts + ' post(s)' }))) : '<div class="an-empty">No posts in this period.</div>');
+
+      const group = (keyFn, order) => {
+        const g = {};
+        inRange.forEach(p => { const k = keyFn(p); (g[k] = g[k] || []).push(p); });
+        const rows = Object.keys(g).map(k => ({ label: k, value: Math.round(sum(g[k], 'interactions') / g[k].length * 10) / 10, note: g[k].length + ' post(s)' }));
+        return order ? order.filter(k => g[k]).map(k => rows.find(r => r.label === k)) : rows.sort((a, b) => b.value - a.value);
+      };
+      const weekdays = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+      charts += anCard('Best weekday to post', 'Average interactions per post, by day published', hBarsHtml(group(p => weekdays[(pktDate(p.timestamp).getUTCDay() + 6) % 7], weekdays), 'avg. interactions'));
+      const hourRows = group(p => { const h = pktDate(p.timestamp).getUTCHours(); return (h < 10 ? '0' : '') + h + ':00'; }).sort((a, b) => a.label < b.label ? -1 : 1);
+      charts += anCard('Best hour to post', 'Average interactions per post, by hour published (Pakistan time)', hBarsHtml(hourRows, 'avg. interactions'));
+      charts += anCard('Topics that perform', 'Average interactions per post, by content topic', hBarsHtml(group(p => p.pillar), 'avg. interactions'));
+      charts += anCard('Single image vs carousel', 'Average interactions per post, by format', hBarsHtml(group(p => p.format), 'avg. interactions'));
+      const demo = d.demographics || {};
+      if (demo.country && demo.country.length) charts += anCard('Followers by country', 'Top countries', hBarsHtml(demo.country.slice(0, 8).map(r => ({ label: r.key, value: r.value })), 'followers'));
+      if (demo.age && demo.age.length) charts += anCard('Followers by age', 'Age groups', hBarsHtml(demo.age.slice().sort((a, b) => a.key < b.key ? -1 : 1).map(r => ({ label: r.key, value: r.value })), 'followers'));
+      if (demo.gender && demo.gender.length) charts += anCard('Followers by gender', 'As reported by Instagram', hBarsHtml(demo.gender.map(r => ({ label: r.key === 'F' ? 'Women' : r.key === 'M' ? 'Men' : 'Not stated', value: r.value })), 'followers'));
+      html += '<div class="an-grid">' + charts + '</div>';
+
+      // Posts table
+      const cols = [['interactions', 'Interactions'], ['likes', 'Likes'], ['comments', 'Comments']];
+      if (!locked) cols.push(['views', 'Views'], ['reach', 'Reach'], ['saved', 'Saves'], ['shares', 'Shares']);
+      const sorted = posts.slice().sort((a, b) => analyticsSort === 'date'
+        ? new Date(b.timestamp) - new Date(a.timestamp)
+        : (Number(b[analyticsSort]) || 0) - (Number(a[analyticsSort]) || 0) || new Date(b.timestamp) - new Date(a.timestamp));
+      const arrow = k => analyticsSort === k ? ' ▾' : '';
+      html += '<div class="an-card"><h4>All recent posts</h4><div class="an-cap">The ' + posts.length + ' most recent posts on the account. Click a column to sort.</div><div class="an-table-wrap"><table class="an-table"><thead><tr>'
+        + '<th></th><th>Post</th><th onclick="sortAnalytics(\\'date\\')">Published' + arrow('date') + '</th><th>Format</th><th>Topic</th>'
+        + cols.map(c => '<th class="num" onclick="sortAnalytics(\\'' + c[0] + '\\')">' + c[1] + arrow(c[0]) + '</th>').join('') + '<th></th></tr></thead><tbody>'
+        + (sorted.length ? sorted.map(p => '<tr><td>' + (p.image ? '<img src="' + escAttr(p.image) + '" alt="" loading="lazy" />' : '') + '</td>'
+          + '<td><div class="an-post-title" title="' + escAttr(p.title) + '">' + escAttr(p.title) + '</div></td>'
+          + '<td style="white-space:nowrap;">' + pktDate(p.timestamp).toISOString().slice(0, 16).replace('T', ' ') + '</td><td>' + p.format + '</td><td>' + escAttr(p.pillar) + '</td>'
+          + cols.map(c => '<td class="num">' + fmtNum(p[c[0]]) + '</td>').join('')
+          + '<td>' + (p.permalink ? '<a href="' + escAttr(p.permalink) + '" target="_blank" rel="noopener">Open ↗</a>' : '') + '</td></tr>').join('')
+          : '<tr><td colspan="12" class="an-empty">No posts found.</td></tr>')
+        + '</tbody></table></div></div>';
+
+      body.innerHTML = html;
+    }
+
+    // One shared tooltip for every chart mark.
+    document.addEventListener('mousemove', e => {
+      const tip = document.getElementById('an-tip');
+      if (!tip) return;
+      const el = e.target && e.target.closest ? e.target.closest('#sec-analytics [data-tip]') : null;
+      if (!el) { tip.style.display = 'none'; return; }
+      tip.textContent = el.getAttribute('data-tip');
+      tip.style.display = 'block';
+      tip.style.left = Math.min(window.innerWidth - tip.offsetWidth - 12, e.clientX + 14) + 'px';
+      tip.style.top = (e.clientY + 16) + 'px';
+    });
 
     async function toggleApprove(postId) {
       await fetch('/api/toggle-approve', {
@@ -1660,46 +2285,47 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'POST' && pathname === '/api/generate') {
       const body = await readJsonBody(req);
       const targetDate = body.date || getNextDayKarachi();
+      const count = Math.min(5, Math.max(1, Number(body.count) || 5));
       const history = loadHistory();
       const existingQueue = loadQueue();
       const newPosts = await generateDailyPosts({
         date: targetDate,
         history,
-        postsPerDay: 5,
+        postsPerDay: count,
         existingQueue,
         allowNewBatch: true
       });
 
-      const dateDir = path.resolve(process.cwd(), 'media', targetDate);
-      if (!fs.existsSync(dateDir)) fs.mkdirSync(dateDir, { recursive: true });
-
-      for (const post of newPosts) {
-        const images: string[] = [];
-        const imageUrls: string[] = [];
-        const slug = post.id.replace(`${post.date}-`, '');
-        for (let sIdx = 0; sIdx < post.slides.length; sIdx++) {
-          const filename = post.slides.length > 1 ? `${slug}-${sIdx + 1}.jpg` : `${slug}.jpg`;
-          const relPath = `media/${post.date}/${filename}`;
-          const outPath = path.join(dateDir, filename);
-          await renderSlide({
-            templateId: post.template,
-            paletteId: post.design.palette,
-            seed: post.design.seed,
-            decoration: post.design.decoration,
-            layoutVariant: post.design.layoutVariant,
-            data: post.slides[sIdx],
-            outputPath: outPath
-          });
-          images.push(relPath);
-          imageUrls.push(getPublicMediaUrl(relPath));
-        }
-        post.images = images;
-        post.imageUrls = imageUrls;
-      }
-
+      for (const post of newPosts) await renderPostImages(post);
       await closeBrowser();
       const enqueueRes = enqueuePosts(newPosts, { prepend: true });
       sendJson(res, 200, { ok: true, count: enqueueRes.added, posts: newPosts.map(p => p.id) });
+      return;
+    }
+
+    if (req.method === 'POST' && pathname === '/api/create-post') {
+      const body = await readJsonBody(req);
+      let post;
+      try {
+        post = buildCustomPost(body, { bank: loadContentBank(), queue: loadQueue() });
+      } catch (err: any) {
+        sendJson(res, 400, { error: err.message });
+        return;
+      }
+      await renderPostImages(post);
+      await closeBrowser();
+      enqueuePosts([post], { prepend: true });
+      sendJson(res, 200, { ok: true, postId: post.id, rendered: true });
+      return;
+    }
+
+    if (req.method === 'GET' && pathname === '/api/analytics') {
+      const days = Number(urlObj.searchParams.get('days')) || 28;
+      sendJson(res, 200, await fetchInstagramAnalytics({
+        token: process.env.IG_ACCESS_TOKEN,
+        userId: process.env.IG_USER_ID,
+        days
+      }));
       return;
     }
 

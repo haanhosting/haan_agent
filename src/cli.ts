@@ -109,7 +109,8 @@ async function renderPostsForDate(targetDate?: string, force = false): Promise<v
         layoutVariant: post.design.layoutVariant,
         data: slideData,
         outputPath,
-        bgImagePath: post.aiBgImage || null
+        bgImagePath: post.aiBgImage || null,
+        style: post.design.style
       });
 
       images.push(localRelPath);

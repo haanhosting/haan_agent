@@ -67,9 +67,13 @@ const CITY_TOPICS = /forex|trad|mt4|mt5|broker|latency|slippage|global|location|
 const WORK_TOPICS = /wordpress|website|site|domain|dns|ssl|cpanel|php|code|developer|launch|backup|plugin|email|cms|server|vps|hosting/;
 
 /** Picks a photo that suits the post's topic; the seed decides which one. */
-export function pickBackgroundPhoto(topicText: string, seed: number): string | null {
+export function pickBackgroundPhoto(topicText: string, seed: number, forcedCategory?: string): string | null {
   const photos = listBackgroundPhotos();
   if (!photos.length) return null;
+  if (forcedCategory && photos.some(f => f.startsWith(`${forcedCategory}-`))) {
+    const forced = photos.filter(f => f.startsWith(`${forcedCategory}-`));
+    return forced[mixSeed(seed, 0) % forced.length];
+  }
   const text = topicText.toLowerCase();
   const category = CITY_TOPICS.test(text) ? 'city' : WORK_TOPICS.test(text) ? 'work' : null;
   // Abstract "light" photos suit any topic, so they join every pool.
@@ -80,8 +84,8 @@ export function pickBackgroundPhoto(topicText: string, seed: number): string | n
   return list[mixSeed(seed, 0) % list.length];
 }
 
-function getBgDataUri(topicText: string, seed = 1000): string {
-  const photo = pickBackgroundPhoto(topicText, seed);
+function getBgDataUri(topicText: string, seed = 1000, forcedCategory?: string): string {
+  const photo = pickBackgroundPhoto(topicText, seed, forcedCategory);
   const bgPath = photo
     ? path.resolve(process.cwd(), 'templates/_shared/backgrounds/photos', photo)
     : path.resolve(
@@ -139,15 +143,39 @@ const CLEAN_FOOTER =
   '{{#if slideCounter}}<span class="counter">{{slideCounter}}</span>{{/if}}' +
   '</div>';
 
+/**
+ * Optional per-post overrides of the seed-derived design (set from the dashboard's
+ * post composer). Anything left out keeps its automatic, seed-derived value.
+ */
+export interface DesignStyle {
+  /** Colour tone 0-5 (see clean-theme.css). */
+  tone?: number;
+  /** Headline type style 0-2. */
+  type?: number;
+  /** Text position 0-2 (centre, bottom, top). */
+  pos?: number;
+  /** Header arrangement 0-2. */
+  hdr?: number;
+  /** Background photo category: work, city or light. */
+  photo?: string;
+}
+
+function pickAxis(override: unknown, seed: number, salt: number, count: number): number {
+  const n = Number(override);
+  return override !== undefined && override !== null && override !== '' && Number.isInteger(n) && n >= 0 && n < count
+    ? n
+    : mixSeed(seed, salt) % count;
+}
+
 /** Design classes derived from the post seed, so consecutive posts don't share a frame. */
-export function getDesignClasses(seed: number): string {
+export function getDesignClasses(seed: number, style: DesignStyle = {}): string {
   return [
     'clean',
-    `tone-${mixSeed(seed, 1) % 6}`,
+    `tone-${pickAxis(style.tone, seed, 1, 6)}`,
     `shade-${mixSeed(seed, 2) % 3}`,
-    `hdr-${mixSeed(seed, 3) % 3}`,
-    `type-${mixSeed(seed, 4) % 3}`,
-    `pos-${mixSeed(seed, 5) % 3}`
+    `hdr-${pickAxis(style.hdr, seed, 3, 3)}`,
+    `type-${pickAxis(style.type, seed, 4, 3)}`,
+    `pos-${pickAxis(style.pos, seed, 5, 3)}`
   ].join(' ');
 }
 
@@ -178,6 +206,8 @@ export interface RenderOptions {
   outputPath: string;
   /** Optional custom background (e.g. AI-generated), repo-relative or absolute path. */
   bgImagePath?: string | null;
+  /** Optional overrides of the seed-derived design (tone, type, position, photo). */
+  style?: DesignStyle | null;
 }
 
 function fileToDataUri(filePath: string): string | null {
@@ -203,6 +233,7 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
     outputPath,
     bgImagePath
   } = options;
+  const style: DesignStyle = options.style || {};
 
   const templateDir = path.resolve(process.cwd(), 'templates', templateId);
   const templateHtmlPath = path.join(templateDir, 'template.html');
@@ -238,7 +269,7 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
   // Clean theme: design classes on the canvas, theme CSS after the template's own styles
   rawHtml = rawHtml.replace(
     /(<div\s+class=["'])([^"']*\bcanvas\b[^"']*)(["'][^>]*>)/i,
-    `$1$2 ${getDesignClasses(seed)}$3`
+    `$1$2 ${getDesignClasses(seed, style)}$3`
   );
   rawHtml = rawHtml.replace(/<\/head>/i, `<style>\n${getCleanThemeCss()}\n</style>\n</head>`);
 
@@ -262,7 +293,7 @@ export async function renderSlide(options: RenderOptions): Promise<string> {
 
   const logoDataUri = getLogoDataUri();
   const topicText = [data.label, data.badge, data.category, data.headline, data.question].filter(Boolean).join(' ');
-  const bgDataUri = (bgImagePath && fileToDataUri(bgImagePath)) || getBgDataUri(topicText, seed);
+  const bgDataUri = (bgImagePath && fileToDataUri(bgImagePath)) || getBgDataUri(topicText, seed, style.photo);
   const bgImageStyle = bgDataUri ? `background-image: url('${bgDataUri}');` : '';
 
   // Normalize options array for T10 poll pills

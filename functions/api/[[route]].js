@@ -163,6 +163,292 @@ async function checkInstagramHealth(env) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// BEGIN GENERATED PORTS — do not edit by hand.
+// Plain-JS copies of src/content/customPost.ts and src/publish/instagramAnalytics.ts,
+// so this function stays self-contained. Regenerate after changing either file:
+//   npx esbuild src/content/customPost.ts --format=esm --target=es2022
+//   npx esbuild src/publish/instagramAnalytics.ts --format=esm --target=es2022
+// and paste the output here without the trailing `export { ... }` block.
+const CUSTOM_SINGLE_TEMPLATES = [
+  "T01-bold-statement",
+  "T12-minimal-editorial",
+  "T19-photo-diagonal-hero",
+  "T02-split-card",
+  "T06-quote-card",
+  "T03-checklist",
+  "T21-steps-timeline",
+  "T10-question-poll"
+];
+const AUTO_TEXT_TEMPLATES = ["T01-bold-statement", "T12-minimal-editorial", "T19-photo-diagonal-hero"];
+const PHOTO_CATEGORIES = ["work", "city", "light"];
+function clean(value, max) {
+  return String(value ?? "").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\s+/g, " ").trim().slice(0, max);
+}
+function contentKey(post) {
+  const headline = (post.slides?.[0]?.headline || "").toLowerCase().trim();
+  return `${headline}|${(post.caption || "").toLowerCase().trim()}`;
+}
+function axis(value, count) {
+  if (value === void 0 || value === null || value === "" || value === "auto") return void 0;
+  const n = Number(value);
+  return Number.isInteger(n) && n >= 0 && n < count ? n : void 0;
+}
+function parseHashtags(raw) {
+  const list = Array.isArray(raw) ? raw : String(raw || "").split(/[\s,]+/);
+  const tags = list.map((t) => String(t).trim().replace(/^#*/, "")).filter((t) => /^[\p{L}\p{N}_]+$/u.test(t)).map((t) => `#${t}`);
+  return [...new Set(tags)].slice(0, 30);
+}
+function buildCustomPost(input, context) {
+  const now = context.now ?? Date.now();
+  const format = input.format === "carousel" ? "carousel" : "single";
+  const date = String(input.date || "");
+  const time = String(input.time || "");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("Pick a date for the post");
+  if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(time)) throw new Error("Pick a time for the post (HH:MM)");
+  const style = {};
+  const rawStyle = input.style || {};
+  const tone = axis(rawStyle.tone, 6);
+  const type = axis(rawStyle.type, 3);
+  const pos = axis(rawStyle.pos, 3);
+  if (tone !== void 0) style.tone = tone;
+  if (type !== void 0) style.type = type;
+  if (pos !== void 0) style.pos = pos;
+  if (PHOTO_CATEGORIES.includes(String(rawStyle.photo))) style.photo = String(rawStyle.photo);
+  let template;
+  let slides;
+  let caption;
+  let hashtags;
+  let pillar = clean(input.pillar, 30) || "tips";
+  let altText;
+  if (input.source === "bank") {
+    const used = new Set(context.queue.map(contentKey));
+    const wanted = context.bank.filter(
+      (b) => b.format === format && (!input.pillar || b.pillar === input.pillar) && !used.has(contentKey(b))
+    );
+    if (!wanted.length) {
+      throw new Error(
+        `Every ${format} post${input.pillar ? ` in "${input.pillar}"` : ""} from the content bank is already in the queue. Pick another topic or write your own.`
+      );
+    }
+    const chosen = wanted[now % wanted.length];
+    template = chosen.template || (format === "carousel" ? "T11-carousel" : "T01-bold-statement");
+    slides = chosen.slides;
+    caption = chosen.caption;
+    hashtags = chosen.hashtags || ["#HaanHosting"];
+    pillar = chosen.pillar || pillar;
+    altText = chosen.altText || chosen.slides?.[0]?.headline || "Haan Hosting post";
+  } else {
+    const drafts = (Array.isArray(input.slides) ? input.slides : []).map((s) => ({
+      label: clean(s?.label, 28),
+      headline: clean(s?.headline, 110),
+      body: clean(s?.body, 260),
+      highlight: clean(s?.highlight, 80),
+      points: (Array.isArray(s?.points) ? s.points : []).map((p) => clean(p, 70)).filter(Boolean).slice(0, 5)
+    })).filter((s) => s.headline);
+    if (!drafts.length) throw new Error("Write a headline for the post");
+    if (format === "carousel") {
+      if (drafts.length < 2) throw new Error("A carousel needs at least 2 slides with a headline");
+      const list = drafts.slice(0, 8);
+      template = "T11-carousel";
+      slides = list.map((s, i) => ({
+        slideIndex: i + 1,
+        totalSlides: list.length,
+        ...i === 0 ? { isCover: true } : {},
+        badge: s.label || list[0].label || "Haan Hosting",
+        headline: s.headline,
+        body: s.body,
+        ...s.points.length ? { bullets: s.points } : {},
+        cta: "haanhosting.store"
+      }));
+    } else {
+      const s = drafts[0];
+      const requested = String(input.template || "auto");
+      template = CUSTOM_SINGLE_TEMPLATES.includes(requested) ? requested : s.points.length ? "T03-checklist" : AUTO_TEXT_TEMPLATES[now % AUTO_TEXT_TEMPLATES.length];
+      if (["T03-checklist", "T21-steps-timeline", "T10-question-poll"].includes(template) && s.points.length < 2) {
+        throw new Error("This layout needs at least 2 points (one per line)");
+      }
+      slides = [
+        {
+          label: s.label || "Haan Hosting",
+          badge: s.label || "Haan Hosting",
+          headline: s.headline,
+          question: s.headline,
+          subline: s.body,
+          body: s.body,
+          ...s.highlight ? { highlight: s.highlight, author: s.highlight } : {},
+          ...s.points.length ? { items: s.points, bentoItems: s.points, options: s.points } : {},
+          cta: "haanhosting.store"
+        }
+      ];
+    }
+    const first = drafts[0];
+    const typedCaption = String(input.caption || "").trim().slice(0, 2e3);
+    const plain = (t) => t.replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    caption = typedCaption || [plain(first.headline), plain(first.body), "\u{1F310} haanhosting.store"].filter(Boolean).join("\n\n");
+    hashtags = parseHashtags(input.hashtags);
+    if (!hashtags.length) hashtags = ["#HaanHosting", "#WebHosting", "#VPS"];
+    altText = plain(first.headline);
+  }
+  const taken = new Set(context.queue.map((p) => p.id));
+  let id = `${date}-custom-${now.toString(36)}`;
+  for (let n = 2; taken.has(id); n++) id = `${date}-custom-${now.toString(36)}-${n}`;
+  return {
+    id,
+    date,
+    slot: 0,
+    scheduledAt: `${date}T${time}:00+05:00`,
+    status: "queued",
+    approved: true,
+    pillar,
+    format,
+    template,
+    design: {
+      palette: "navy-sky",
+      seed: now % 4294967296,
+      decoration: "none",
+      layoutVariant: 0,
+      ...Object.keys(style).length ? { style } : {}
+    },
+    slides,
+    caption,
+    hashtags,
+    altText,
+    images: [],
+    imageUrls: [],
+    igMediaId: null,
+    attempts: 0,
+    error: null,
+    source: "custom"
+  };
+}
+const ACCOUNT_METRICS = [
+  "reach",
+  "views",
+  "accounts_engaged",
+  "total_interactions",
+  "likes",
+  "comments",
+  "shares",
+  "saves",
+  "profile_links_taps"
+];
+const MEDIA_METRICS = "reach,views,likes,comments,shares,saved,total_interactions";
+const MEDIA_INSIGHTS_LIMIT = 20;
+async function fetchInstagramAnalytics(options) {
+  const { token, userId } = options;
+  const doFetch = options.fetchImpl || fetch;
+  if (!token || !userId) {
+    return { ok: false, error: "IG_ACCESS_TOKEN and IG_USER_ID are not set where this dashboard runs." };
+  }
+  const days = Math.min(30, Math.max(7, Math.round(Number(options.days) || 28)));
+  const until = Math.floor((options.now ?? Date.now()) / 1e3);
+  const since = until - days * 86400;
+  const base = `${token.startsWith("EAA") ? "https://graph.facebook.com" : "https://graph.instagram.com"}/v22.0`;
+  const get = async (pathAndQuery) => {
+    try {
+      const res = await doFetch(`${base}${pathAndQuery}`, { headers: { Authorization: `Bearer ${token}` } });
+      const json = await res.json();
+      if (!res.ok) return { error: json?.error?.message || `HTTP ${res.status}`, code: json?.error?.code };
+      return { data: json };
+    } catch (err) {
+      return { error: err.message };
+    }
+  };
+  const range = `since=${since}&until=${until}`;
+  const [account, mediaList, probe] = await Promise.all([
+    get(`/${userId}?fields=id,username,name,followers_count,follows_count,media_count`),
+    get(`/${userId}/media?fields=id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count&limit=50`),
+    get(`/${userId}/insights?metric=reach&period=day&metric_type=total_value&${range}`)
+  ]);
+  const media = (mediaList.data?.data || []).map((m) => ({
+    id: m.id,
+    caption: String(m.caption || "").slice(0, 140),
+    type: m.media_type,
+    productType: m.media_product_type,
+    permalink: m.permalink,
+    timestamp: m.timestamp,
+    likes: m.like_count ?? 0,
+    comments: m.comments_count ?? 0,
+    insights: null
+  }));
+  const result = {
+    ok: true,
+    fetchedAt: new Date(options.now ?? Date.now()).toISOString(),
+    days,
+    account: account.data || null,
+    accountError: account.error || null,
+    media,
+    mediaError: mediaList.error || null,
+    insightsAvailable: !probe.error,
+    insightsError: probe.error || null,
+    totals: {},
+    series: {},
+    demographics: {},
+    metricErrors: {}
+  };
+  if (probe.error) return result;
+  const totalOf = (payload) => {
+    const value = payload?.data?.[0]?.total_value?.value;
+    return typeof value === "number" ? value : null;
+  };
+  const seriesOf = (payload) => (payload?.data?.[0]?.values || []).map((v) => ({
+    date: String(v.end_time || "").slice(0, 10),
+    value: Number(v.value) || 0
+  }));
+  const breakdownOf = (payload) => (payload?.data?.[0]?.total_value?.breakdowns?.[0]?.results || []).map((r) => ({ key: (r.dimension_values || []).join(" "), value: Number(r.value) || 0 })).sort((a, b) => b.value - a.value);
+  const tasks = [];
+  for (const metric of ACCOUNT_METRICS) {
+    tasks.push(
+      (metric === "reach" ? Promise.resolve(probe) : get(`/${userId}/insights?metric=${metric}&period=day&metric_type=total_value&${range}`)).then((r) => {
+        if (r.error) result.metricErrors[metric] = r.error;
+        else result.totals[metric] = totalOf(r.data);
+      })
+    );
+  }
+  tasks.push(
+    get(`/${userId}/insights?metric=follows_and_unfollows&period=day&metric_type=total_value&breakdown=follow_type&${range}`).then((r) => {
+      if (r.error) {
+        result.metricErrors.follows_and_unfollows = r.error;
+        return;
+      }
+      for (const row of breakdownOf(r.data)) {
+        if (/^FOLLOWER$/i.test(row.key)) result.totals.follows = row.value;
+        if (/NON_FOLLOWER|UNFOLLOW/i.test(row.key)) result.totals.unfollows = row.value;
+      }
+    })
+  );
+  for (const metric of ["reach", "follower_count"]) {
+    tasks.push(
+      get(`/${userId}/insights?metric=${metric}&period=day&${range}`).then((r) => {
+        if (r.error) result.metricErrors[`${metric}_daily`] = r.error;
+        else result.series[metric] = seriesOf(r.data);
+      })
+    );
+  }
+  for (const dimension of ["country", "age", "gender"]) {
+    tasks.push(
+      get(`/${userId}/insights?metric=follower_demographics&period=lifetime&metric_type=total_value&breakdown=${dimension}`).then((r) => {
+        if (r.error) result.metricErrors[`demographics_${dimension}`] = r.error;
+        else result.demographics[dimension] = breakdownOf(r.data);
+      })
+    );
+  }
+  for (const item of media.slice(0, MEDIA_INSIGHTS_LIMIT)) {
+    tasks.push(
+      get(`/${item.id}/insights?metric=${MEDIA_METRICS}`).then((r) => {
+        if (r.error) return;
+        item.insights = {};
+        for (const entry of r.data?.data || []) item.insights[entry.name] = Number(entry.values?.[0]?.value) || 0;
+      })
+    );
+  }
+  await Promise.all(tasks);
+  return result;
+}
+// END GENERATED PORTS
+// ---------------------------------------------------------------------------
+
 async function dispatchWorkflow(env, workflowFile, inputs) {
   const pat = env.GH_PAT;
   const repo = env.GITHUB_REPOSITORY || 'haanhosting/haan_agent';
@@ -590,7 +876,8 @@ export async function onRequest(context) {
 
       const existingIds = new Set(queue.map(p => p.id));
       const usedHeadlines = new Set(queue.map(p => (p.slides?.[0]?.headline || '').toLowerCase().trim()));
-      const slots = (schedule.slots || []).slice(0, 5);
+      const count = Math.min(5, Math.max(1, Number(body.count) || 5));
+      const slots = (schedule.slots || []).slice(0, count);
 
       let batchNum = 1;
       while (slots.some(s => existingIds.has(batchNum === 1 ? `${targetDate}-slot${s.id}` : `${targetDate}-slot${s.id}-b${batchNum}`))) {
@@ -656,6 +943,41 @@ export async function onRequest(context) {
         renderDispatched: dispatched.ok,
         ...(dispatched.ok ? {} : { renderError: dispatched.error })
       });
+    }
+
+    if (request.method === 'POST' && pathname === '/api/create-post') {
+      const body = await request.json().catch(() => ({}));
+      const [queue, bank] = await Promise.all([
+        getQueueState(context),
+        fetchAssetJson(context, '/content/bank/posts.json', [])
+      ]);
+      let post;
+      try {
+        post = buildCustomPost(body, { bank, queue });
+      } catch (err) {
+        return jsonResponse(400, { error: err.message });
+      }
+      queue.unshift(post);
+      memoryQueue = queue;
+      await saveGithubQueueIfConfigured(env, queue);
+      // Rendering needs Playwright, which only runs in GitHub Actions. render_only
+      // skips the daily batch so creating one post doesn't also generate tomorrow's five.
+      const dispatched = await dispatchWorkflow(env, 'generate.yml', { render_only: 'true' });
+      return jsonResponse(200, {
+        ok: true,
+        postId: post.id,
+        rendered: false,
+        renderDispatched: dispatched.ok,
+        ...(dispatched.ok ? {} : { renderError: dispatched.error })
+      });
+    }
+
+    if (request.method === 'GET' && pathname === '/api/analytics') {
+      return jsonResponse(200, await fetchInstagramAnalytics({
+        token: env.IG_ACCESS_TOKEN,
+        userId: env.IG_USER_ID,
+        days: Number(url.searchParams.get('days')) || 28
+      }));
     }
 
     return jsonResponse(404, { error: `Unknown API route: ${pathname}` });
