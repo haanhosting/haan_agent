@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-10-ai2",
+    "date": "2026-12-10",
+    "slot": 102,
+    "scheduledAt": "2026-12-10T17:54:50Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 652582306,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "badge": "Protected",
+        "category": "Security",
+        "headline": "DDoS Protection Included",
+        "statNumber": "DDoS",
+        "statLabel": "Protected",
+        "items": [
+          "Protection included on every server",
+          "Keep your site online during attacks",
+          "No extra add-on to buy"
+        ],
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Attacks happen. Downtime doesn't have to. 🛡️\n\nEvery Haan Hosting server comes with DDoS protection built in, so your business keeps running.\n\n👉 Stay protected at haanhosting.store\n\n#HaanHosting #DDoSProtection #CyberSecurity #CloudVPS #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#DDoSProtection",
+      "#CyberSecurity",
+      "#CloudVPS",
+      "#BusinessGrowth"
+    ],
+    "altText": "Guarantee seal post stating that DDoS protection is included on every Haan Hosting server.",
+    "images": [
+      "media/2026-12-10/ai2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-10/ai2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null,
+    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini: GEMINI_API_KEY not set | style analysis: No vision engine available (OpenAI and Gemini both failed) | ref text: No text engine available"
+  },
+  {
     "id": "2026-12-10-ai1",
     "date": "2026-12-10",
     "slot": 101,
