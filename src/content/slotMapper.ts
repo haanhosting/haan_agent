@@ -119,6 +119,8 @@ export interface PreparedPost {
   aiFullImage?: boolean;
   /** Reference post ids used to generate this post. */
   aiRefIds?: string[];
+  /** Why reference style was not (fully) used for this AI post, if it wasn't. */
+  aiRefNote?: string;
 }
 
 /**

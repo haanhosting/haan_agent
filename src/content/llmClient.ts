@@ -42,7 +42,7 @@ export function extractJsonString(raw: string): string {
 /**
  * Call Google Gemini Developer API using official @google/genai SDK
  */
-async function callGemini(
+export async function callGemini(
   systemPrompt: string,
   userPrompt: string,
   config: any
@@ -71,7 +71,7 @@ async function callGemini(
 /**
  * Call Groq API via standard OpenAI-compatible REST endpoint
  */
-async function callGroq(
+export async function callGroq(
   systemPrompt: string,
   userPrompt: string,
   config: any
@@ -113,7 +113,7 @@ async function callGroq(
 /**
  * Call OpenRouter free tier via standard OpenAI-compatible REST endpoint
  */
-async function callOpenRouter(
+export async function callOpenRouter(
   systemPrompt: string,
   userPrompt: string,
   config: any

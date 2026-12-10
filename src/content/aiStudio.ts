@@ -33,6 +33,9 @@ export interface AiConfig {
   useReferences: boolean;
   /** Quality for reference-style full images (text renders poorly at 'low'). */
   referenceQuality: 'low' | 'medium' | 'high';
+  /** Gemini models used when OpenAI is unavailable: text/vision and image. */
+  geminiTextModels?: string[];
+  geminiImageModels?: string[];
 }
 
 const DEFAULT_AI_CONFIG: AiConfig = {
@@ -45,6 +48,8 @@ const DEFAULT_AI_CONFIG: AiConfig = {
   generateImages: true,
   useReferences: true,
   referenceQuality: 'medium',
+  geminiTextModels: ['gemini-2.5-flash', 'gemini-2.0-flash'],
+  geminiImageModels: ['gemini-2.5-flash-image'],
   templates: [
     'T13-cyber-hero-bg', 'T14-datacenter-spotlight', 'T15-vs-comparison', 'T16-bento-grid',
     'T17-forex-telemetry', 'T18-vip-promo-poster', 'T19-photo-diagonal-hero', 'T20-stat-dashboard',
@@ -326,7 +331,14 @@ export async function generateAiPosts(params: {
   );
   const todayDesigns: any[] = [];
   const posts: PreparedPost[] = [];
-  const useRefs = config.useReferences && loadReferences().length > 0 && !!getKey();
+  const refCount = loadReferences().length;
+  const anyKey = !!(getKey() || process.env.GEMINI_API_KEY || process.env.GROQ_API_KEY || process.env.OPENROUTER_API_KEY);
+  const useRefs = config.useReferences && refCount > 0 && anyKey;
+  if (!useRefs) {
+    const why = !config.useReferences ? 'useReferences is off in config/providers.json'
+      : !refCount ? 'no reference posts saved' : 'no AI API key set (OPENAI/GEMINI/GROQ/OPENROUTER)';
+    console.warn(`[AI Studio] Reference style NOT used: ${why}`);
+  }
 
   for (let i = 0; i < count; i++) {
     while (existingAiIds.has(`${params.date}-ai${nextN}`)) nextN++;
@@ -352,13 +364,16 @@ export async function generateAiPosts(params: {
     const pillar = pickPillarForTemplate(design.template, n + params.date.charCodeAt(9));
     const time = config.times[(n - 1) % config.times.length] || '11:00';
 
+    let refNote: string | undefined;
+    let refContent: any = null;
+    let refVia = '';
     // Reference-style mode: full image generated in the style of the user's best posts
     if (useRefs) {
       console.log(`\n[AI Studio] ${postId}: reference style, pillar ${pillar}`);
       const ref = await generateReferenceStylePost({
         postId, date: params.date, pillar, recentHeadlines, rotation: i + n, config
       });
-      if (ref) {
+      if (ref.content && ref.image) {
         const c = ref.content;
         recentHeadlines.push(c.slides?.[0]?.headline || '');
         const imageUrl = getPublicMediaUrl(ref.image);
@@ -391,11 +406,19 @@ export async function generateAiPosts(params: {
           aiTextVia: ref.via,
           aiBgImage: null,
           aiFullImage: true,
-          aiRefIds: ref.refIds
+          aiRefIds: ref.refIds,
+          ...(ref.notes.length ? { aiRefNote: ref.notes.join(' | ').slice(0, 500) } : {})
         });
         continue;
       }
-      console.warn(`[AI Studio] ${postId}: reference style failed, falling back to template flow.`);
+      refNote = ref.content
+        ? `Reference-style caption used; image fell back to template. ${ref.notes.join(' | ')}`
+        : `Reference style failed: ${ref.notes.join(' | ') || 'unknown error'}`;
+      refContent = ref.content;
+      refVia = ref.via;
+      console.warn(`[AI Studio] ${postId}: ${refNote}`);
+    } else {
+      refNote = 'Reference style not used (see logs)';
     }
 
     console.log(`\n[AI Studio] ${postId}: template ${design.template}, pillar ${pillar}`);
@@ -407,6 +430,13 @@ export async function generateAiPosts(params: {
       recentHeadlines,
       config
     });
+    // Keep the template's slide fields, but take the caption/hashtags written in the
+    // reference posts' voice when we have them.
+    if (refContent) {
+      content.caption = refContent.caption;
+      if (Array.isArray(refContent.hashtags) && refContent.hashtags.length >= 5) content.hashtags = refContent.hashtags;
+      if (refContent.altText) content.altText = refContent.altText;
+    }
     const template = content.template || design.template;
     const headline = content.slides?.[0]?.headline || '';
     recentHeadlines.push(headline);
@@ -444,8 +474,9 @@ export async function generateAiPosts(params: {
       attempts: 0,
       error: null,
       source: 'ai',
-      aiTextVia: via,
-      aiBgImage: aiBgImage || null
+      aiTextVia: refContent ? `${via} + caption ${refVia}` : via,
+      aiBgImage: aiBgImage || null,
+      ...(refNote && refCount ? { aiRefNote: refNote.slice(0, 500) } : {})
     });
   }
   return posts;

@@ -782,7 +782,9 @@ export function getDashboardHtml(): string {
       if (!refsLoaded) loadReferencesUi();
       const keyStatus = appState.doctor.hasOpenAI === null
         ? '🔑 OPENAI_API_KEY is read from GitHub secrets'
-        : (appState.doctor.hasOpenAI ? '✅ OPENAI_API_KEY set' : '⚠️ OPENAI_API_KEY not set (falls back to free LLMs + built-in backgrounds)');
+        : (appState.doctor.hasOpenAI ? '✅ OPENAI_API_KEY set' : (appState.doctor.hasGemini
+            ? '⚠️ OPENAI_API_KEY not set — using Gemini for reference-style text and images'
+            : '⚠️ OPENAI_API_KEY and GEMINI_API_KEY not set (falls back to free LLMs + built-in backgrounds)'));
       document.getElementById('ai-status-line').textContent =
         keyStatus +
         ' · ' + (cfg.postsPerDay || 1) + '/day at ' + (cfg.times || []).join(', ') + ' PKT · text: ' + (cfg.textModel || '-') + ' · image: ' + ((cfg.imageModels || [])[0] || 'off');
@@ -805,6 +807,7 @@ export function getDashboardHtml(): string {
               <span class="badge">✍️ \${post.aiTextVia || 'ai'}</span>
               <span class="badge">\${post.aiFullImage ? '🎨 reference style' : (post.aiBgImage ? '🖼️ AI background' : '🖼️ built-in background')}</span>
             </div>
+            \${post.aiRefNote ? \`<div class="meta-row" style="color:#f59e0b;font-size:12px">⚠️ \${escHtml(post.aiRefNote)}</div>\` : ''}
             <div class="caption-box">\${post.caption}</div>
           </div>
         </div>
