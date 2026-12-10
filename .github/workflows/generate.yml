@@ -52,6 +52,16 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: npx playwright install-deps chromium
 
+      - name: Grow the content bank with newly written posts (free AI tiers)
+        if: ${{ inputs.render_only != true }}
+        # Never blocks the daily posts: if every provider is down, the bank just stays as it is.
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: npx tsx src/cli.ts grow-bank --count 5
+
       - name: Generate and Render Daily Posts
         if: ${{ inputs.render_only != true }}
         env:
@@ -73,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add media/ state/
+          git add media/ state/ content/bank/
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else

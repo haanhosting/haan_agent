@@ -7,8 +7,8 @@
       "bank"
     ],
     "gemini": {
-      "model": "gemini-2.0-flash",
-      "fallbackModel": "gemini-1.5-flash",
+      "model": "gemini-3.5-flash-lite",
+      "fallbackModel": "gemini-3.8-flash",
       "temperature": 0.7,
       "maxOutputTokens": 2048
     },

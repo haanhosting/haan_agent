@@ -15,6 +15,8 @@ export interface GeneratePostOptions {
   recentHeadlines: string[];
   angleIndex?: number;
   usedBankIds?: Set<string>;
+  /** Skip the offline bank: resolve to null when every AI provider fails. */
+  aiOnly?: boolean;
 }
 
 export function loadProvidersConfig(): any {
@@ -51,7 +53,7 @@ export async function callGemini(
   if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
 
   const ai = new GoogleGenAI({ apiKey });
-  const modelName = config.model || 'gemini-2.0-flash';
+  const modelName = config.model || 'gemini-3.5-flash-lite';
 
   const response = await ai.models.generateContent({
     model: modelName,
@@ -177,6 +179,7 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
 
   for (const provider of order) {
     if (provider === 'bank') {
+      if (options.aiOnly) continue;
       console.log(`[LLM Fallback] Using offline content bank for slot ${options.slot}`);
       const bankPost = pickBankPost({
         pillar: options.pillar,
@@ -223,6 +226,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     }
   }
 
+  if (options.aiOnly) return null as unknown as GeneratedPost;
+
   // Safety net: offline content bank
   console.log('[Content Generator] All providers exhausted. Falling back to offline content bank.');
   return pickBankPost({
@@ -231,4 +236,9 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     usedIds: options.usedBankIds || new Set(),
     recentHeadlines: options.recentHeadlines
   });
+}
+
+/** Writes a brand-new post with the free AI providers only; null when none of them succeed. */
+export async function generateAiPost(options: Omit<GeneratePostOptions, 'aiOnly'>): Promise<GeneratedPost | null> {
+  return (await generatePost({ ...options, aiOnly: true })) || null;
 }
