@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-10-ai1",
+    "date": "2026-12-10",
+    "slot": 101,
+    "scheduledAt": "2026-12-10T11:38:47Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 635804687,
+      "decoration": "isometric-cube",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "badge": "Hosting Upgrade",
+        "category": "Comparison",
+        "headline": "Why Growing Brands Leave Cheap Shared Hosting",
+        "beforeText": "Crowded CPUs, slow 5-second checkout pages, and sudden traffic suspension.",
+        "afterText": "Dedicated NVMe Gen4 storage, guaranteed RAM, and 10 Gbps network speed from $11.99/mo.",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "When your marketing campaign takes off, cheap shared hosting becomes your biggest bottleneck. 📈\n\nUpgrade to dedicated NVMe Cloud VPS resources so every visitor gets instant page loads and smooth checkouts.\n\n👉 Compare plans at haanhosting.store (link in bio)!\n\n#HaanHosting #VPSvsShared #EcommerceGrowth #WebSpeed #CloudVPS #SmallBusinessPK #DigitalPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#VPSvsShared",
+      "#EcommerceGrowth",
+      "#WebSpeed",
+      "#CloudVPS",
+      "#SmallBusinessPK",
+      "#DigitalPakistan",
+      "#OnlineStore"
+    ],
+    "altText": "Comparison graphic contrasting ordinary budget shared hosting against HAAN NVMe Cloud and RDP.",
+    "images": [
+      "media/2026-12-10/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-10/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null,
+    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini: GEMINI_API_KEY not set | style analysis: No vision engine available (OpenAI and Gemini both failed) | ref text: No text engine available"
+  },
+  {
     "id": "2026-12-11-slot1",
     "date": "2026-12-11",
     "slot": 1,
