@@ -152,9 +152,14 @@ program
   .command('grow-bank')
   .description('Write new posts with the free AI providers and add them to content/bank/posts.json')
   .option('-n, --count <number>', 'How many new posts to try to add', '5')
+  .option('-f, --focus <focus>', 'Write only "hosting" or only "development" posts (default: a mix)')
   .action(async (options) => {
     const count = Math.min(20, Math.max(1, parseInt(options.count, 10) || 5));
-    const { added, skipped } = await growBank({ count, date: new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10) });
+    const { added, skipped } = await growBank({
+      count,
+      date: new Date(Date.now() + 5 * 3600 * 1000).toISOString().slice(0, 10),
+      ...(options.focus === 'development' || options.focus === 'hosting' ? { focus: options.focus } : {})
+    });
     for (const post of added) console.log(`  + ${post.id} [${post.pillar} · ${post.template}] ${post.slides[0].headline}`);
     for (const reason of skipped) console.log(`  - skipped ${reason}`);
     console.log(`\n✓ Content bank grew by ${added.length} post(s); ${skipped.length} attempt(s) skipped.`);

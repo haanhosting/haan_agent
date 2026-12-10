@@ -52,6 +52,8 @@ export function bankRejection(post: GeneratedPost, recipe: { template: string; f
 export async function growBank(options: {
   count: number;
   date: string;
+  /** Write only for one side of the business; default alternates hosting and development. */
+  focus?: 'hosting' | 'development';
   /** Injected in tests; defaults to the real free-provider chain. */
   generate?: typeof generateAiPost;
   bankFile?: string;
@@ -82,7 +84,8 @@ export async function growBank(options: {
         format: recipe.format,
         template: recipe.template,
         recentHeadlines,
-        angleIndex: dayNumber + i
+        angleIndex: dayNumber + i,
+        ...(options.focus ? { focus: options.focus } : {})
       });
     } catch (err: any) {
       skipped.push(`${recipe.pillar}/${recipe.template}: ${err.message}`);

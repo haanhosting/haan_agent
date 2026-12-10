@@ -198,7 +198,8 @@ export async function generateDailyPosts(params: {
     }
 
     // Refresh hashtags for >= 40% rotation
-    const hashtags = pickHashtagsForPost(pillarDef.id, lastHashtags);
+    // Development-services posts get development hashtags, whatever their pillar.
+    const hashtags = pickHashtagsForPost((content as any).focus === 'development' ? 'development' : pillarDef.id, lastHashtags);
     lastHashtags = hashtags;
 
     // ISO-8601 with Asia/Karachi +05:00 offset

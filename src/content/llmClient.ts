@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { GoogleGenAI } from '@google/genai';
 import { GeneratedPost, GeneratedPostSchema } from './schema.js';
-import { buildSystemPrompt, buildUserPrompt } from './prompt.js';
+import { buildSystemPrompt, buildUserPrompt, pickServiceFocus } from './prompt.js';
 import { validatePost } from './validator.js';
 import { pickBankPost } from './bank.js';
 
@@ -15,6 +15,8 @@ export interface GeneratePostOptions {
   recentHeadlines: string[];
   angleIndex?: number;
   usedBankIds?: Set<string>;
+  /** Force which side of the business the post sells; default alternates by date and slot. */
+  focus?: 'hosting' | 'development';
   /** Skip the offline bank: resolve to null when every AI provider fails. */
   aiOnly?: boolean;
 }
@@ -82,7 +84,7 @@ export async function callGroq(
   if (!apiKey) throw new Error('GROQ_API_KEY is not configured');
 
   const endpoint = config.endpoint || 'https://api.groq.com/openai/v1/chat/completions';
-  const model = config.model || 'llama-3.3-70b-versatile';
+  const model = config.model || 'openai/gpt-oss-120b';
 
   const res = await fetch(endpoint, {
     method: 'POST',
@@ -160,11 +162,28 @@ export async function callOpenRouter(
  * Master generator function with fallback chain:
  * Gemini -> Groq -> OpenRouter -> Bank
  */
+/**
+ * Calls one provider, retrying once on its configured fallbackModel when the
+ * main model is overloaded, retired or otherwise failing.
+ */
+async function callProviderWithFallback(provider: string, systemPrompt: string, userPrompt: string, config: any): Promise<string> {
+  const call = provider === 'gemini' ? callGemini : provider === 'groq' ? callGroq : provider === 'openrouter' ? callOpenRouter : null;
+  if (!call) throw new Error(`Unknown provider "${provider}"`);
+  try {
+    return await call(systemPrompt, userPrompt, config);
+  } catch (err: any) {
+    if (!config.fallbackModel || config.fallbackModel === config.model) throw err;
+    console.warn(`[Content Generator] ${provider} model ${config.model} failed (${String(err.message).slice(0, 120)}); retrying with ${config.fallbackModel}`);
+    return call(systemPrompt, userPrompt, { ...config, model: config.fallbackModel });
+  }
+}
+
 export async function generatePost(options: GeneratePostOptions): Promise<GeneratedPost> {
   const providers = loadProvidersConfig();
   const brand = loadBrandConfig();
   const order = providers.llm?.providerOrder || ['gemini', 'groq', 'openrouter', 'bank'];
 
+  const focus = options.focus || pickServiceFocus(options.date, options.slot, options.pillar);
   const systemPrompt = buildSystemPrompt(brand);
   const userPrompt = buildUserPrompt({
     date: options.date,
@@ -174,7 +193,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     template: options.template,
     recentHeadlines: options.recentHeadlines,
     verifiedOffers: brand.offers || [],
-    angleIndex: options.angleIndex
+    angleIndex: options.angleIndex,
+    focus
   });
 
   for (const provider of order) {
@@ -192,15 +212,7 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
 
     try {
       console.log(`[Content Generator] Attempting provider: ${provider} (model: ${providers.llm[provider]?.model})`);
-      let rawResponse = '';
-
-      if (provider === 'gemini') {
-        rawResponse = await callGemini(systemPrompt, userPrompt, providers.llm.gemini);
-      } else if (provider === 'groq') {
-        rawResponse = await callGroq(systemPrompt, userPrompt, providers.llm.groq);
-      } else if (provider === 'openrouter') {
-        rawResponse = await callOpenRouter(systemPrompt, userPrompt, providers.llm.openrouter);
-      }
+      const rawResponse = await callProviderWithFallback(provider, systemPrompt, userPrompt, providers.llm[provider] || {});
 
       const jsonStr = extractJsonString(rawResponse);
       const parsed = JSON.parse(jsonStr);
@@ -219,8 +231,12 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
         continue;
       }
 
-      console.log(`[Content Generator] Success with provider: ${provider}`);
-      return parseResult.data;
+      console.log(`[Content Generator] Success with provider: ${provider} (${focus})`);
+      if (focus === 'development') {
+        // The site has no per-service pages we can vouch for, so never show an invented path.
+        for (const slide of parseResult.data.slides) if (slide.urlDomain) slide.urlDomain = 'haanhosting.store';
+      }
+      return { ...parseResult.data, focus };
     } catch (err: any) {
       console.warn(`[Content Generator] Provider ${provider} failed: ${err.message}`);
     }

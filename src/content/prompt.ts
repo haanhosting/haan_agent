@@ -10,9 +10,37 @@ export const AUDIENCE_ANGLES = [
   'WordPress agency owner seeking cPanel hosting with free SSL and automated backups'
 ];
 
+/** Audiences for development-services posts: people who need something built. */
+export const DEVELOPMENT_ANGLES = [
+  'Shop or business owner in Pakistan who still has no website and loses customers to competitors who do',
+  'Startup founder with an app idea who needs a team to design and build the Android and iOS app',
+  'Company still running on Excel sheets and WhatsApp that needs custom software (inventory, billing, CRM, HR)',
+  'Clinic, school or restaurant that needs online booking, ordering or a management system',
+  'Store owner who wants a proper e-commerce website with online payments instead of selling only through DMs',
+  'Business with an old, slow or ugly website that needs a modern redesign',
+  'Overseas client or agency looking for a reliable development team to outsource a web or app project'
+];
+
+export type ServiceFocus = 'hosting' | 'development';
+
+/**
+ * Decides which side of the business a post sells. Offer posts always stay on
+ * hosting (those are the only verified prices); the rest alternate by day and
+ * slot, so roughly two of the five daily posts are about development services.
+ */
+export function pickServiceFocus(date: string, slot: number, pillar: string): ServiceFocus {
+  if (pillar === 'offers') return 'hosting';
+  const day = Math.floor(new Date(`${date}T00:00:00Z`).getTime() / 86400000);
+  return (day + slot) % 2 === 0 ? 'development' : 'hosting';
+}
+
 export function buildSystemPrompt(brand: any): string {
+  const devServices = (brand?.services?.development || [])
+    .map((d: any) => `   - ${d.name}: ${d.summary}`)
+    .join('\n');
   return `You are the lead content strategist for HAAN HOSTING (https://haanhosting.store).
-Your job is to generate high-performing, authentic, modern Instagram posts for HAAN HOSTING.
+HAAN is two things: a hosting provider (Windows RDP, NVMe VPS, web hosting) AND a complete software development company that builds websites, mobile apps and custom software for clients.
+Your job is to generate high-performing, authentic, modern Instagram posts for HAAN HOSTING. Each request tells you which side of the business the post is for.
 
 CRITICAL TRUTHFULNESS & BRAND RULES:
 1. NEVER invent prices, discounts, testimonials, or features.
@@ -30,7 +58,11 @@ CRITICAL TRUTHFULNESS & BRAND RULES:
    - 2-4 short value bullets
    - Clear Call To Action (e.g. "Save this for later", "Link in bio to order at haanhosting.store")
    - 8-15 hashtags including #HaanHosting
-8. Output Format: You MUST reply with ONLY a raw valid JSON object matching the requested schema. No markdown formatting, no code fences.`;
+8. Development services (used only when the request's Service Focus is DEVELOPMENT):
+${devServices || '   - Web Development, Mobile App Development, Custom Software Development'}
+   - There are NO fixed prices for development: never state a price, discount, delivery time, client name, project count or years of experience.
+   - Call To Action for these posts: "${brand?.services?.developmentCta || 'Message us on WhatsApp to discuss your project'}" (WhatsApp +92 317 7109812) or "DM us your idea".
+9. Output Format: You MUST reply with ONLY a raw valid JSON object matching the requested schema. No markdown formatting, no code fences.`;
 }
 
 export function buildUserPrompt(params: {
@@ -42,6 +74,7 @@ export function buildUserPrompt(params: {
   recentHeadlines: string[];
   verifiedOffers: any[];
   angleIndex?: number;
+  focus?: ServiceFocus;
 }): string {
   const {
     date,
@@ -54,7 +87,13 @@ export function buildUserPrompt(params: {
     angleIndex = 0
   } = params;
 
-  const angle = AUDIENCE_ANGLES[angleIndex % AUDIENCE_ANGLES.length];
+  const focus: ServiceFocus = params.focus || 'hosting';
+  const angles = focus === 'development' ? DEVELOPMENT_ANGLES : AUDIENCE_ANGLES;
+  const angle = angles[angleIndex % angles.length];
+  const focusBrief =
+    focus === 'development'
+      ? `DEVELOPMENT — this post must win a client who needs a website, mobile app or custom software BUILT. Speak to their business problem and what a well-built product changes for them. Do not pitch hosting plans or hosting prices. End the caption by inviting them to message us on WhatsApp or DM their idea. Use badge/category words like "Web Development", "App Development" or "Custom Software".`
+      : `HOSTING — this post is about our hosting products (VPS, Windows RDP, web hosting) and the know-how around them.`;
 
   return `Generate a complete Instagram post JSON for HAAN HOSTING:
 - Date: ${date}
@@ -62,6 +101,7 @@ export function buildUserPrompt(params: {
 - Pillar: "${pillar}"
 - Target Format: "${format}"
 - Target Template: "${template}"
+- Service Focus: ${focusBrief}
 - Audience Angle: ${angle}
 
 Recent headlines to AVOID duplicating:

@@ -46,7 +46,9 @@ export const GeneratedPostSchema = z.object({
   caption: z.string().min(50).max(2200),
   hashtags: z.array(z.string()).min(5).max(15),
   altText: z.string().min(10).max(500),
-  offerId: z.string().optional()
+  offerId: z.string().optional(),
+  /** Which side of the business the post sells: hosting plans or development services. */
+  focus: z.enum(['hosting', 'development']).optional()
 });
 
 export type GeneratedPost = z.infer<typeof GeneratedPostSchema>;

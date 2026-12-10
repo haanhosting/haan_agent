@@ -64,3 +64,35 @@ describe('Growing the content bank', () => {
     expect(BANK_RECIPES.some(r => r.pillar === 'offers')).toBe(false);
   });
 });
+
+import { pickServiceFocus, buildUserPrompt, buildSystemPrompt } from '../src/content/prompt.js';
+import { pickBackgroundPhoto } from '../src/render/renderer.js';
+
+describe('Development-services posts', () => {
+  it('keeps offer posts on hosting and mixes the rest', () => {
+    const focuses = [1, 2, 3, 4, 5].map(slot => pickServiceFocus('2026-12-12', slot, slot === 4 ? 'offers' : 'tips'));
+    expect(focuses[3]).toBe('hosting');
+    expect(focuses.filter(f => f === 'development').length).toBeGreaterThanOrEqual(2);
+    // The development slots move from one day to the next.
+    expect(pickServiceFocus('2026-12-12', 1, 'tips')).not.toBe(pickServiceFocus('2026-12-13', 1, 'tips'));
+    for (const slot of [1, 2, 3, 4, 5]) expect(pickServiceFocus('2026-12-12', slot, 'offers')).toBe('hosting');
+  });
+
+  it('briefs the AI differently for development posts and forbids invented prices', () => {
+    const base = { date: '2026-12-12', slot: 1, pillar: 'growth', format: 'single' as const, template: 'T01-bold-statement', recentHeadlines: [], verifiedOffers: [] };
+    const dev = buildUserPrompt({ ...base, focus: 'development' });
+    const host = buildUserPrompt({ ...base, focus: 'hosting' });
+    expect(dev).toMatch(/Service Focus: DEVELOPMENT/);
+    expect(dev).toMatch(/Do not pitch hosting plans/);
+    expect(host).toMatch(/Service Focus: HOSTING/);
+    const system = buildSystemPrompt({ services: { development: [{ name: 'Web Development', summary: 'Sites' }] } });
+    expect(system).toMatch(/software development company/);
+    expect(system).toMatch(/never state a price/);
+  });
+
+  it('gives app and software posts a desk or abstract background, not a skyline', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      expect(pickBackgroundPhoto('App Development: your idea deserves an app', seed)).toMatch(/^(work|light)-/);
+    }
+  });
+});

@@ -64,7 +64,7 @@ function listBackgroundPhotos(): string[] {
 }
 
 const CITY_TOPICS = /forex|trad|mt4|mt5|broker|latency|slippage|global|location|datacenter|data center|uptime|network|gbps|ddos|business|brand|grow|customer|shop|\brdp\b/;
-const WORK_TOPICS = /wordpress|website|site|domain|dns|ssl|cpanel|php|code|developer|launch|backup|plugin|email|cms|server|vps|hosting/;
+const WORK_TOPICS = /wordpress|website|site|domain|dns|ssl|cpanel|php|code|developer|launch|backup|plugin|email|cms|server|vps|hosting|\bapps?\b|software|develop|mobile|android|\bios\b|design|startup/;
 
 /** Picks a photo that suits the post's topic; the seed decides which one. */
 export function pickBackgroundPhoto(topicText: string, seed: number, forcedCategory?: string): string | null {
