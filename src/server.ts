@@ -714,8 +714,21 @@ export function getDashboardHtml(): string {
       document.getElementById('sec-' + tab).classList.add('active');
     }
 
+    // Identifies a post by its content, so a re-generated copy of something
+    // already on Instagram is recognised even though it has a new id.
+    function postContentKey(p) {
+      const headline = (p.slides && p.slides[0] && p.slides[0].headline || '').toLowerCase().trim();
+      const caption = (p.caption || '').toLowerCase().trim();
+      return headline + '|' + caption;
+    }
+
+    // Pending = not posted yet: excludes posted posts and queued copies of them.
     function getPendingPosts() {
-      return (appState.queue || []).filter(p => p.status === 'queued' || p.status === 'publishing');
+      const queue = appState.queue || [];
+      const postedKeys = new Set(queue.filter(p => p.status === 'posted').map(postContentKey));
+      return queue.filter(p =>
+        (p.status === 'queued' || p.status === 'publishing') && !postedKeys.has(postContentKey(p))
+      );
     }
 
     function getPublishedPosts() {

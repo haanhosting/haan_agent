@@ -71,6 +71,17 @@ export function enqueuePosts(
   return { added, existing };
 }
 
+/**
+ * Identifies a post by its content (first headline + caption), so a
+ * re-generated copy of an already-posted post is recognised despite a new id.
+ * Keep in sync with postContentKey() in the dashboard script (server.ts).
+ */
+export function postContentKey(post: PreparedPost): string {
+  const headline = (post.slides?.[0]?.headline || '').toLowerCase().trim();
+  const caption = (post.caption || '').toLowerCase().trim();
+  return `${headline}|${caption}`;
+}
+
 /** Posts more than this late are considered missed and are not auto-published. */
 export const MAX_LATENESS_MS = 90 * 60 * 1000;
 
@@ -80,10 +91,15 @@ export const MAX_LATENESS_MS = 90 * 60 * 1000;
 export function getDuePosts(referenceTime: Date = new Date()): PreparedPost[] {
   const queue = loadQueue();
   const schedule = loadScheduleConfig();
+  const postedKeys = new Set(queue.filter(p => p.status === 'posted').map(postContentKey));
 
   return queue.filter(post => {
     // 1. Must be queued
     if (post.status !== 'queued') return false;
+
+    // 1b. Must not repeat content that is already on Instagram. The dashboard
+    // hides these from the Pending Queue, so they must not auto-publish either.
+    if (postedKeys.has(postContentKey(post))) return false;
 
     // 2. Must be approved (if approval required)
     if (schedule.requireApproval && !post.approved) return false;
