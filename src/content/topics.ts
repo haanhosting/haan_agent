@@ -23,7 +23,7 @@ export const TOPICS: Topic[] = [
   { id: 'web-hosting', label: 'Web Hosting', focus: 'hosting', brief: 'our cPanel web hosting plans', keywords: /web hosting|cpanel|shared hosting/ },
   { id: 'forex', label: 'Forex VPS', focus: 'hosting', brief: 'low-latency VPS / RDP for forex traders running MT4/MT5 robots', keywords: /forex|mt4|mt5|trading|trader/ },
   { id: 'wordpress', label: 'WordPress', focus: 'hosting', brief: 'WordPress sites: hosting, speed and upkeep', keywords: /wordpress/ },
-  { id: 'seo', label: 'SEO & Speed', focus: 'hosting', brief: 'website speed and SEO, and how good hosting affects both', keywords: /\bseo\b|speed|fast|latency|core web vitals/ },
+  { id: 'seo', label: 'SEO & Speed', focus: 'hosting', brief: 'website speed and SEO, and how good hosting affects both', keywords: /\bseo\b|google|ranking|page speed|site speed|website speed|load(ing)? (time|speed)|core web vitals/ },
   { id: 'security', label: 'Security & Backups', focus: 'hosting', brief: 'website and server security: SSL, backups, DDoS protection', keywords: /\bssl\b|backup|ddos|security|secure|firewall|malware/ }
 ];
 

@@ -300,6 +300,9 @@ export function getDashboardHtml(): string {
     .topic-chip:hover { border-color: #3b82f6; }
     .topic-chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
     .topic-row input[type=text] { flex: 1 1 220px; max-width: 320px; }
+    .cat-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 20px; }
+    .cat-bar .topic-chip .n { opacity: 0.65; font-weight: 500; margin-left: 5px; }
+    .cat-bar .topic-chip.empty { opacity: 0.45; }
     .topic-hint { flex-basis: 100%; font-size: 12px; color: var(--muted); }
     .toolbar {
       display: flex;
@@ -752,6 +755,7 @@ export function getDashboardHtml(): string {
           <span class="composer-msg" id="cp-msg"></span>
         </div>
       </div>
+      <div class="cat-bar" id="cat-bar-queue" role="group" aria-label="Filter posts by category"></div>
       <div class="grid-posts" id="queue-grid"></div>
     </section>
 
@@ -767,6 +771,7 @@ export function getDashboardHtml(): string {
           <button class="btn btn-secondary" onclick="loadState()">↻ Refresh</button>
         </div>
       </div>
+      <div class="cat-bar" id="cat-bar-published" role="group" aria-label="Filter posts by category"></div>
       <div class="grid-posts" id="published-grid"></div>
 
       <div class="section-divider">
@@ -1359,9 +1364,64 @@ export function getDashboardHtml(): string {
       if (countEl) countEl.textContent = (next + 1) + ' / ' + total;
     }
 
+    // ------------------------------------------------------------------
+    // Category filter (shared by the Pending and Published tabs)
+    // ------------------------------------------------------------------
+    const CATEGORIES = ${JSON.stringify(TOPICS.map(t => ({ id: t.id, label: t.label, dev: t.focus === 'development', re: t.keywords.source })))}
+      .map(function (c) { return { id: c.id, label: c.label, dev: c.dev, re: new RegExp(c.re) }; });
+    const DEV_LABELS = CATEGORIES.filter(function (c) { return c.dev; }).map(function (c) { return c.label; });
+    const DEV_TAGS = /#(appdevelopment|softwaredevelopment|mobileappdevelopment|customsoftware|softwarehouse|softwarecompany|androiddevelopment|iosdevelopment)\\b/i;
+    let activeCategory = 'all';
+
+    function isDevelopmentPost(post) {
+      if (post.focus) return post.focus === 'development';
+      return DEV_LABELS.indexOf(post.topic) !== -1 || DEV_TAGS.test((post.hashtags || []).join(' '));
+    }
+
+    function postInCategory(post, cat) {
+      if (post.topic === cat.label) return true;
+      if (cat.dev !== isDevelopmentPost(post)) return false;
+      const text = (post.slides || []).map(function (s) {
+        return [s.headline, s.body, s.badge, s.category, s.myth, s.fact].filter(Boolean).join(' ');
+      }).join(' ') + ' ' + (post.caption || '');
+      return cat.re.test(text.toLowerCase());
+    }
+
+    function filterByCategory(posts) {
+      if (activeCategory === 'all') return posts;
+      const cat = CATEGORIES.find(function (c) { return c.id === activeCategory; });
+      return cat ? posts.filter(function (p) { return postInCategory(p, cat); }) : posts;
+    }
+
+    function setCategory(id) {
+      activeCategory = id;
+      renderQueue();
+      renderPublished();
+    }
+
+    function renderCategoryBar(elId, posts) {
+      const chip = function (id, label, n) {
+        return '<button type="button" class="topic-chip' + (activeCategory === id ? ' on' : '') + (n === 0 ? ' empty' : '') +
+          '" aria-pressed="' + (activeCategory === id) + '" onclick="setCategory(\\'' + id + '\\')">' + label + '<span class="n">' + n + '</span></button>';
+      };
+      document.getElementById(elId).innerHTML = '<span class="topic-label" style="font-size:13px; color:var(--muted); font-weight:700;">Category:</span>' +
+        chip('all', 'All', posts.length) +
+        CATEGORIES.map(function (c) { return chip(c.id, c.label, posts.filter(function (p) { return postInCategory(p, c); }).length); }).join('');
+    }
+
+    function emptyCategoryCard() {
+      return '<div class="post-card" style="padding:32px; grid-column: 1 / -1; text-align:center;"><p style="color:var(--muted); margin:0;">No posts in this category yet. Pick the same topic in the generate bar above to create some, or <a href="#" onclick="setCategory(\\'all\\'); return false;" style="color:#60a5fa;">show all posts</a>.</p></div>';
+    }
+
     function renderQueue() {
       const container = document.getElementById('queue-grid');
-      const pending = getPendingPosts();
+      const allPending = getPendingPosts();
+      renderCategoryBar('cat-bar-queue', allPending);
+      const pending = filterByCategory(allPending);
+      if (allPending.length && !pending.length) {
+        container.innerHTML = emptyCategoryCard();
+        return;
+      }
       if (!pending.length) {
         container.innerHTML = '<div class="post-card" style="padding:32px; grid-column: 1 / -1; text-align:center;"><p style="color:var(--muted); margin:0;">🎉 No pending posts in queue! Uploaded posts are in the <strong>✅ Published</strong> tab, or click <strong>"⚡ Generate & Render 5 Posts"</strong> above.</p></div>';
         return;
@@ -1471,8 +1531,12 @@ export function getDashboardHtml(): string {
 
     function renderPublished() {
       const container = document.getElementById('published-grid');
-      const published = getPublishedPosts();
-      if (!published.length) {
+      const allPublished = getPublishedPosts();
+      renderCategoryBar('cat-bar-published', allPublished);
+      const published = filterByCategory(allPublished);
+      if (allPublished.length && !published.length) {
+        container.innerHTML = emptyCategoryCard();
+      } else if (!published.length) {
         container.innerHTML = '<div class="post-card" style="padding:32px; grid-column: 1 / -1; text-align:center;"><p style="color:var(--muted); margin:0;">No posts have been uploaded yet. Click <strong>"📤 Publish Now"</strong> on any post in the Pending Queue.</p></div>';
       } else {
         container.innerHTML = published.map(p => renderPublishedCard(p, 'pub-')).join('');

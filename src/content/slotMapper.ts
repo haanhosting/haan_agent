@@ -126,6 +126,8 @@ export interface PreparedPost {
   aiRefNote?: string;
   /** Topic chosen on the dashboard when this post was generated. */
   topic?: string;
+  /** Which side of the business the post sells; used by the dashboard's category filter. */
+  focus?: 'hosting' | 'development';
 }
 
 /**
@@ -249,7 +251,8 @@ export async function generateDailyPosts(params: {
       igMediaId: null,
       attempts: 0,
       error: null,
-      ...(topic ? { topic: topic.label } : {})
+      ...(topic ? { topic: topic.label } : {}),
+      ...((content as any).focus ? { focus: (content as any).focus } : {})
     };
 
     preparedPosts.push(post);
