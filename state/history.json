@@ -350,5 +350,16 @@
     "headline": "Your Website Deserves NVMe Speed",
     "pillar": "tips",
     "captionHash": "2846704395"
+  },
+  {
+    "date": "2026-12-06",
+    "slot": 101,
+    "template": "T06-quote-card",
+    "palette": "ocean-blue",
+    "decoration": "circuit-lines",
+    "layoutVariant": 2,
+    "headline": "The best time to launch your project was yesterday. The next best time is right now.",
+    "pillar": "quotes",
+    "captionHash": "3568207896"
   }
 ]
