@@ -372,5 +372,16 @@
     "headline": "Got an App Idea? How to Turn It Into a Real Android & iOS App",
     "pillar": "tips",
     "captionHash": "2434961235"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": 1,
+    "template": "T02-split-card",
+    "palette": "navy-sky",
+    "decoration": "none",
+    "layoutVariant": 0,
+    "headline": "Is your clinic or restaurant still taking manual bookings?",
+    "pillar": "tips",
+    "captionHash": "316785276"
   }
 ]
