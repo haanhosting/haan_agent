@@ -3751,5 +3751,109 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-1-5",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "When Excel chats and scattered WhatsApp chats stop scaling.",
+        "body": "Managing orders, inventory, and customer chats across disconnected tools creates bottlenecks. Custom software brings everything into one unified dashboard built for your exact workflow.",
+        "badge": "Custom Software",
+        "category": "Software Development",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Growing a business on spreadsheets and chat threads works until order volume doubles.\n\n- Replace manual data entry with custom dashboards\n- Keep inventory, billing, and team tasks in one system\n- Scale operations without hiring extra admin staff\n- Software built around how your business actually runs\n\nReady to upgrade your workflow? Message us on WhatsApp (+92 317 7109812) or DM your idea to get started with HAAN HOSTING.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #TechSolutions #StartupPakistan #LahoreTech #BusinessGrowth #WebDevelopment #AppDevelopment #SoftwareHouse",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#BusinessAutomation",
+      "#SoftwareDevelopment",
+      "#TechSolutions",
+      "#StartupPakistan",
+      "#LahoreTech",
+      "#BusinessGrowth",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#SoftwareHouse"
+    ],
+    "altText": "A split-card Instagram graphic about replacing spreadsheets and WhatsApp with custom business software built by HAAN HOSTING.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-2-5",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Run SEO Tools Without Local Laptop Lag",
+        "body": "Running heavy automated SEO scrapers, crawlers, and link-building tools locally can freeze your machine. Offload them to a dedicated remote setup with lightning-fast network speeds.",
+        "badge": "SEO Audit Setup",
+        "category": "Performance",
+        "cta": "haanhosting.store",
+        "items": [
+          "Deploy a dedicated Windows RDP with full admin access",
+          "Keep your heavy crawler scripts running 24/7 in the background",
+          "Enjoy isolated resources so your local machine stays fast and responsive"
+        ]
+      }
+    ],
+    "caption": "Tired of your local laptop freezing while running heavy SEO crawlers and audit tools? Offloading your automated tools to a dedicated remote environment keeps your workflows uninterrupted.\n\nHere is how to set up your remote SEO workspace:\n• Deploy a dedicated Windows RDP with full admin access\n• Keep your heavy crawler scripts running 24/7 in the background\n• Enjoy isolated resources so your local machine stays fast and responsive\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#RemoteDesktop",
+      "#DigitalMarketing",
+      "#SEOAduit",
+      "#CloudHosting",
+      "#TechTips",
+      "#ServerManagement"
+    ],
+    "altText": "A checklist graphic detailing how to run heavy SEO crawlers and tools on a remote Windows RDP without lagging your local PC, hosted by Haan Hosting.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-3-5",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "Instagram DMs are enough for scaling an online brand",
+        "body": "Relying purely on manual DMs limits your operational capacity, creates order tracking chaos, and lacks built-in payment security.",
+        "badge": "Web Development",
+        "category": "E-Commerce",
+        "cta": "haanhosting.store",
+        "myth": "MYTH: Instagram DMs are enough for a growing retail business.",
+        "fact": "FACT: A proper e-commerce website automates orders, secures customer trust, and processes payments 24/7 without manual friction."
+      }
+    ],
+    "caption": "Stuck taking manual screenshots and sending bank details in Instagram DMs? Let's clear up a common retail myth.\n\n• Myth: Instagram DMs are enough for a growing retail business.\n• Fact: A dedicated web store automates checkout, organizes inventory, and builds real brand credibility.\n• Web Development: We build robust online stores tailored to how your customers shop.\n\nReady to upgrade your business from manual chats to a professional web storefront? Message us on WhatsApp at +92 317 7109812 to discuss your project or DM us your idea today!\n\n#HaanHosting #WebDevelopment #EcommercePakistan #ShopifyAlternative #CustomWebsite #BusinessGrowth #OnlineStore #WebDevServices #LahoreTech #StartupPakistan #MobileAppDevelopment #CustomSoftware",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommercePakistan",
+      "#CustomWebsite",
+      "#BusinessGrowth",
+      "#OnlineStore",
+      "#WebDevServices",
+      "#LahoreTech",
+      "#StartupPakistan",
+      "#MobileAppDevelopment",
+      "#CustomSoftware"
+    ],
+    "altText": "An educational Instagram graphic comparing the myth of selling solely through Instagram DMs versus the fact of having a professional e-commerce website built by Haan Hosting.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-11"
   }
 ]

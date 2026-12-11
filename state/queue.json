@@ -40,8 +40,12 @@
       "#DigitalTransformation"
     ],
     "altText": "Split-card design post by Haan Hosting focusing on custom software and web development for clinics and restaurants to handle online bookings and orders.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot1-b3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot1-b3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -88,8 +92,12 @@
       "#HaanHostingStore"
     ],
     "altText": "Instagram single post card highlighting a myth versus fact about cPanel staging and WordPress agency hosting for Haan Hosting.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot2-b3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot2-b3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -133,8 +141,12 @@
       "#NVMeVPS"
     ],
     "altText": "A clean split-card graphic for Haan Hosting highlighting developer cloud infrastructure and portfolio deployment.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot3-b3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot3-b3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -180,8 +192,12 @@
       "#LahoreTech"
     ],
     "altText": "An Instagram quote card graphic for Haan Hosting Web Development showing text about upgrading from DM sales to an automated e-commerce website.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot4-b3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot4-b3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -267,8 +283,16 @@
       "#startuptips"
     ],
     "altText": "A 3-slide Instagram carousel by Haan Hosting explaining key considerations for small business owners in Pakistan launching their first online shop, covering NVMe speed, SSL security, and reliable hosting.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot5-b3-1.jpg",
+      "media/2026-12-12/slot5-b3-2.jpg",
+      "media/2026-12-12/slot5-b3-3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b3-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b3-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b3-3.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
