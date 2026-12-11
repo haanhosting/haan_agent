@@ -209,7 +209,7 @@
     "date": "2026-12-12",
     "slot": 5,
     "scheduledAt": "2026-12-12T21:30:00+05:00",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "educational",
     "format": "carousel",
@@ -291,11 +291,12 @@
       "https://haan-agent.pages.dev/media/2026-12-12/slot5-b4-2.jpg",
       "https://haan-agent.pages.dev/media/2026-12-12/slot5-b4-3.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "18245777437316610",
     "attempts": 0,
     "error": null,
     "topic": "App Development",
-    "focus": "development"
+    "focus": "development",
+    "postedAt": "2026-12-11T16:27:09.426Z"
   },
   {
     "id": "2026-12-12-slot1-b3",
