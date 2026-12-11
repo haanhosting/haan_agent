@@ -1,5 +1,298 @@
 [
   {
+    "id": "2026-12-12-slot1-b2",
+    "date": "2026-12-12",
+    "slot": 1,
+    "scheduledAt": "2026-12-12T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 1797005050019,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Still running your entire business on WhatsApp and Excel?",
+        "body": "Scattered chats and disconnected spreadsheets slow down growth. Custom software builds a unified system for your inventory, billing, and team workflow.",
+        "badge": "Custom Software",
+        "category": "Business Automation",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Still managing orders on WhatsApp and tracking inventory in Excel sheets? \n\nSpreadsheets break when orders scale, and important client chats get lost in the noise. It is time to replace manual guesswork with software built around how your business actually operates.\n\n• Centralize orders, billing, and customer data in one secure dashboard\n• Automate repetitive daily tasks to save your team hours of manual entry\n• Scale your operations without adding administrative overhead\n\nReady to upgrade your workflow? Message us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your custom software project.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #TechSolutions #LahoreTech #AppDevelopment #WebDevelopment #BusinessGrowth #StartupPakistan #Operations #DigitalTransformation",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#BusinessAutomation",
+      "#SoftwareDevelopment",
+      "#TechSolutions",
+      "#LahoreTech",
+      "#AppDevelopment",
+      "#WebDevelopment",
+      "#BusinessGrowth",
+      "#StartupPakistan",
+      "#Operations",
+      "#DigitalTransformation"
+    ],
+    "altText": "Instagram split card graphic for HAAN HOSTING software development highlighting the transition from Excel and WhatsApp to custom business software.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot2-b2",
+    "date": "2026-12-12",
+    "slot": 2,
+    "scheduledAt": "2026-12-12T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 1797005050020,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Running 24/7 SEO Crawlers Remotely?",
+        "body": "Keep your heavy automated site audits and continuous scraping tools running smoothly without interruption on a dedicated remote environment.",
+        "badge": "Checklist #07",
+        "category": "SEO & Automation",
+        "cta": "haanhosting.store",
+        "items": [
+          "Deploy a dedicated USA, UK, or Singapore Windows RDP for low latency",
+          "Maintain uninterrupted crawler scripts with full admin access",
+          "Monitor RAM and CPU load closely during massive site index passes"
+        ]
+      }
+    ],
+    "caption": "Running automated SEO scrapers and site crawlers around the clock? Doing heavy auditing on your local machine can slow down your entire workflow and risk disconnects.\n\nHere is how to keep your automated SEO audits running 24/7 seamlessly:\n- Set up a dedicated Windows RDP in your target geo (USA, UK, or Singapore)\n- Use full admin access to schedule cron-like tasks or background crawler scripts\n- Monitor resource usage to prevent memory bottlenecks during deep site crawls\n\nNeed a reliable remote desktop with a clean dedicated IP? Check out our plans starting at $11.99/mo.\n\nSave this post for your next crawler setup, and visit haanhosting.store to get started!\n\n#HaanHosting #WindowsRDP #SEOTools #WebScraping #RemoteDesktop #ServerManagement #TechTips #NVMeSSD #DigitalMarketing #SEOAudit #CloudHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#WebScraping",
+      "#RemoteDesktop",
+      "#ServerManagement",
+      "#TechTips",
+      "#NVMeSSD",
+      "#DigitalMarketing",
+      "#SEOAudit",
+      "#CloudHosting"
+    ],
+    "altText": "Instagram checklist graphic for running 24/7 SEO crawlers and audit tools on a remote Windows RDP.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot3-b2",
+    "date": "2026-12-12",
+    "slot": 3,
+    "scheduledAt": "2026-12-12T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1797005050021,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Deploy your APIs and portfolio on real cloud infrastructure",
+        "body": "Stop running your CS projects locally. Get 4 Cores CPU and 8 GB RAM to test and showcase your apps live.",
+        "badge": "Student Growth",
+        "category": "Development",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Tired of your university projects only working on localhost? It is time to ship them live.\n\n- Host your personal portfolio and backend APIs with ease\n- Benefit from fast NVMe storage and robust 10 Gbps ports\n- Learn real-world server management without breaking the bank\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#DeveloperLife",
+      "#CloudVPS",
+      "#StudentDeveloper",
+      "#WebDevelopment",
+      "#CodeNewbie",
+      "#TechPakistan",
+      "#DevOps",
+      "#SoftwareEngineer",
+      "#ProgrammingLife",
+      "#CloudHosting"
+    ],
+    "altText": "Instagram split-card graphic for HAAN HOSTING showing student growth and API deployment tips with 4 Cores CPU and 8 GB RAM specs.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot4-b2",
+    "date": "2026-12-12",
+    "slot": 4,
+    "scheduledAt": "2026-12-12T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 1797005050022,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Turn your mobile app idea into a reality.",
+        "body": "Got an amazing concept for Android and iOS? Don't let technical hurdles slow down your startup. Partner with us to design and build clean, scalable mobile apps that users love.",
+        "badge": "App Development",
+        "category": "Mobile Apps",
+        "cta": "Message Us"
+      }
+    ],
+    "caption": "Got a brilliant mobile app idea but not sure how to build it? 📱\n\nTurning a startup concept into a polished Android and iOS app requires clean architecture, smooth UI/UX, and reliable backend integration. Our expert development team works closely with founders to transform rough ideas into production-ready mobile applications built to scale.\n\n- Custom Android and iOS mobile app development\n- User-focused UI/UX design and wireframing\n- Secure backend setup and API integrations\n\nReady to launch your product? Message us on WhatsApp (+92 317 7109812) or DM your idea today.\n\n#HaanHosting #AppDevelopment #MobileApps #StartupFounder #AndroidDev #iOSDev #CustomSoftware #TechStartup #AppDesign #AppDevelopmentCompany #SoftwareHouse #MobileAppDevelopment #CodeClean #LaunchYourApp",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileApps",
+      "#StartupFounder",
+      "#AndroidDev",
+      "#iOSDev",
+      "#CustomSoftware",
+      "#TechStartup",
+      "#AppDesign",
+      "#AppDevelopmentCompany",
+      "#SoftwareHouse",
+      "#MobileAppDevelopment"
+    ],
+    "altText": "A split-card Instagram post graphic for Haan Hosting focusing on mobile app development for startups, encouraging founders to send a direct message with their app ideas.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot5-b2",
+    "date": "2026-12-12",
+    "slot": 5,
+    "scheduledAt": "2026-12-12T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 1797005050023,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Got an App Idea? How to Turn It Into a Real Android & iOS App",
+        "body": "Building a mobile app for your startup starts long before writing the first line of code. Here is how to take your idea from notes on a phone to a production-ready application.",
+        "badge": "App Development",
+        "category": "Startup Guide",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Validate your core problem",
+          "Design for user experience",
+          "Choose the right development partner"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Step 1: Define the Minimum Viable Product (MVP)",
+        "body": "Do not try to build every feature on day one. Focus on the core value proposition that solves your user's immediate problem. Get it built, launch it, and learn from real feedback.",
+        "badge": "Strategy",
+        "category": "App Development",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Cut non-essential features for v1",
+          "Focus on core user journey",
+          "Speed up time to market"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Step 2: Build for Both Android & iOS Smoothly",
+        "body": "Your users are split between platforms. Working with an experienced development team ensures your app performs natively, looks polished, and runs reliably on every device screen.",
+        "badge": "Engineering",
+        "category": "App Development",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Cross-platform or native approach",
+          "Optimized UI/UX design",
+          "Rigorous testing before launch"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to Build Your Startup App?",
+        "body": "HAAN HOSTING builds custom mobile apps, websites, and software tailored to your business. Let's discuss your project requirements and bring your idea to life.",
+        "badge": "Let's Build",
+        "category": "App Development",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Custom mobile apps for Android & iOS",
+          "Scalable web applications",
+          "Dedicated development support"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Got a great app idea but need the right technical team to build it? \n\nTurning a startup concept into a polished Android and iOS app takes careful planning, clean architecture, and reliable execution. At HAAN HOSTING, we build custom mobile apps, web applications, and software tailored specifically around how your business works.\n\n- Custom Android & iOS app development\n- Responsive business websites & web apps\n- Tailored software, dashboards & automation\n\nHave an app or software project in mind? Message us on WhatsApp at +92 317 7109812 or DM us your idea to discuss your project with our team!\n\n#HaanHosting #AppDevelopment #MobileAppDevelopment #StartupLife #AndroidApp #iOSApp #WebDevelopment #CustomSoftware #SoftwareEngineer #TechStartup #AppBuilder #BusinessTech #LahoreTech #SoftwareSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileAppDevelopment",
+      "#StartupLife",
+      "#AndroidApp",
+      "#iOSApp",
+      "#WebDevelopment",
+      "#CustomSoftware",
+      "#SoftwareEngineer",
+      "#TechStartup",
+      "#AppBuilder",
+      "#BusinessTech",
+      "#LahoreTech",
+      "#SoftwareSolutions"
+    ],
+    "altText": "A 4-slide carousel guide by HAAN HOSTING outlining the steps to turn a startup app idea into a production-ready Android and iOS application, ending with an invitation to discuss development projects via WhatsApp.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
     "id": "2026-12-12-slot1",
     "date": "2026-12-12",
     "slot": 1,
