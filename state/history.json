@@ -361,5 +361,16 @@
     "headline": "The best time to launch your project was yesterday. The next best time is right now.",
     "pillar": "quotes",
     "captionHash": "3568207896"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "berry-cream",
+    "decoration": "none",
+    "layoutVariant": 1,
+    "headline": "Got an App Idea? How to Turn It Into a Real Android & iOS App",
+    "pillar": "tips",
+    "captionHash": "2434961235"
   }
 ]
