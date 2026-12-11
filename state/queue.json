@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-11-ai1",
+    "date": "2026-12-11",
+    "slot": 101,
+    "scheduledAt": "2026-12-11T19:17:07Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 4222673142,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "How to Get More Customers with a Professional Website",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "beforeText": "Customers walk by, call you on WhatsApp, and leave because they can’t see your menu online.",
+        "afterText": "A custom website or app showcases your products 24/7, lets customers order online, and builds brand trust."
+      }
+    ],
+    "caption": "💡 Wondering why your server or database feels sluggish under heavy load? The culprit is often traditional disk I/O bottlenecks!\n\nHere is why pure NVMe SSD storage makes a massive difference for your workflow:\n\n⚡ Up to 5x Faster Read/Write Speeds compared to standard SATA SSDs\n⚡ Ultra-low latency for instant database queries and faster app response times\n⚡ High IOPS capacity to process thousands of simultaneous visitors effortlessly\n⚡ Reliable 99.9% uptime and zero disk throttling during traffic spikes\n\nAt HAAN Hosting, our Cloud VPS and Windows RDP plans run on genuine NVMe storage to deliver rock-solid performance every single day.\n\n🚀 Upgrade your server speed today:\n🌐 Visit: haanhosting.store\n💬 WhatsApp Support: +92 317 7109812",
+    "hashtags": [
+      "#HaanHosting",
+      "#NVMeSSD",
+      "#VPSHosting",
+      "#CloudServer",
+      "#ServerPerformance",
+      "#WebHosting",
+      "#WindowsRDP",
+      "#TechTips",
+      "#HostingPakistan",
+      "#WebDev"
+    ],
+    "altText": "Educational graphic explaining the speed advantages of NVMe SSD storage over traditional SATA drives for servers and databases.",
+    "images": [
+      "media/2026-12-11/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-11/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.8-flash+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-12-slot1-b4",
     "date": "2026-12-12",
     "slot": 1,
