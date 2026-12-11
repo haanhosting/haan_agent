@@ -3538,5 +3538,218 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-1-4",
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Moving from DMs to a real web store?",
+        "body": "Here is what your online shop actually needs under the hood to run fast and handle real traffic without crashing.",
+        "badge": "E-Commerce Guide",
+        "category": "Web Store Setup",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Avoid common startup mistakes",
+          "Choose the right foundation",
+          "Keep your buyers happy"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 3,
+        "isCover": true
+      },
+      {
+        "headline": "Fast storage keeps customers clicking",
+        "body": "When catalogs grow, standard drives lag. NVMe storage loads product images and checkout pages instantly so buyers don't bounce.",
+        "badge": "Performance",
+        "category": "Speed Optimization",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Faster catalog loading",
+          "Instant checkout response",
+          "Zero lag during peak hours"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 3,
+        "isCover": false
+      },
+      {
+        "headline": "Secure checkout builds instant trust",
+        "body": "An active SSL certificate protects customer data and removes browser warnings. Plus, reliable uptime keeps your doors open 24/7.",
+        "badge": "Security",
+        "category": "Trust & Safety",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Free SSL encryption",
+          "99.9% uptime reliability",
+          "24/7 WhatsApp & ticket support"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 3,
+        "isCover": false
+      }
+    ],
+    "caption": "Moving from DMs to a real web store?\n\nTransitioning your business from social media chats to a dedicated website is a major step. To make sure your first online shop runs smoothly, keep these essentials in mind:\n\n• Fast NVMe storage to load product catalogs instantly\n• Reliable 99.9% uptime backed by 24/7 technical support\n• Secure SSL encryption to protect customer transactions\n\nReady to launch? Start small with our cPanel Web Hosting at just $3.99/mo (includes 1 Website, 10 GB SSD, Free SSL, and 1-Click WordPress).\n\nLink in bio to order at haanhosting.store or reach out via WhatsApp at +92 317 7109812.\n\nSave this post for later!\n\n#HaanHosting #webhosting #onlinestore #pakistanbusiness #ecommerce #wordpresshosting #nvmevps #smallbiztips #webdevelopment #digitalstore #cpanelhosting #techsupport #lahore #startuptips",
+    "hashtags": [
+      "#HaanHosting",
+      "#webhosting",
+      "#onlinestore",
+      "#pakistanbusiness",
+      "#ecommerce",
+      "#wordpresshosting",
+      "#nvmevps",
+      "#smallbiztips",
+      "#webdevelopment",
+      "#digitalstore",
+      "#cpanelhosting",
+      "#techsupport",
+      "#lahore",
+      "#startuptips"
+    ],
+    "altText": "A 3-slide Instagram carousel by Haan Hosting explaining key considerations for small business owners in Pakistan launching their first online shop, covering NVMe speed, SSL security, and reliable hosting.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-2-4",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "Is messy data slowing down your team?",
+        "body": "When orders, inventory, and customer chats are spread across multiple chat threads, scaling becomes a headache.",
+        "badge": "Custom Software",
+        "category": "Operations",
+        "cta": "WhatsApp Us"
+      }
+    ],
+    "caption": "Is messy data slowing down your team? When orders, inventory, and customer chats are spread across multiple chat threads, scaling becomes a headache.\n\n• Centralize your inventory, billing, and CRM into one tailored dashboard\n• Automate manual tasks so your team focuses on growth\n• Get software built around how your business actually runs\n\nReady to upgrade your workflows? Message us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your project.\n\n#HaanHosting #CustomSoftware #SoftwareDevelopment #BusinessAutomation #CRM #InventoryManagement #WebDevelopment #MobileApps #TechSolutions #SoftwareHouse #BusinessGrowth #StartupPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#SoftwareDevelopment",
+      "#BusinessAutomation",
+      "#CRM",
+      "#InventoryManagement",
+      "#WebDevelopment",
+      "#MobileApps",
+      "#TechSolutions",
+      "#SoftwareHouse",
+      "#BusinessGrowth"
+    ],
+    "altText": "A split-card Instagram design for HAAN HOSTING highlighting custom software development to solve messy business operations and streamline workflows.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-3-4",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Keep SEO Audit Bots Running Smoothly",
+        "body": "Running automated SEO scrapers and site auditors on a remote server saves local resources. Ensure your remote setup handles heavy data flows safely.",
+        "badge": "Audit Checklist",
+        "category": "SEO Tips",
+        "cta": "haanhosting.store",
+        "items": [
+          "Set custom user-agents to avoid blocks",
+          "Monitor memory limits during large site crawls",
+          "Save crawler exports directly to remote storage"
+        ]
+      }
+    ],
+    "caption": "Running continuous SEO audits on your projects? Keep your local machine free from heavy web scraping loops by executing them on a dedicated remote environment. \n\n• Avoid local resource locks during deep URL crawls\n• Keep scripts running 24/7 without PC sleep interruptions\n• Analyze large sitemaps and export logs instantly\n\nSave this checklist for your next site audit workflow!\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#SEOTips",
+      "#WebScraping",
+      "#CloudVPS",
+      "#DigitalMarketing",
+      "#ServerManagement",
+      "#RemoteDesktop",
+      "#TechTips",
+      "#WebDevelopment",
+      "#DataCrawling"
+    ],
+    "altText": "An Instagram graphic checklist for SEO professionals running remote web crawlers and audit tools on a cloud VPS.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-4-4",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "Myth vs Fact: Your Store Needs a Real Website",
+        "body": "A professional e‑commerce site does more than showcase products – it secures payments, builds trust, and scales your business.",
+        "badge": "Myth #01",
+        "category": "Web Development",
+        "cta": "haanhosting.store",
+        "myth": "If you only sell through Instagram DMs, a website isn’t necessary.",
+        "fact": "A custom online store with secure checkout boosts credibility and can increase sales by up to 30%."
+      }
+    ],
+    "caption": "Still selling only through DMs? 🚫\n• Get a custom e‑commerce site that accepts cards & wallets.\n• Seamless checkout drives up conversions.\n• Full inventory, analytics, and branding control.\nMessage us on WhatsApp (+92 317 7109812) or DM your idea today!",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#Ecommerce",
+      "#OnlinePayments",
+      "#DigitalStore",
+      "#PakistaniTech",
+      "#Startup",
+      "#BusinessGrowth",
+      "#TechSolutions"
+    ],
+    "altText": "Graphic split into two panels: left panel shows a myth bubble saying “DMs are enough for sales,” right panel shows a fact bubble stating “A custom e‑commerce website with secure payments drives trust and higher sales,” with Haan Hosting branding and a subtle tech‑style background.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261211-5-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "Stop troubleshooting cheap VPS issues on client project deadlines.",
+        "body": "When you manage multiple client websites, slow server response times and unstable connections eat up your billable hours. Upgrade to reliable NVMe infrastructure that just works.",
+        "badge": "Freelance Devs",
+        "category": "Performance",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Your client expects a lightning-fast site. Don't let an overloaded budget server slow down your hard work.\n\n• Deploy high-speed NVMe VPS with 10 Gbps port connectivity\n• Get isolated cloud resources built for stability and speed\n• Maintain 99.9% uptime for every website you build\n• Access 24/7 technical support whenever you need assistance\n\nGive your client projects the reliable home they deserve. Link in bio to explore our plans at haanhosting.store.\n\n#HaanHosting #CloudVPS #WebDeveloperLife #FreelanceDeveloper #NVMeVPS #ServerHosting #WebDevPakistan #TechInfrastructure #DeveloperTools #HostingProvider #WebsitePerformance #CodeLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloperLife",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerHosting",
+      "#WebDevPakistan",
+      "#TechInfrastructure",
+      "#DeveloperTools",
+      "#HostingProvider",
+      "#WebsitePerformance",
+      "#CodeLife"
+    ],
+    "altText": "Instagram single post graphic for Haan Hosting featuring a bold typography statement about freelance web developers using reliable NVMe cloud VPS for client websites.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-11"
   }
 ]

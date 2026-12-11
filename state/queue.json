@@ -40,8 +40,12 @@
       "#DigitalTransformation"
     ],
     "altText": "Instagram split card graphic for HAAN HOSTING software development highlighting the transition from Excel and WhatsApp to custom business software.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot1-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot1-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -91,8 +95,12 @@
       "#CloudHosting"
     ],
     "altText": "Instagram checklist graphic for running 24/7 SEO crawlers and audit tools on a remote Windows RDP.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot2-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot2-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -137,8 +145,12 @@
       "#CloudHosting"
     ],
     "altText": "Instagram split-card graphic for HAAN HOSTING showing student growth and API deployment tips with 4 Cores CPU and 8 GB RAM specs.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot3-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot3-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -184,8 +196,12 @@
       "#MobileAppDevelopment"
     ],
     "altText": "A split-card Instagram post graphic for Haan Hosting focusing on mobile app development for startups, encouraging founders to send a direct message with their app ideas.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot4-b2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot4-b2.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
@@ -286,8 +302,18 @@
       "#SoftwareSolutions"
     ],
     "altText": "A 4-slide carousel guide by HAAN HOSTING outlining the steps to turn a startup app idea into a production-ready Android and iOS application, ending with an invitation to discuss development projects via WhatsApp.",
-    "images": [],
-    "imageUrls": [],
+    "images": [
+      "media/2026-12-12/slot5-b2-1.jpg",
+      "media/2026-12-12/slot5-b2-2.jpg",
+      "media/2026-12-12/slot5-b2-3.jpg",
+      "media/2026-12-12/slot5-b2-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b2-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b2-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b2-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b2-4.jpg"
+    ],
     "igMediaId": null,
     "attempts": 0,
     "error": null
