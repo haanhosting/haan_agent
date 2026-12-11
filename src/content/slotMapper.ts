@@ -210,6 +210,7 @@ export async function generateDailyPosts(params: {
       recentHeadlines,
       angleIndex: i,
       usedBankIds,
+      avoidTemplates: preparedPosts.map(p => p.template),
       ...(topic ? { topic } : {}),
       ...(focus ? { focus } : {}),
       ...(params.bankOnly ? { bankOnly: true } : {})

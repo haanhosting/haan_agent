@@ -21,6 +21,8 @@ export interface GeneratePostOptions {
   topic?: Topic;
   /** Force which side of the business the post sells; default alternates by date and slot. */
   focus?: 'hosting' | 'development';
+  /** Layouts already used by the day's other posts, so a bank pick can avoid repeating one. */
+  avoidTemplates?: string[];
   /** Take the post straight from the content bank without asking any AI provider. */
   bankOnly?: boolean;
   /** Skip the offline bank: resolve to null when every AI provider fails. */
@@ -215,7 +217,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
         format: options.format,
         usedIds: options.usedBankIds || new Set(),
         recentHeadlines: options.recentHeadlines,
-        topicMatch
+        topicMatch,
+        avoidTemplates: options.avoidTemplates
       });
       return bankPost;
     }
@@ -269,7 +272,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     format: options.format,
     usedIds: options.usedBankIds || new Set(),
     recentHeadlines: options.recentHeadlines,
-    topicMatch
+    topicMatch,
+    avoidTemplates: options.avoidTemplates
   });
 }
 

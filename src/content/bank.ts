@@ -15,6 +15,8 @@ export function pickBankPost(params: {
   format: 'single' | 'carousel';
   usedIds: Set<string>;
   recentHeadlines?: string[];
+  /** Layouts already used by other posts that day; a different one is preferred. */
+  avoidTemplates?: string[];
   /** When set, only posts on the chosen topic are considered (if the bank has any). */
   topicMatch?: (post: any) => boolean;
 }): any {
@@ -67,7 +69,14 @@ export function pickBankPost(params: {
 
   // Prefer new hero/bg templates (T13-T24) when available in eligible pool
   const heroEligible = eligible.filter(p => /^T(1[3-9]|2[0-4])/.test(p.template || ''));
-  const pool = heroEligible.length > 0 ? heroEligible : eligible;
+  const avoid = new Set(params.avoidTemplates || []);
+  const fresh = (list: any[]) => list.filter(p => !avoid.has(p.template));
+  // A layout not yet used that day comes first, then the newer hero layouts.
+  const pool =
+    fresh(heroEligible).length > 0 ? fresh(heroEligible)
+    : fresh(eligible).length > 0 ? fresh(eligible)
+    : heroEligible.length > 0 ? heroEligible
+    : eligible;
 
   const idx = Math.floor(Math.random() * pool.length);
   const chosen = pool[idx];
