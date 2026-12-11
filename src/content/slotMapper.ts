@@ -1,3 +1,5 @@
+import { pickServiceFocus } from './prompt.js';
+import { DEVELOPMENT_TEMPLATES } from './templateBriefs.js';
 import { Topic } from './topics.js';
 import fs from 'fs';
 import path from 'path';
@@ -177,6 +179,12 @@ export async function generateDailyPosts(params: {
       pillarDef = pillarsConfig.pillars.find(p => p.id === 'growth') || pillarsConfig.pillars[0];
     }
 
+    // Decide which side of the business the post sells before choosing its layout:
+    // development posts must not land on layouts that show hosting plans or server stats.
+    const focus = params.bankOnly ? undefined : topic?.focus || pickServiceFocus(date, slot.id + batchNum - 1, pillarDef.id);
+    const devLayouts = pillarDef.allowedTemplates.filter(t => DEVELOPMENT_TEMPLATES.includes(t));
+    const allowedTemplates = focus === 'development' && devLayouts.length ? devLayouts : pillarDef.allowedTemplates;
+
     const designDateKey = batchNum === 1 ? date : `${date}-b${batchNum}`;
 
     // Pick unique design per anti-repeat rules
@@ -186,7 +194,7 @@ export async function generateDailyPosts(params: {
       totalSlotsToday: slots.length,
       pillar: pillarDef.id,
       format: slot.format,
-      allowedTemplates: pillarDef.allowedTemplates,
+      allowedTemplates,
       history,
       todayDesigns
     });
@@ -203,6 +211,7 @@ export async function generateDailyPosts(params: {
       angleIndex: i,
       usedBankIds,
       ...(topic ? { topic } : {}),
+      ...(focus ? { focus } : {}),
       ...(params.bankOnly ? { bankOnly: true } : {})
     });
 

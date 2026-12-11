@@ -25,7 +25,12 @@ export const BANK_RECIPES: Array<{ pillar: string; template: string; format: 'si
   { pillar: 'educational', template: 'T08-browser-mockup', format: 'single' },
   { pillar: 'growth', template: 'T12-minimal-editorial', format: 'single' },
   { pillar: 'educational', template: 'T11-carousel', format: 'carousel' },
-  { pillar: 'growth', template: 'T02-split-card', format: 'single' }
+  { pillar: 'growth', template: 'T02-split-card', format: 'single' },
+  { pillar: 'growth', template: 'T15-vs-comparison', format: 'single' },
+  { pillar: 'tips', template: 'T21-steps-timeline', format: 'single' },
+  { pillar: 'trust', template: 'T16-bento-grid', format: 'single' },
+  { pillar: 'growth', template: 'T19-photo-diagonal-hero', format: 'single' },
+  { pillar: 'tips', template: 'T13-cyber-hero-bg', format: 'single' }
 ];
 
 const SIMILARITY_LIMIT = 0.6;

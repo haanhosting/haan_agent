@@ -163,7 +163,7 @@
     "approved": true,
     "pillar": "growth",
     "format": "single",
-    "template": "T16-bento-grid",
+    "template": "T02-split-card",
     "design": {
       "palette": "berry-cream",
       "seed": 10653109,

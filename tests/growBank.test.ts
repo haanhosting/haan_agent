@@ -137,3 +137,44 @@ describe('Choosing topics for generated posts', () => {
     expect(postMatchesTopic(dev, TOPICS.find(t => t.id === 'app-development')!)).toBe(true);
   });
 });
+
+import { qualityProblems, TEMPLATE_BRIEFS, normalizeSlide, DEVELOPMENT_TEMPLATES } from '../src/content/templateBriefs.js';
+import fsq from 'fs';
+
+describe('Post quality checks', () => {
+  const ok = { template: 'T16-bento-grid', format: 'single', caption: 'A caption.', slides: [{ headline: 'Four things your site needs', items: ['Fast pages', 'Free SSL', 'Daily backups', 'Real support'] }] };
+
+  it('has a brief for every layout the generator can choose', () => {
+    const dirs = fsq.readdirSync('templates').filter(d => /^T\d{2}-/.test(d));
+    expect(dirs.filter(d => !TEMPLATE_BRIEFS[d])).toEqual([]);
+    expect(DEVELOPMENT_TEMPLATES.every(t => TEMPLATE_BRIEFS[t])).toBe(true);
+  });
+
+  it('accepts a complete post and rejects one the renderer would pad with stock text', () => {
+    expect(qualityProblems(ok)).toEqual([]);
+    expect(qualityProblems({ ...ok, slides: [{ headline: 'Four things your site needs', body: 'x' }] })[0]).toMatch(/missing exactly 4 items/);
+    expect(qualityProblems({ ...ok, template: 'T15-vs-comparison', slides: [{ headline: 'Old way vs new way' }] })[0]).toMatch(/beforeText/);
+  });
+
+  it('rejects hype, over-long headlines and unverified performance claims', () => {
+    const withHeadline = (headline: string) => qualityProblems({ ...ok, slides: [{ ...ok.slides[0], headline }] }).join(' ');
+    expect(withHeadline('Unlock seamless growth for your brand')).toMatch(/hype/);
+    expect(withHeadline('x'.repeat(95))).toMatch(/max 80/);
+    expect(qualityProblems({ ...ok, caption: 'Trade with zero slippage on our RDP.' }).join(' ')).toMatch(/unverified/);
+    expect(qualityProblems({ ...ok, caption: 'Only 0.8ms to London brokers.' }).join(' ')).toMatch(/unverified/);
+    expect(qualityProblems({ ...ok, caption: '99.9% uptime SLA and 10 Gbps ports.' })).toEqual([]);
+  });
+
+  it('tolerates common alternative field names', () => {
+    const s = normalizeSlide({ headline: 'A vs B', before: 'slow', after: 'fast', steps: ['a', 'b', 'c'] });
+    expect(s.beforeText).toBe('slow');
+    expect(s.afterText).toBe('fast');
+    expect(s.items).toEqual(['a', 'b', 'c']);
+  });
+
+  it('keeps layouts free of latency figures we cannot verify', () => {
+    for (const t of ['T14-datacenter-spotlight', 'T17-forex-telemetry']) {
+      expect(fsq.readFileSync(`templates/${t}/template.html`, 'utf8')).not.toMatch(/\d\s?ms\b|Equinix/i);
+    }
+  });
+});

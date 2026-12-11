@@ -1,3 +1,4 @@
+import { TEMPLATE_BRIEFS, HOOK_STYLES } from './templateBriefs.js';
 import fs from 'fs';
 import path from 'path';
 
@@ -32,6 +33,10 @@ export function pickServiceFocus(date: string, slot: number, pillar: string): Se
   if (pillar === 'offers') return 'hosting';
   const day = Math.floor(new Date(`${date}T00:00:00Z`).getTime() / 86400000);
   return (day + slot) % 2 === 0 ? 'development' : 'hosting';
+}
+
+function templateBrief(template: string): string {
+  return TEMPLATE_BRIEFS[template]?.fields || '"headline": "the hook (max 60 characters)", "body": "one or two plain sentences (max 170 characters)"';
 }
 
 export function buildSystemPrompt(brand: any): string {
@@ -104,7 +109,8 @@ export function buildUserPrompt(params: {
 - Target Format: "${format}"
 - Target Template: "${template}"
 - Service Focus: ${focusBrief}
-${params.topic ? `- REQUIRED TOPIC: the whole post (headline, slides and caption) must be about ${params.topic}. Do not drift to another subject.\n` : ''}- Audience Angle: ${angle}
+${params.topic ? `- REQUIRED TOPIC: the whole post (headline, slides and caption) must be about ${params.topic}. Do not drift to another subject.\n` : ''}- Audience Angle: ${TEMPLATE_BRIEFS[template]?.subject && !params.topic ? `people interested in ${TEMPLATE_BRIEFS[template].subject} (this layout is only for that subject)` : angle}
+- Hook style for this post: ${HOOK_STYLES[(angleIndex + slot) % HOOK_STYLES.length]}
 
 Recent headlines to AVOID duplicating:
 ${recentHeadlines.map(h => `- "${h}"`).join('\n') || '- None'}
@@ -112,34 +118,27 @@ ${recentHeadlines.map(h => `- "${h}"`).join('\n') || '- None'}
 Available Verified Offers (Use ONLY if pillar is "offers"):
 ${JSON.stringify(verifiedOffers, null, 2)}
 
-Required JSON Schema:
+HOW TO WRITE IT (this is what separates a post people stop for from one they scroll past):
+- One idea per post. Decide the single thing the reader should remember, then cut everything else.
+- Headline: the hook. Max 60 characters and about 9 words. Name a real situation, problem or outcome the reader recognises, in the hook style given above. Never a vague slogan, never two ideas joined by a colon or dash.
+- Write like a knowledgeable friend, in plain words. No hype words (unlock, unleash, elevate, supercharge, seamless, cutting-edge, next-level, game-changer, blazing, lightning-fast).
+- Be specific. Prefer a concrete detail over an adjective: "free SSL on every plan" beats "great security".
+- Only use numbers from the verified facts above. Never state latency in ms, speed-up percentages, "zero slippage", "zero downtime" or any guarantee beyond the 99.9% uptime SLA.
+- Lists: every item short, parallel in form, and useful on its own.
+- Caption: first line is a fresh hook (max 90 characters) that does not repeat the headline. Then a blank line, 3 short lines starting with "•" that add value beyond the image, a blank line, one clear call to action, a blank line, then the hashtags.
+- No emojis on the slides. At most 2 in the caption.
+
+Required JSON (write exactly these slide fields for ${template}, with no placeholders):
 {
   "pillar": "${pillar}",
   "format": "${format}",
-  "template": "${template}",
-  "offerId": "starter-vps-1199 (only if pillar is offers)",
+  "template": "${template}",${pillar === 'offers' ? '\n  "offerId": "the id of the verified offer used",' : ''}
   "slides": [
-    {
-      "headline": "Punchy headline (max 75 chars)",
-      "body": "Clear supporting text (max 200 chars)",
-      "badge": "Short badge tag (e.g., Tip #04, Cloud VPS)",
-      "category": "Topic category (e.g., Performance, Security)",
-      "cta": "haanhosting.store",
-      // Include template specific fields if applicable:
-      // For T03: "items": ["Item 1", "Item 2", "Item 3"]
-      // For T04: "statNumber": "10 Gbps", "statLabel": "Port Speed"
-      // For T05: "planName": "Starter Cloud VPS", "price": "$11.99/mo", "specs": ["4 Cores CPU", "8 GB RAM", "50 GB NVMe", "10 Gbps Port"], "ctaButtonText": "Order at haanhosting.store"
-      // For T07: "myth": "Myth statement", "fact": "Fact statement"
-      // For T08: "urlDomain": "haanhosting.store/vps", "statusText": "Online", "contentTitle": "Title"
-      // For T09: "terminalTitle": "haan@admin:~", "command": "curl -I haanhosting.store", "output": "HTTP/2 200", "successLine": "Connected"
-      // For T10: "options": [{"letter": "A", "text": "Option 1"}, {"letter": "B", "text": "Option 2"}], "promptText": "Comment A or B below!"
-      // For T11 (if format=carousel, provide 3 to 5 slides in this array with isCover=true on first slide and slideIndex/totalSlides):
-      // "slideIndex": 1, "totalSlides": 3, "isCover": true, "bullets": ["Point 1", "Point 2"]
-    }
+    { ${templateBrief(template)}, "badge": "2-3 word topic tag shown in the corner (e.g. ${focus === 'development' ? 'App Development' : 'Cloud VPS'})", "cta": "${focus === 'development' ? 'Message us on WhatsApp' : 'haanhosting.store'}" }
   ],
-  "caption": "Full Instagram caption with hook, bullet points, CTA, and hashtag block.",
-  "hashtags": ["#HaanHosting", "#webhosting", "#cloudvps", "#pakistantech", ...8 to 15 hashtags],
-  "altText": "Descriptive accessibility alt-text explaining the post visuals and core message."
+  "caption": "as described above",
+  "hashtags": ["#HaanHosting", "...8 to 15 in total, specific to this post"],
+  "altText": "One sentence describing the image and its message for screen readers."
 }
 
 Reply with ONLY the raw JSON object.`;

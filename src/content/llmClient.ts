@@ -6,6 +6,7 @@ import { buildSystemPrompt, buildUserPrompt, pickServiceFocus } from './prompt.j
 import { validatePost } from './validator.js';
 import { pickBankPost } from './bank.js';
 import { Topic, postMatchesTopic } from './topics.js';
+import { qualityProblems, normalizeSlide } from './templateBriefs.js';
 
 export interface GeneratePostOptions {
   date: string;
@@ -228,6 +229,7 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
       const parsed = JSON.parse(jsonStr, (_key, value) => (value === null ? undefined : value));
 
       // Validate schema
+      if (Array.isArray(parsed?.slides)) parsed.slides = parsed.slides.map(normalizeSlide);
       const parseResult = GeneratedPostSchema.safeParse(parsed);
       if (!parseResult.success) {
         console.warn(`[Content Generator] Zod validation failed for ${provider}:`, parseResult.error.message);
@@ -242,6 +244,12 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
       }
 
       console.log(`[Content Generator] Success with provider: ${provider} (${focus})`);
+      const problems = qualityProblems(parseResult.data);
+      if (problems.length) {
+        console.warn(`[Content Generator] ${provider} post rejected on quality: ${problems.join('; ')}`);
+        continue;
+      }
+
       if (focus === 'development') {
         // The site has no per-service pages we can vouch for, so never show an invented path.
         for (const slide of parseResult.data.slides) if (slide.urlDomain) slide.urlDomain = 'haanhosting.store';

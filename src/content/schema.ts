@@ -33,7 +33,12 @@ export const SlideDataSchema = z.object({
   slideIndex: z.number().int().optional(),
   totalSlides: z.number().int().optional(),
   isCover: z.boolean().optional(),
-  editorialTag: z.string().max(40).optional()
+  editorialTag: z.string().max(40).optional(),
+  // Without these the fields were silently dropped, leaving T02/T13/T15/T18/T19 with gaps.
+  highlight: z.string().max(80).optional(),
+  beforeText: z.string().max(200).optional(),
+  afterText: z.string().max(200).optional(),
+  priceBadge: z.string().max(60).optional()
 });
 
 export type SlideData = z.infer<typeof SlideDataSchema>;

@@ -342,6 +342,8 @@
   border-radius: 0 !important;
 }
 .canvas.clean.t20 .gauge::before { display: none !important; }
+.canvas.clean.t20 .gauge-inner { gap: 26px !important; }
+.canvas.clean.t20 .stat-number { line-height: 1.05 !important; }
 .canvas.clean.t20 .stat-number { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 150px; letter-spacing: -0.03em; }
 .canvas.clean.t20 .stat-label { color: rgba(255, 255, 255, 0.7) !important; font-family: 'Inter', sans-serif !important; font-weight: 500 !important; font-size: 22px !important; letter-spacing: 0.2em !important; }
 
