@@ -1,5 +1,279 @@
 [
   {
+    "id": "2026-12-12-slot1-b3",
+    "date": "2026-12-12",
+    "slot": 1,
+    "scheduledAt": "2026-12-12T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 1797005501960,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Is your clinic or restaurant still taking manual bookings?",
+        "body": "Stop losing patients and customers to missed calls and messy WhatsApp chats. A custom booking system brings orders and appointments straight to your screen.",
+        "badge": "Custom Software",
+        "category": "Web & App Development",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Still managing tables, appointments, or patient check-ins with pen and paper or chaotic chat threads? It's time to upgrade your local business.\n\nHere is what a custom-built digital system does for your daily operations:\n• Automated online booking and table reservations 24/7\n• Direct mobile notifications so you never miss a client\n• Clean dashboards to track daily orders and patient logs effortlessly\n\nGive your customers the smooth, professional experience they expect while saving hours of admin work every single day.\n\nMessage us on WhatsApp at +92 317 7109812 or DM us your idea to discuss your project.\n\n#HaanHosting #WebDevelopment #AppDevelopment #CustomSoftware #RestaurantTech #ClinicManagement #LocalBusiness #MobileAppDevelopment #SoftwareSolutions #BusinessAutomation #WebApps #DigitalTransformation #Startups",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#RestaurantTech",
+      "#ClinicManagement",
+      "#LocalBusiness",
+      "#MobileAppDevelopment",
+      "#SoftwareSolutions",
+      "#BusinessAutomation",
+      "#WebApps",
+      "#DigitalTransformation"
+    ],
+    "altText": "Split-card design post by Haan Hosting focusing on custom software and web development for clinics and restaurants to handle online bookings and orders.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot2-b3",
+    "date": "2026-12-12",
+    "slot": 2,
+    "scheduledAt": "2026-12-12T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1797005501961,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Is cPanel staging enough for client sites?",
+        "body": "Let's clear up the confusion around client site deployments and backups for agency workflows.",
+        "badge": "Agency Tech",
+        "category": "cPanel & WordPress",
+        "cta": "haanhosting.store",
+        "myth": "Using only cPanel quick installers is enough for a live client agency site.",
+        "fact": "You need proper staging, isolated resource allocations, and automated offsite backups."
+      }
+    ],
+    "caption": "Does cPanel staging guarantee your client site is safe? \n\n- Stop relying on basic quick-installs without robust backup strategies\n- Get cPanel hosting with free SSL, 1-click WordPress, and 24/7 expert support starting at just $3.99/mo\n- Scale up to our Starter Web Hosting plan for reliable performance\n- Save this for later if you manage multiple client websites\n- Link in bio to order at haanhosting.store\n\n#HaanHosting #cPanelHosting #WordPressAgency #WebHostingPakistan #ClientSites #WebDevLife #SecureHosting #WordPressDeveloper #TechTips #HostYourSite #HaanHostingStore",
+    "hashtags": [
+      "#HaanHosting",
+      "#cPanelHosting",
+      "#WordPressAgency",
+      "#WebHostingPakistan",
+      "#ClientSites",
+      "#WebDevLife",
+      "#SecureHosting",
+      "#WordPressDeveloper",
+      "#TechTips",
+      "#HostYourSite",
+      "#HaanHostingStore"
+    ],
+    "altText": "Instagram single post card highlighting a myth versus fact about cPanel staging and WordPress agency hosting for Haan Hosting.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot3-b3",
+    "date": "2026-12-12",
+    "slot": 3,
+    "scheduledAt": "2026-12-12T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 1797005501962,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Give your side projects a real home online",
+        "body": "Stop running your APIs and portfolio on a sluggish local machine. Get reliable cloud infrastructure with 99.9% uptime and 24/7 support from Lahore.",
+        "badge": "Developer Growth",
+        "category": "Cloud Infrastructure",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Give your side projects a real home online!\n\n- Deploy APIs and portfolios on dedicated cloud resources\n- Enjoy 99.9% uptime backed by 24/7 technical support\n- Fast NVMe storage and robust connectivity to scale your code\n- Connect with our team via WhatsApp for instant assistance\n\nSave this post for your next deployment and visit haanhosting.store to get started.",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebHosting",
+      "#DeveloperLife",
+      "#CodeDeployment",
+      "#TechPakistan",
+      "#LahoreTech",
+      "#FullStackDeveloper",
+      "#ServerHosting",
+      "#NVMeVPS"
+    ],
+    "altText": "A clean split-card graphic for Haan Hosting highlighting developer cloud infrastructure and portfolio deployment.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot4-b3",
+    "date": "2026-12-12",
+    "slot": 4,
+    "scheduledAt": "2026-12-12T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 1797005501963,
+      "decoration": "none",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Stop losing sales in the DMs. Get a real online store.",
+        "body": "Selling only through chat leads to missed orders, manual payment follow-ups, and tired customers. A professional e-commerce website lets your business run 24/7 with automated checkout.",
+        "badge": "Web Development",
+        "category": "E-Commerce",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Tired of answering \"price please\" in your DMs all day? 🛍️\n\nMoving your business from chat-only to a proper website changes everything for your brand and your customers.\n\n• Secure online checkout for smooth payments\n• Clean product catalogs that build instant trust\n• 24/7 automated sales even while you sleep\n\nReady to scale your business online? Send us a DM or message us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #EcommerceStore #ShopifyAlternative #WebDesignPakistan #CustomWebsite #OnlineBusiness #MobileAppDevelopment #StartupPakistan #BusinessGrowth #WebDeveloper #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommerceStore",
+      "#ShopifyAlternative",
+      "#WebDesignPakistan",
+      "#CustomWebsite",
+      "#OnlineBusiness",
+      "#MobileAppDevelopment",
+      "#StartupPakistan",
+      "#BusinessGrowth",
+      "#WebDeveloper",
+      "#LahoreTech"
+    ],
+    "altText": "An Instagram quote card graphic for Haan Hosting Web Development showing text about upgrading from DM sales to an automated e-commerce website.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
+    "id": "2026-12-12-slot5-b3",
+    "date": "2026-12-12",
+    "slot": 5,
+    "scheduledAt": "2026-12-12T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "sand-terracotta",
+      "seed": 1797005501964,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Moving from DMs to a real web store?",
+        "body": "Here is what your online shop actually needs under the hood to run fast and handle real traffic without crashing.",
+        "badge": "E-Commerce Guide",
+        "category": "Web Store Setup",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Avoid common startup mistakes",
+          "Choose the right foundation",
+          "Keep your buyers happy"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 3,
+        "isCover": true
+      },
+      {
+        "headline": "Fast storage keeps customers clicking",
+        "body": "When catalogs grow, standard drives lag. NVMe storage loads product images and checkout pages instantly so buyers don't bounce.",
+        "badge": "Performance",
+        "category": "Speed Optimization",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Faster catalog loading",
+          "Instant checkout response",
+          "Zero lag during peak hours"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 3,
+        "isCover": false
+      },
+      {
+        "headline": "Secure checkout builds instant trust",
+        "body": "An active SSL certificate protects customer data and removes browser warnings. Plus, reliable uptime keeps your doors open 24/7.",
+        "badge": "Security",
+        "category": "Trust & Safety",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Free SSL encryption",
+          "99.9% uptime reliability",
+          "24/7 WhatsApp & ticket support"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 3,
+        "isCover": false
+      }
+    ],
+    "caption": "Moving from DMs to a real web store?\n\nTransitioning your business from social media chats to a dedicated website is a major step. To make sure your first online shop runs smoothly, keep these essentials in mind:\n\n• Fast NVMe storage to load product catalogs instantly\n• Reliable 99.9% uptime backed by 24/7 technical support\n• Secure SSL encryption to protect customer transactions\n\nReady to launch? Start small with our cPanel Web Hosting at just $3.99/mo (includes 1 Website, 10 GB SSD, Free SSL, and 1-Click WordPress).\n\nLink in bio to order at haanhosting.store or reach out via WhatsApp at +92 317 7109812.\n\nSave this post for later!\n\n#HaanHosting #webhosting #onlinestore #pakistanbusiness #ecommerce #wordpresshosting #nvmevps #smallbiztips #webdevelopment #digitalstore #cpanelhosting #techsupport #lahore #startuptips",
+    "hashtags": [
+      "#HaanHosting",
+      "#webhosting",
+      "#onlinestore",
+      "#pakistanbusiness",
+      "#ecommerce",
+      "#wordpresshosting",
+      "#nvmevps",
+      "#smallbiztips",
+      "#webdevelopment",
+      "#digitalstore",
+      "#cpanelhosting",
+      "#techsupport",
+      "#lahore",
+      "#startuptips"
+    ],
+    "altText": "A 3-slide Instagram carousel by Haan Hosting explaining key considerations for small business owners in Pakistan launching their first online shop, covering NVMe speed, SSL security, and reliable hosting.",
+    "images": [],
+    "imageUrls": [],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null
+  },
+  {
     "id": "2026-12-12-slot1-b2",
     "date": "2026-12-12",
     "slot": 1,
