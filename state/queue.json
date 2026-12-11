@@ -1,5 +1,302 @@
 [
   {
+    "id": "2026-12-12-slot1-b4",
+    "date": "2026-12-12",
+    "slot": 1,
+    "scheduledAt": "2026-12-12T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T04-big-number",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 4221732310,
+      "decoration": "corner-brackets",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Still Waiting for Customers to Walk In?",
+        "body": "When people search for your products in Pakistan, they find your competitors instead. A professional business website captures buyers before they ever leave home.",
+        "badge": "Web Development",
+        "category": "Web Development",
+        "cta": "WhatsApp +92 317 7109812",
+        "statNumber": "81%",
+        "statLabel": "Of Buyers Research Online First"
+      }
+    ],
+    "caption": "Your shop might be closed at night, but your competitors are still making sales.\n\nRunning a physical shop without a website means you rely entirely on walk-in traffic or manual chats. Here is what changes when your business gets a custom website:\n\n• Show your full product catalog and prices anytime, anywhere\n• Show up directly when local buyers search on Google\n• Build real trust and accept direct orders or inquiries effortlessly\n\nAt HAAN, we build custom business websites, landing pages, and web apps tailored specifically to how your business operates.\n\nReady to bring your business online? Message us on WhatsApp at +92 317 7109812 or DM us your idea today to get started.",
+    "hashtags": [
+      "#HaanHosting",
+      "#mobileappdevelopment",
+      "#softwarecompany",
+      "#appdevelopment",
+      "#uiuxdesign",
+      "#startuppakistan",
+      "#webdesign",
+      "#webdeveloper",
+      "#webhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "Graphic showing 81% of buyers research online first, highlighting why physical shops in Pakistan need a professional custom business website to stop losing customers to competitors.",
+    "images": [
+      "media/2026-12-12/slot1-b4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot1-b4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "topic": "Web Development",
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-12-slot2-b4",
+    "date": "2026-12-12",
+    "slot": 2,
+    "scheduledAt": "2026-12-12T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "design": {
+      "palette": "forest-lime",
+      "seed": 4204954691,
+      "decoration": "isometric-cube",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Got an App Idea? Turn It Into a Real Android & iOS App",
+        "body": "Don't let your startup idea stay stuck in your notes app. Partner with our team to design, build, and launch a production-ready mobile app for your business.",
+        "badge": "App Development",
+        "category": "Mobile Apps",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Got an app idea sitting in your notes app? It is time to bring it to life.\n\nBuilding a successful mobile app for your startup or business requires more than just clean code—it needs intuitive UI/UX design, reliable backend integration, and a smooth launch across both Android and iOS.\n\n- Custom Android & iOS app development tailored to your workflow\n- Scalable architecture designed to grow with your user base\n- End-to-end development from initial concept to store deployment\n\nReady to build your next big project? Message us on WhatsApp (+92 317 7109812) or DM your idea today!\n\n#HaanHosting #AppDevelopment #MobileAppDevelopment #AndroidDev #iOSDev #StartupLife #AppDesign #CustomSoftware #TechStartup #SoftwareDevelopment #MobileApps #StartupFounder #CodeLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#softwarehouse",
+      "#softwaredevelopment",
+      "#androiddevelopment",
+      "#ecommercewebsite",
+      "#webdevelopment",
+      "#iosdevelopment",
+      "#cloudhosting",
+      "#pakistantech"
+    ],
+    "altText": "Bold statement text graphic for Haan Hosting app development services, inviting startup founders to turn their mobile app ideas into real Android and iOS applications.",
+    "images": [
+      "media/2026-12-12/slot2-b4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot2-b4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "topic": "App Development",
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-12-slot3-b4",
+    "date": "2026-12-12",
+    "slot": 3,
+    "scheduledAt": "2026-12-12T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 4188177072,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Still running your entire business on WhatsApp and Excel?",
+        "body": "Scattered chats and manual spreadsheets lead to missed orders, billing mistakes, and lost hours. Custom software connects your inventory, billing, and CRM into one automated system built for how you work.",
+        "badge": "Custom Software",
+        "category": "Business Automation",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Are WhatsApp chats and manual Excel sheets slowing down your growth?\n\n• Centralize orders, inventory, and customer data in one secure place\n• Eliminate manual data entry errors and wasted daily hours\n• Scale your operations with tailored dashboards and automations\n\nStop letting messy workflows hold back your business potential. Message us on WhatsApp (+92 317 7109812) or DM your idea to discuss your custom software project with our team.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #TechSolutions #CRM #InventoryManagement #StartupPakistan #LahoreTech #BusinessGrowth #WebAndApp #DigitalTransformation #SoftwareEngineer #Automation",
+    "hashtags": [
+      "#HaanHosting",
+      "#softwarecompany",
+      "#webdesign",
+      "#appdevelopment",
+      "#businesswebsite",
+      "#mobileappdevelopment",
+      "#customsoftware",
+      "#webhosting",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "Minimal editorial design highlighting custom software development for businesses moving away from spreadsheets and WhatsApp.",
+    "images": [
+      "media/2026-12-12/slot3-b4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot3-b4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "topic": "Custom Software",
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-12-slot4-b4",
+    "date": "2026-12-12",
+    "slot": 4,
+    "scheduledAt": "2026-12-12T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 10653109,
+      "decoration": "glow-orb",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Upgrade Your Clinic, School or Restaurant Online",
+        "body": "Manual bookings and phone orders slow down growth. Get a custom web development solution built for seamless online booking, client intake, and automated ordering.",
+        "badge": "Web Development",
+        "category": "Custom Solutions",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Is your clinic, school, or restaurant still losing time on manual appointment calls and paper logs?\n\n• Custom booking portals built around your exact workflow\n• Fast, responsive business websites optimized for mobile users\n• Integrated online ordering and patient/student management systems\n\nStop missing leads after hours. Let's build a web application that drives real business results.\n\nMessage us on WhatsApp (+92 317 7109812) or DM your idea to discuss your project with our development team.\n\n#HaanHosting #WebDevelopment #WebDeveloper #CustomSoftware #WebDesignPakistan #ClinicManagement #RestaurantTech #SchoolManagement #BusinessWebsite #AppDevelopment #SoftwareSolutions #LahoreTech #WebApps #DigitalTransformation",
+    "hashtags": [
+      "#HaanHosting",
+      "#softwarehouse",
+      "#webdevelopment",
+      "#softwaredevelopment",
+      "#uiuxdesign",
+      "#ecommercewebsite",
+      "#startuppakistan",
+      "#pakistantech",
+      "#cloudhosting"
+    ],
+    "altText": "Bento grid graphic highlighting custom web development solutions for clinics, schools, and restaurants featuring automated booking and management systems by Haan Hosting.",
+    "images": [
+      "media/2026-12-12/slot4-b4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot4-b4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "topic": "Web Development",
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-12-slot5-b4",
+    "date": "2026-12-12",
+    "slot": 5,
+    "scheduledAt": "2026-12-12T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 4288842786,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Why Your Business Needs a Dedicated Mobile App",
+        "body": "Websites are great for discovery, but mobile apps keep customers engaged in their pockets every single day.",
+        "badge": "App Development",
+        "category": "Mobile Apps",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Direct push notifications",
+          "Faster user experience",
+          "Builds stronger brand loyalty"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 3,
+        "isCover": true
+      },
+      {
+        "headline": "Android & iOS Apps Built for Your Startup",
+        "body": "We engineer high-performance mobile applications tailored specifically around your business workflow and customer needs.",
+        "badge": "Native & Cross-Platform",
+        "category": "Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Custom UI/UX design",
+          "Secure backend integration",
+          "Optimized for app store success"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 3,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to Build Your Custom Mobile App?",
+        "body": "Stop relying solely on web browsers. Give your users a dedicated app experience they can access with a single tap.",
+        "badge": "Let's Talk",
+        "category": "Next Steps",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Discuss your project scope",
+          "Get expert technical guidance",
+          "WhatsApp: +92 317 7109812"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 3,
+        "isCover": false
+      }
+    ],
+    "caption": "Got a game-changing app idea? Turn it into a real Android & iOS app for your business.\n\n- Custom UI/UX design tailored for startups and growing enterprises\n- Robust backend infrastructure and secure database integration\n- Direct customer reach through push notifications and native features\n\nMessage us on WhatsApp at +92 317 7109812 or DM us your idea to discuss your project today!\n\n#HaanHosting #AppDevelopment #MobileApps #AndroidApp #iOSApp #SoftwareDevelopment #TechStartup #AppDesign #BusinessApps #WebDevelopment #CustomSoftware #DeveloperLife #LahoreTech #AppDevelopers",
+    "hashtags": [
+      "#HaanHosting",
+      "#appdevelopment",
+      "#androiddevelopment",
+      "#mobileappdevelopment",
+      "#customsoftware",
+      "#businesswebsite",
+      "#softwarecompany",
+      "#onlinebusiness",
+      "#webdeveloper",
+      "#webhosting"
+    ],
+    "altText": "A carousel post by Haan Hosting explaining the benefits of custom mobile app development for businesses and startups, with a call to action to message on WhatsApp.",
+    "images": [
+      "media/2026-12-12/slot5-b4-1.jpg",
+      "media/2026-12-12/slot5-b4-2.jpg",
+      "media/2026-12-12/slot5-b4-3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b4-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b4-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-12/slot5-b4-3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "topic": "App Development",
+    "focus": "development"
+  },
+  {
     "id": "2026-12-12-slot1-b3",
     "date": "2026-12-12",
     "slot": 1,
