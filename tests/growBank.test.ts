@@ -96,3 +96,44 @@ describe('Development-services posts', () => {
     }
   });
 });
+
+import { resolveTopics, postMatchesTopic, customTopic, TOPICS } from '../src/content/topics.js';
+import { pickBankPost } from '../src/content/bank.js';
+
+describe('Choosing topics for generated posts', () => {
+  it('resolves ids and free text, ignoring unknown ids', () => {
+    const topics = resolveTopics(['app-development', 'nope', 'VPS'], 'Restaurant ordering app');
+    expect(topics.map(t => t.id)).toEqual(['app-development', 'vps', 'custom']);
+    expect(topics[2].focus).toBe('development');
+    expect(resolveTopics('rdp,forex').map(t => t.id)).toEqual(['rdp', 'forex']);
+    expect(resolveTopics(undefined, '  ')).toEqual([]);
+  });
+
+  it('strips characters that could break out of the prompt or a shell', () => {
+    const t = customTopic('Black Friday `rm -rf` ${x}\n<b>sale</b>')!;
+    expect(t.label).not.toMatch(/[`${}<>\n]/);
+    expect(customTopic('a'.repeat(300))!.label.length).toBe(120);
+  });
+
+  it('tells the AI the required topic', () => {
+    const prompt = buildUserPrompt({ date: '2026-12-12', slot: 1, pillar: 'tips', format: 'single', template: 'T02-split-card', recentHeadlines: [], verifiedOffers: [], topic: 'Windows RDP — our plans' });
+    expect(prompt).toMatch(/REQUIRED TOPIC: .*Windows RDP/);
+    expect(buildUserPrompt({ date: '2026-12-12', slot: 1, pillar: 'tips', format: 'single', template: 'T02-split-card', recentHeadlines: [], verifiedOffers: [] })).not.toMatch(/REQUIRED TOPIC/);
+  });
+
+  it('falls back to bank posts on the chosen topic', () => {
+    for (const id of ['app-development', 'rdp', 'forex', 'wordpress']) {
+      const topic = TOPICS.find(t => t.id === id)!;
+      for (let i = 0; i < 10; i++) {
+        const post = pickBankPost({ pillar: 'tips', format: 'single', usedIds: new Set(), topicMatch: p => postMatchesTopic(p, topic) });
+        expect(postMatchesTopic(post, topic)).toBe(true);
+      }
+    }
+  });
+
+  it('keeps hosting topics off development posts and the other way round', () => {
+    const dev = { focus: 'development', slides: [{ headline: 'We build your app on a VPS' }], caption: '' };
+    expect(postMatchesTopic(dev, TOPICS.find(t => t.id === 'vps')!)).toBe(false);
+    expect(postMatchesTopic(dev, TOPICS.find(t => t.id === 'app-development')!)).toBe(true);
+  });
+});

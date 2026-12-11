@@ -5,6 +5,7 @@ import { GeneratedPost, GeneratedPostSchema } from './schema.js';
 import { buildSystemPrompt, buildUserPrompt, pickServiceFocus } from './prompt.js';
 import { validatePost } from './validator.js';
 import { pickBankPost } from './bank.js';
+import { Topic, postMatchesTopic } from './topics.js';
 
 export interface GeneratePostOptions {
   date: string;
@@ -15,6 +16,8 @@ export interface GeneratePostOptions {
   recentHeadlines: string[];
   angleIndex?: number;
   usedBankIds?: Set<string>;
+  /** A topic the post must be about (chosen on the dashboard). */
+  topic?: Topic;
   /** Force which side of the business the post sells; default alternates by date and slot. */
   focus?: 'hosting' | 'development';
   /** Skip the offline bank: resolve to null when every AI provider fails. */
@@ -183,7 +186,9 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
   const brand = loadBrandConfig();
   const order = providers.llm?.providerOrder || ['gemini', 'groq', 'openrouter', 'bank'];
 
-  const focus = options.focus || pickServiceFocus(options.date, options.slot, options.pillar);
+  const topic = options.topic;
+  const topicMatch = topic ? (post: any) => postMatchesTopic(post, topic) : undefined;
+  const focus = options.focus || topic?.focus || pickServiceFocus(options.date, options.slot, options.pillar);
   const systemPrompt = buildSystemPrompt(brand);
   const userPrompt = buildUserPrompt({
     date: options.date,
@@ -194,7 +199,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     recentHeadlines: options.recentHeadlines,
     verifiedOffers: brand.offers || [],
     angleIndex: options.angleIndex,
-    focus
+    focus,
+    topic: topic ? `${topic.label} — ${topic.brief}` : undefined
   });
 
   for (const provider of order) {
@@ -205,7 +211,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
         pillar: options.pillar,
         format: options.format,
         usedIds: options.usedBankIds || new Set(),
-        recentHeadlines: options.recentHeadlines
+        recentHeadlines: options.recentHeadlines,
+        topicMatch
       });
       return bankPost;
     }
@@ -215,7 +222,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
       const rawResponse = await callProviderWithFallback(provider, systemPrompt, userPrompt, providers.llm[provider] || {});
 
       const jsonStr = extractJsonString(rawResponse);
-      const parsed = JSON.parse(jsonStr);
+      // Some models write null for fields they leave out (e.g. "offerId": null); treat those as absent.
+      const parsed = JSON.parse(jsonStr, (_key, value) => (value === null ? undefined : value));
 
       // Validate schema
       const parseResult = GeneratedPostSchema.safeParse(parsed);
@@ -250,7 +258,8 @@ export async function generatePost(options: GeneratePostOptions): Promise<Genera
     pillar: options.pillar,
     format: options.format,
     usedIds: options.usedBankIds || new Set(),
-    recentHeadlines: options.recentHeadlines
+    recentHeadlines: options.recentHeadlines,
+    topicMatch
   });
 }
 

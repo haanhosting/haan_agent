@@ -75,6 +75,8 @@ export function buildUserPrompt(params: {
   verifiedOffers: any[];
   angleIndex?: number;
   focus?: ServiceFocus;
+  /** A subject the post must be about. */
+  topic?: string;
 }): string {
   const {
     date,
@@ -102,7 +104,7 @@ export function buildUserPrompt(params: {
 - Target Format: "${format}"
 - Target Template: "${template}"
 - Service Focus: ${focusBrief}
-- Audience Angle: ${angle}
+${params.topic ? `- REQUIRED TOPIC: the whole post (headline, slides and caption) must be about ${params.topic}. Do not drift to another subject.\n` : ''}- Audience Angle: ${angle}
 
 Recent headlines to AVOID duplicating:
 ${recentHeadlines.map(h => `- "${h}"`).join('\n') || '- None'}

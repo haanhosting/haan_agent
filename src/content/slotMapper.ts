@@ -1,3 +1,4 @@
+import { Topic } from './topics.js';
 import fs from 'fs';
 import path from 'path';
 import { generatePost } from './llmClient.js';
@@ -123,6 +124,8 @@ export interface PreparedPost {
   aiRefIds?: string[];
   /** Why reference style was not (fully) used for this AI post, if it wasn't. */
   aiRefNote?: string;
+  /** Topic chosen on the dashboard when this post was generated. */
+  topic?: string;
 }
 
 /**
@@ -134,6 +137,8 @@ export async function generateDailyPosts(params: {
   postsPerDay?: number;
   existingQueue?: PreparedPost[];
   allowNewBatch?: boolean;
+  /** Chosen topics, shared out across the day's posts in turn; empty = the usual mix. */
+  topics?: Topic[];
 }): Promise<PreparedPost[]> {
   const { date, history, postsPerDay = 5, existingQueue = [], allowNewBatch = false } = params;
   const schedule = loadScheduleConfig();
@@ -161,7 +166,12 @@ export async function generateDailyPosts(params: {
 
   for (let i = 0; i < slots.length; i++) {
     const slot = slots[i];
-    const pillarDef = pillarsConfig.pillars.find(p => p.id === slot.suggestedPillar) || pillarsConfig.pillars[0];
+    const topic = params.topics?.length ? params.topics[i % params.topics.length] : undefined;
+    let pillarDef = pillarsConfig.pillars.find(p => p.id === slot.suggestedPillar) || pillarsConfig.pillars[0];
+    // Offer posts must quote a verified hosting plan, which a development topic can't.
+    if (topic?.focus === 'development' && pillarDef.id === 'offers') {
+      pillarDef = pillarsConfig.pillars.find(p => p.id === 'growth') || pillarsConfig.pillars[0];
+    }
 
     const designDateKey = batchNum === 1 ? date : `${date}-b${batchNum}`;
 
@@ -187,7 +197,8 @@ export async function generateDailyPosts(params: {
       template: design.template,
       recentHeadlines,
       angleIndex: i,
-      usedBankIds
+      usedBankIds,
+      ...(topic ? { topic } : {})
     });
 
     if (content.offerId) {
@@ -237,7 +248,8 @@ export async function generateDailyPosts(params: {
       imageUrls,
       igMediaId: null,
       attempts: 0,
-      error: null
+      error: null,
+      ...(topic ? { topic: topic.label } : {})
     };
 
     preparedPosts.push(post);

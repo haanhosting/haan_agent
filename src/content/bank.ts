@@ -15,8 +15,15 @@ export function pickBankPost(params: {
   format: 'single' | 'carousel';
   usedIds: Set<string>;
   recentHeadlines?: string[];
+  /** When set, only posts on the chosen topic are considered (if the bank has any). */
+  topicMatch?: (post: any) => boolean;
 }): any {
-  const bank = loadContentBank();
+  let bank = loadContentBank();
+  if (params.topicMatch) {
+    const onTopic = bank.filter(params.topicMatch);
+    if (onTopic.length) bank = onTopic;
+    else console.warn('[Content Bank] No bank post matches the chosen topic; using the general bank.');
+  }
   const recentSet = new Set((params.recentHeadlines || []).map(h => h.toLowerCase().trim()));
 
   // 1. Filter matching pillar, format, not in usedIds, and headline not already in queue/history

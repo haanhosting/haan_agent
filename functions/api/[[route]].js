@@ -868,6 +868,30 @@ export async function onRequest(context) {
     if (request.method === 'POST' && pathname === '/api/generate') {
       const body = await request.json().catch(() => ({}));
       const targetDate = body.date || getNextDayKarachi();
+
+      // Posts on chosen topics are written by the AI, which runs in GitHub Actions
+      // (with the bank as its fallback), so hand the whole request to the workflow.
+      const topicIds = (Array.isArray(body.topics) ? body.topics : [])
+        .map(t => String(t).toLowerCase().replace(/[^a-z0-9-]/g, '')).filter(Boolean).slice(0, 12);
+      const customTopic = String(body.customTopic || '').replace(/[\r\n<>{}`$\\]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
+      if (topicIds.length || customTopic.length >= 3) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate)) return jsonResponse(400, { error: 'Invalid date' });
+        const topicCount = Math.min(5, Math.max(1, Number(body.count) || 5));
+        const dispatched = await dispatchWorkflow(env, 'generate.yml', {
+          date: targetDate,
+          count: String(topicCount),
+          topics: topicIds.join(','),
+          custom_topic: customTopic.length >= 3 ? customTopic : ''
+        });
+        if (!dispatched.ok) return jsonResponse(502, { error: 'Could not start the generate workflow: ' + dispatched.error });
+        return jsonResponse(200, {
+          ok: true,
+          pending: true,
+          count: topicCount,
+          message: topicCount + (topicCount === 1 ? ' post is' : ' posts are') + ' being written on your chosen topics. They will appear in the queue in about 3-5 minutes; click Refresh then.'
+        });
+      }
+
       const [queue, bank, schedule] = await Promise.all([
         getQueueState(context),
         fetchAssetJson(context, '/content/bank/posts.json', []),

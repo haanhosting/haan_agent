@@ -22,6 +22,7 @@ import { InstagramGraphClient, resolveGraphBaseUrl } from './publish/instagramGr
 import { loadTokenState } from './publish/tokenRefresh.js';
 import { getNextDayKarachi } from './schedule/scheduler.js';
 import { buildCustomPost } from './content/customPost.js';
+import { TOPICS, resolveTopics } from './content/topics.js';
 import { fetchInstagramAnalytics } from './publish/instagramAnalytics.js';
 
 const PORT = Number(process.env.PORT || 3000);
@@ -290,6 +291,16 @@ export function getDashboardHtml(): string {
     .stat-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
     .stat-value { font-size: 28px; font-weight: 800; margin-top: 6px; color: #fff; }
     .stat-sub { font-size: 12px; color: var(--emerald); margin-top: 4px; }
+    .topic-row { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .topic-row .topic-label { font-size: 13px; color: var(--muted); font-weight: 700; margin-right: 4px; }
+    .topic-chip {
+      border: 1px solid var(--border); background: transparent; color: #e2e8f0;
+      padding: 6px 13px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit;
+    }
+    .topic-chip:hover { border-color: #3b82f6; }
+    .topic-chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .topic-row input[type=text] { flex: 1 1 220px; max-width: 320px; }
+    .topic-hint { flex-basis: 100%; font-size: 12px; color: var(--muted); }
     .toolbar {
       display: flex;
       justify-content: space-between;
@@ -631,6 +642,12 @@ export function getDashboardHtml(): string {
         <div style="display:flex; gap:10px; align-items:center;">
           <span style="font-size:13px; color:var(--muted);">Uploaded & rejected posts are automatically moved to their tabs.</span>
           <button class="btn btn-secondary" onclick="loadState()">↻ Refresh</button>
+        </div>
+        <div class="topic-row">
+          <span class="topic-label">Topics:</span>
+          <span id="topic-chips" style="display:contents;"></span>
+          <input type="text" id="gen-custom-topic" maxlength="120" placeholder="Or type your own topic…" oninput="updateTopicHint()" />
+          <div class="topic-hint" id="topic-hint"></div>
         </div>
       </div>
 
@@ -1557,6 +1574,31 @@ export function getDashboardHtml(): string {
       \`;
     }
 
+    const GEN_TOPICS = ${JSON.stringify(TOPICS.map(t => ({ id: t.id, label: t.label })))};
+    const selectedTopics = new Set();
+
+    function renderTopicChips() {
+      document.getElementById('topic-chips').innerHTML = GEN_TOPICS.map(function (t) {
+        return '<button type="button" class="topic-chip' + (selectedTopics.has(t.id) ? ' on' : '') + '" aria-pressed="' + selectedTopics.has(t.id) +
+          '" onclick="toggleTopic(\\'' + t.id + '\\')">' + t.label + '</button>';
+      }).join('');
+      updateTopicHint();
+    }
+
+    function toggleTopic(id) {
+      if (selectedTopics.has(id)) selectedTopics.delete(id); else selectedTopics.add(id);
+      renderTopicChips();
+    }
+
+    function updateTopicHint() {
+      const n = selectedTopics.size + (document.getElementById('gen-custom-topic').value.trim().length >= 3 ? 1 : 0);
+      document.getElementById('topic-hint').textContent = n === 0
+        ? 'No topic selected: posts follow the usual daily mix.'
+        : n === 1 ? 'Every generated post will be about this topic.'
+        : 'The ' + n + ' chosen topics are shared out across the generated posts in turn.';
+    }
+    renderTopicChips();
+
     async function triggerGenerate() {
       const btn = document.getElementById('btn-generate');
       const date = document.getElementById('gen-date').value;
@@ -1566,12 +1608,19 @@ export function getDashboardHtml(): string {
         const res = await fetch('/api/generate', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ date, count: Number(document.getElementById('gen-count').value) || 5 })
+          body: JSON.stringify({
+            date,
+            count: Number(document.getElementById('gen-count').value) || 5,
+            topics: Array.from(selectedTopics),
+            customTopic: document.getElementById('gen-custom-topic').value.trim()
+          })
         });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Failed');
         await loadState();
-        if (data.renderDispatched === false) {
+        if (data.pending) {
+          alert(data.message);
+        } else if (data.renderDispatched === false) {
           alert('Posts were queued, but the render workflow could not be started:\\n' + data.renderError);
         }
       } catch (e) {
@@ -2293,7 +2342,8 @@ const server = http.createServer(async (req, res) => {
         history,
         postsPerDay: count,
         existingQueue,
-        allowNewBatch: true
+        allowNewBatch: true,
+        topics: resolveTopics(body.topics, body.customTopic)
       });
 
       for (const post of newPosts) await renderPostImages(post);

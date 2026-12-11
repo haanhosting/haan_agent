@@ -10,6 +10,22 @@ on:
         description: 'Only render posts that have no images yet (skip generating the daily batch)'
         type: boolean
         default: false
+      date:
+        description: 'Date to generate for (YYYY-MM-DD). Empty = tomorrow.'
+        type: string
+        default: ''
+      count:
+        description: 'How many posts (1-5). Empty = the daily schedule.'
+        type: string
+        default: ''
+      topics:
+        description: 'Comma-separated topic ids the posts must be about. Empty = usual mix.'
+        type: string
+        default: ''
+      custom_topic:
+        description: 'A free-text topic the posts must be about.'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -53,7 +69,8 @@ jobs:
         run: npx playwright install-deps chromium
 
       - name: Grow the content bank with newly written posts (free AI tiers)
-        if: ${{ inputs.render_only != true }}
+        # Skipped for dashboard requests (those carry a date), so they finish faster.
+        if: ${{ inputs.render_only != true && !inputs.date }}
         # Never blocks the daily posts: if every provider is down, the bank just stays as it is.
         continue-on-error: true
         env:
@@ -69,7 +86,18 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL || 'https://haan-agent.pages.dev' }}
-        run: npx tsx src/cli.ts generate --render
+          # Passed through the environment, never pasted into the script, so typed text can't run as a command.
+          GEN_DATE: ${{ inputs.date }}
+          GEN_COUNT: ${{ inputs.count }}
+          GEN_TOPICS: ${{ inputs.topics }}
+          GEN_TOPIC_TEXT: ${{ inputs.custom_topic }}
+        run: |
+          ARGS=(generate --render)
+          if [ -n "$GEN_DATE" ]; then ARGS+=(--date "$GEN_DATE" --new-batch); fi
+          if [ -n "$GEN_COUNT" ]; then ARGS+=(--posts "$GEN_COUNT"); fi
+          if [ -n "$GEN_TOPICS" ]; then ARGS+=(--topics "$GEN_TOPICS"); fi
+          if [ -n "$GEN_TOPIC_TEXT" ]; then ARGS+=(--topic-text "$GEN_TOPIC_TEXT"); fi
+          npx tsx src/cli.ts "${ARGS[@]}"
 
       - name: Render any other unrendered posts (e.g. created from the dashboard)
         # Run even if generation failed, so dashboard-created posts still get images.

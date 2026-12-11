@@ -11,6 +11,7 @@ import { loadQueue, saveQueue, loadHistory, getDuePosts, updatePostStatus, enque
 import { renderSlide, closeBrowser } from './render/renderer.js';
 import { generateAiPosts, loadAiConfig } from './content/aiStudio.js';
 import { growBank } from './content/growBank.js';
+import { resolveTopics } from './content/topics.js';
 import { generatePreviews } from './render/preview.js';
 import { publishPost, publishPostAsStory, getActivePublisherType } from './publish/publisher.js';
 import { refreshInstagramToken, loadTokenState } from './publish/tokenRefresh.js';
@@ -35,9 +36,14 @@ program
   .option('-d, --date <date>', 'Target date (YYYY-MM-DD), defaults to next day in Asia/Karachi')
   .option('-p, --posts <number>', 'Number of posts for the day (4 or 5)')
   .option('-r, --render', 'Render generated posts immediately after generation', false)
+  .option('-t, --topics <ids>', 'Comma-separated topic ids the posts must be about (see src/content/topics.ts)')
+  .option('--topic-text <text>', 'A free-text topic the posts must be about')
+  .option('--new-batch', 'Add an extra batch when the date already has posts (used by the dashboard)', false)
   .action(async (options) => {
     try {
       const targetDate = options.date || getNextDayKarachi();
+      const topics = resolveTopics(options.topics, options.topicText);
+      if (topics.length) console.log(`Topics: ${topics.map(t => t.label).join(', ')}`);
       const schedule = loadScheduleConfig();
       const postsCount = options.posts ? parseInt(options.posts, 10) : schedule.postsPerDay;
 
@@ -52,7 +58,8 @@ program
         existingQueue,
         // Never stack extra batches on the same slot times from the scheduled run.
         // Existing IDs for this date are skipped idempotently by enqueuePosts.
-        allowNewBatch: false
+        allowNewBatch: !!options.newBatch,
+        topics
       });
 
       enqueuePosts(newPosts, { prepend: true });
