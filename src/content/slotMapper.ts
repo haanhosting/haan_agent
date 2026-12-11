@@ -141,6 +141,8 @@ export async function generateDailyPosts(params: {
   allowNewBatch?: boolean;
   /** Chosen topics, shared out across the day's posts in turn; empty = the usual mix. */
   topics?: Topic[];
+  /** Take every post from the content bank instead of asking the AI. */
+  bankOnly?: boolean;
 }): Promise<PreparedPost[]> {
   const { date, history, postsPerDay = 5, existingQueue = [], allowNewBatch = false } = params;
   const schedule = loadScheduleConfig();
@@ -200,7 +202,8 @@ export async function generateDailyPosts(params: {
       recentHeadlines,
       angleIndex: i,
       usedBankIds,
-      ...(topic ? { topic } : {})
+      ...(topic ? { topic } : {}),
+      ...(params.bankOnly ? { bankOnly: true } : {})
     });
 
     if (content.offerId) {

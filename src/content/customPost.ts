@@ -27,6 +27,10 @@ export interface CustomPostInput {
   date?: string;
   time?: string;
   pillar?: string;
+  /** Bank source only: the id of one specific bank post to use (its own format is kept). */
+  bankId?: string;
+  /** Bank source only: a category id (see topics.ts) the picked post must belong to. */
+  category?: string;
   template?: string;
   style?: Record<string, unknown>;
   slides?: Array<{ label?: string; headline?: string; body?: string; highlight?: string; points?: string[] }>;
@@ -66,10 +70,16 @@ function parseHashtags(raw: unknown): string[] {
 
 export function buildCustomPost(
   input: CustomPostInput,
-  context: { bank: any[]; queue: Array<{ id: string; slides?: any[]; caption?: string }>; now?: number }
+  context: {
+    bank: any[];
+    queue: Array<{ id: string; slides?: any[]; caption?: string }>;
+    now?: number;
+    /** Says whether a bank post belongs to a category id; supplied by the caller so this file stays import-free. */
+    inCategory?: (post: any, categoryId: string) => boolean;
+  }
 ): PreparedPost {
   const now = context.now ?? Date.now();
-  const format = input.format === 'carousel' ? 'carousel' : 'single';
+  let format: 'single' | 'carousel' = input.format === 'carousel' ? 'carousel' : 'single';
   const date = String(input.date || '');
   const time = String(input.time || '');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('Pick a date for the post');
@@ -91,23 +101,40 @@ export function buildCustomPost(
   let hashtags: string[];
   let pillar = clean(input.pillar, 30) || 'tips';
   let altText: string;
+  let focus: 'hosting' | 'development' | undefined;
 
   if (input.source === 'bank') {
-    const used = new Set(context.queue.map(contentKey));
-    const wanted = context.bank.filter(
-      b => b.format === format && (!input.pillar || b.pillar === input.pillar) && !used.has(contentKey(b))
-    );
-    if (!wanted.length) {
-      throw new Error(
-        `Every ${format} post${input.pillar ? ` in "${input.pillar}"` : ''} from the content bank is already in the queue. Pick another topic or write your own.`
+    let chosen: any;
+    if (input.bankId) {
+      // The person picked this exact post, so it is used even if it was queued before.
+      chosen = context.bank.find(b => b.id === String(input.bankId));
+      if (!chosen) throw new Error('That content bank post no longer exists. Refresh and pick another.');
+      format = chosen.format === 'carousel' ? 'carousel' : 'single';
+    } else {
+      const used = new Set(context.queue.map(contentKey));
+      const category = clean(input.category, 40);
+      const inCategory = context.inCategory;
+      const wanted = context.bank.filter(
+        b =>
+          b.format === format &&
+          (!input.pillar || b.pillar === input.pillar) &&
+          (!category || !inCategory || inCategory(b, category)) &&
+          !used.has(contentKey(b))
       );
+      if (!wanted.length) {
+        const where = [input.pillar ? `in "${input.pillar}"` : '', category ? `in the "${category}" category` : ''].filter(Boolean).join(' ');
+        throw new Error(
+          `Every ${format} post${where ? ' ' + where : ''} from the content bank is already in the queue. Pick another category or topic, or write your own.`
+        );
+      }
+      chosen = wanted[now % wanted.length];
     }
-    const chosen = wanted[now % wanted.length];
     template = chosen.template || (format === 'carousel' ? 'T11-carousel' : 'T01-bold-statement');
     slides = chosen.slides;
     caption = chosen.caption;
     hashtags = chosen.hashtags || ['#HaanHosting'];
     pillar = chosen.pillar || pillar;
+    focus = chosen.focus === 'development' ? 'development' : undefined;
     altText = chosen.altText || chosen.slides?.[0]?.headline || 'Haan Hosting post';
   } else {
     const drafts = (Array.isArray(input.slides) ? input.slides : [])
@@ -200,6 +227,7 @@ export function buildCustomPost(
     igMediaId: null,
     attempts: 0,
     error: null,
-    source: 'custom'
+    source: 'custom',
+    ...(focus ? { focus } : {})
   };
 }

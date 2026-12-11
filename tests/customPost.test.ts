@@ -65,3 +65,51 @@ describe('Dashboard post composer', () => {
     expect(() => buildCustomPost({ ...base, slides: [{ headline: '  ' }] }, ctx)).toThrow(/headline/);
   });
 });
+
+import { postInCategoryId } from '../src/content/topics.js';
+import fs from 'fs';
+
+describe('Picking a bank post by category', () => {
+  const realBank = JSON.parse(fs.readFileSync('content/bank/posts.json', 'utf8'));
+
+  it('only picks bank posts in the chosen category', () => {
+    for (const category of ['rdp', 'forex', 'app-development']) {
+      for (let now = 1; now <= 12; now++) {
+        const post = buildCustomPost(
+          { format: 'single', source: 'bank', date: '2026-12-20', time: '10:00', pillar: '', category },
+          { bank: realBank, queue: [], now, inCategory: postInCategoryId }
+        );
+        expect(postInCategoryId(post, category)).toBe(true);
+      }
+    }
+  });
+
+  it('says so when the category has no unused post left', () => {
+    const onlyRdp = realBank.filter((p: any) => postInCategoryId(p, 'rdp') && p.format === 'single');
+    expect(() =>
+      buildCustomPost(
+        { format: 'single', source: 'bank', date: '2026-12-20', time: '10:00', pillar: '', category: 'rdp' },
+        { bank: onlyRdp, queue: onlyRdp, now: 1, inCategory: postInCategoryId }
+      )
+    ).toThrow(/"rdp" category/);
+  });
+});
+
+describe('Scheduling one specific bank post', () => {
+  const realBank = JSON.parse(fs.readFileSync('content/bank/posts.json', 'utf8'));
+
+  it('uses exactly the chosen post and its own format, even if it was queued before', () => {
+    const carousel = realBank.find((p: any) => p.format === 'carousel');
+    const post = buildCustomPost(
+      { source: 'bank', bankId: carousel.id, date: '2026-12-20', time: '09:30' },
+      { bank: realBank, queue: [carousel], now: 5 }
+    );
+    expect(post.format).toBe('carousel');
+    expect(post.slides[0].headline).toBe(carousel.slides[0].headline);
+    expect(post.scheduledAt).toBe('2026-12-20T09:30:00+05:00');
+  });
+
+  it('refuses an id that is not in the bank', () => {
+    expect(() => buildCustomPost({ source: 'bank', bankId: 'nope', date: '2026-12-20', time: '09:30' }, { bank: realBank, queue: [] })).toThrow(/no longer exists/);
+  });
+});

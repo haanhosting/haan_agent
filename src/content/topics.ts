@@ -15,9 +15,9 @@ export interface Topic {
 
 export const TOPICS: Topic[] = [
   { id: 'web-development', label: 'Web Development', focus: 'development', brief: 'our web development service: business websites, landing pages, redesigns and web applications built for clients', keywords: /website|web app|web development|landing page|redesign/ },
-  { id: 'app-development', label: 'App Development', focus: 'development', brief: 'our mobile app development service: Android and iOS apps built for businesses and startups', keywords: /\bapps?\b|android|\bios\b|mobile/ },
+  { id: 'app-development', label: 'App Development', focus: 'development', brief: 'our mobile app development service: Android and iOS apps built for businesses and startups', keywords: /(?<!web )\bapps?\b|android|\bios\b/ },
   { id: 'software-development', label: 'Custom Software', focus: 'development', brief: 'our custom software development service: dashboards, management systems, automation and integrations built around how a business works', keywords: /software|dashboard|automation|management system|booking|\bcrm\b|inventory/ },
-  { id: 'ecommerce', label: 'Online Stores', focus: 'development', brief: 'building e-commerce websites and online stores with catalogs, checkout and online payments', keywords: /e-?commerce|online (store|shop)|checkout|\bdms?\b/ },
+  { id: 'ecommerce', label: 'Online Stores', focus: 'development', brief: 'building e-commerce websites and online stores with catalogs, checkout and online payments', keywords: /e-?commerce|online (store|shop)|checkout|sell(ing)? (only )?(through|in|via)|sales in the dms/ },
   { id: 'vps', label: 'Cloud VPS', focus: 'hosting', brief: 'our NVMe Cloud VPS hosting', keywords: /\bvps\b/ },
   { id: 'rdp', label: 'Windows RDP', focus: 'hosting', brief: 'our Windows RDP (remote desktop) plans', keywords: /\brdp\b|remote desktop/ },
   { id: 'web-hosting', label: 'Web Hosting', focus: 'hosting', brief: 'our cPanel web hosting plans', keywords: /web hosting|cpanel|shared hosting/ },
@@ -58,8 +58,14 @@ export function postMatchesTopic(post: any, topic: Topic): boolean {
   const isDev = post?.focus === 'development';
   if (topic.id !== 'custom' && (topic.focus === 'development') !== isDev) return false;
   const text = [
-    ...(post?.slides || []).flatMap((s: any) => [s.headline, s.body, s.badge, s.category, s.myth, s.fact]),
-    post?.caption
-  ].filter(Boolean).join(' ').toLowerCase();
+    // Slides only: captions tend to list every service, which would put a post in every category.
+    ...(post?.slides || []).flatMap((s: any) => [s.headline, s.body, s.badge, s.category, s.myth, s.fact, ...(s.items || []), ...(s.bullets || [])])
+  ].filter(v => typeof v === 'string').join(' ').toLowerCase();
   return topic.keywords.test(text);
+}
+
+/** True when a post belongs to the category (topic) with this id. */
+export function postInCategoryId(post: any, categoryId: string): boolean {
+  const topic = TOPICS.find(t => t.id === categoryId);
+  return !!topic && postMatchesTopic(post, topic);
 }

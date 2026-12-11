@@ -20,6 +20,8 @@ export interface GeneratePostOptions {
   topic?: Topic;
   /** Force which side of the business the post sells; default alternates by date and slot. */
   focus?: 'hosting' | 'development';
+  /** Take the post straight from the content bank without asking any AI provider. */
+  bankOnly?: boolean;
   /** Skip the offline bank: resolve to null when every AI provider fails. */
   aiOnly?: boolean;
 }
@@ -184,7 +186,7 @@ async function callProviderWithFallback(provider: string, systemPrompt: string, 
 export async function generatePost(options: GeneratePostOptions): Promise<GeneratedPost> {
   const providers = loadProvidersConfig();
   const brand = loadBrandConfig();
-  const order = providers.llm?.providerOrder || ['gemini', 'groq', 'openrouter', 'bank'];
+  const order = options.bankOnly ? ['bank'] : providers.llm?.providerOrder || ['gemini', 'groq', 'openrouter', 'bank'];
 
   const topic = options.topic;
   const topicMatch = topic ? (post: any) => postMatchesTopic(post, topic) : undefined;

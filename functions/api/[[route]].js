@@ -165,11 +165,58 @@ async function checkInstagramHealth(env) {
 
 // ---------------------------------------------------------------------------
 // BEGIN GENERATED PORTS — do not edit by hand.
-// Plain-JS copies of src/content/customPost.ts and src/publish/instagramAnalytics.ts,
-// so this function stays self-contained. Regenerate after changing either file:
-//   npx esbuild src/content/customPost.ts --format=esm --target=es2022
-//   npx esbuild src/publish/instagramAnalytics.ts --format=esm --target=es2022
+// Plain-JS copies of src/content/topics.ts, src/content/customPost.ts and
+// src/publish/instagramAnalytics.ts, so this function stays self-contained.
+// Regenerate after changing any of them:
+//   npx esbuild <file> --format=esm --target=es2022
 // and paste the output here without the trailing `export { ... }` block.
+const TOPICS = [
+  { id: "web-development", label: "Web Development", focus: "development", brief: "our web development service: business websites, landing pages, redesigns and web applications built for clients", keywords: /website|web app|web development|landing page|redesign/ },
+  { id: "app-development", label: "App Development", focus: "development", brief: "our mobile app development service: Android and iOS apps built for businesses and startups", keywords: /(?<!web )\bapps?\b|android|\bios\b/ },
+  { id: "software-development", label: "Custom Software", focus: "development", brief: "our custom software development service: dashboards, management systems, automation and integrations built around how a business works", keywords: /software|dashboard|automation|management system|booking|\bcrm\b|inventory/ },
+  { id: "ecommerce", label: "Online Stores", focus: "development", brief: "building e-commerce websites and online stores with catalogs, checkout and online payments", keywords: /e-?commerce|online (store|shop)|checkout|sell(ing)? (only )?(through|in|via)|sales in the dms/ },
+  { id: "vps", label: "Cloud VPS", focus: "hosting", brief: "our NVMe Cloud VPS hosting", keywords: /\bvps\b/ },
+  { id: "rdp", label: "Windows RDP", focus: "hosting", brief: "our Windows RDP (remote desktop) plans", keywords: /\brdp\b|remote desktop/ },
+  { id: "web-hosting", label: "Web Hosting", focus: "hosting", brief: "our cPanel web hosting plans", keywords: /web hosting|cpanel|shared hosting/ },
+  { id: "forex", label: "Forex VPS", focus: "hosting", brief: "low-latency VPS / RDP for forex traders running MT4/MT5 robots", keywords: /forex|mt4|mt5|trading|trader/ },
+  { id: "wordpress", label: "WordPress", focus: "hosting", brief: "WordPress sites: hosting, speed and upkeep", keywords: /wordpress/ },
+  { id: "seo", label: "SEO & Speed", focus: "hosting", brief: "website speed and SEO, and how good hosting affects both", keywords: /\bseo\b|google|ranking|page speed|site speed|website speed|load(ing)? (time|speed)|core web vitals/ },
+  { id: "security", label: "Security & Backups", focus: "hosting", brief: "website and server security: SSL, backups, DDoS protection", keywords: /\bssl\b|backup|ddos|security|secure|firewall|malware/ }
+];
+const DEVELOPMENT_WORDS = /\bapps?\b|software|web ?dev|website|web ?design|online store|e-?commerce|android|\bios\b|develop|ui|ux|dashboard|portal|system/i;
+function customTopic(text) {
+  const clean = String(text || "").replace(/[\r\n<>{}`$\\]/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
+  if (clean.length < 3) return null;
+  const words = clean.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 4);
+  return {
+    id: "custom",
+    label: clean,
+    focus: DEVELOPMENT_WORDS.test(clean) ? "development" : "hosting",
+    brief: `"${clean}" (a subject chosen by the business owner; keep every brand rule above)`,
+    keywords: words.length ? new RegExp(words.map((w) => `\\b${w}`).join("|")) : /$^/
+  };
+}
+function resolveTopics(ids, customText) {
+  const list = Array.isArray(ids) ? ids : typeof ids === "string" ? ids.split(",") : [];
+  const wanted = list.map((v) => String(v).trim().toLowerCase()).filter(Boolean);
+  const topics = TOPICS.filter((t) => wanted.includes(t.id));
+  const custom = typeof customText === "string" ? customTopic(customText) : null;
+  if (custom) topics.push(custom);
+  return topics;
+}
+function postMatchesTopic(post, topic) {
+  const isDev = post?.focus === "development";
+  if (topic.id !== "custom" && topic.focus === "development" !== isDev) return false;
+  const text = [
+    // Slides only: captions tend to list every service, which would put a post in every category.
+    ...(post?.slides || []).flatMap((s) => [s.headline, s.body, s.badge, s.category, s.myth, s.fact, ...s.items || [], ...s.bullets || []])
+  ].filter((v) => typeof v === "string").join(" ").toLowerCase();
+  return topic.keywords.test(text);
+}
+function postInCategoryId(post, categoryId) {
+  const topic = TOPICS.find((t) => t.id === categoryId);
+  return !!topic && postMatchesTopic(post, topic);
+}
 const CUSTOM_SINGLE_TEMPLATES = [
   "T01-bold-statement",
   "T12-minimal-editorial",
@@ -201,7 +248,7 @@ function parseHashtags(raw) {
 }
 function buildCustomPost(input, context) {
   const now = context.now ?? Date.now();
-  const format = input.format === "carousel" ? "carousel" : "single";
+  let format = input.format === "carousel" ? "carousel" : "single";
   const date = String(input.date || "");
   const time = String(input.time || "");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("Pick a date for the post");
@@ -221,22 +268,34 @@ function buildCustomPost(input, context) {
   let hashtags;
   let pillar = clean(input.pillar, 30) || "tips";
   let altText;
+  let focus;
   if (input.source === "bank") {
-    const used = new Set(context.queue.map(contentKey));
-    const wanted = context.bank.filter(
-      (b) => b.format === format && (!input.pillar || b.pillar === input.pillar) && !used.has(contentKey(b))
-    );
-    if (!wanted.length) {
-      throw new Error(
-        `Every ${format} post${input.pillar ? ` in "${input.pillar}"` : ""} from the content bank is already in the queue. Pick another topic or write your own.`
+    let chosen;
+    if (input.bankId) {
+      chosen = context.bank.find((b) => b.id === String(input.bankId));
+      if (!chosen) throw new Error("That content bank post no longer exists. Refresh and pick another.");
+      format = chosen.format === "carousel" ? "carousel" : "single";
+    } else {
+      const used = new Set(context.queue.map(contentKey));
+      const category = clean(input.category, 40);
+      const inCategory = context.inCategory;
+      const wanted = context.bank.filter(
+        (b) => b.format === format && (!input.pillar || b.pillar === input.pillar) && (!category || !inCategory || inCategory(b, category)) && !used.has(contentKey(b))
       );
+      if (!wanted.length) {
+        const where = [input.pillar ? `in "${input.pillar}"` : "", category ? `in the "${category}" category` : ""].filter(Boolean).join(" ");
+        throw new Error(
+          `Every ${format} post${where ? " " + where : ""} from the content bank is already in the queue. Pick another category or topic, or write your own.`
+        );
+      }
+      chosen = wanted[now % wanted.length];
     }
-    const chosen = wanted[now % wanted.length];
     template = chosen.template || (format === "carousel" ? "T11-carousel" : "T01-bold-statement");
     slides = chosen.slides;
     caption = chosen.caption;
     hashtags = chosen.hashtags || ["#HaanHosting"];
     pillar = chosen.pillar || pillar;
+    focus = chosen.focus === "development" ? "development" : void 0;
     altText = chosen.altText || chosen.slides?.[0]?.headline || "Haan Hosting post";
   } else {
     const drafts = (Array.isArray(input.slides) ? input.slides : []).map((s) => ({
@@ -319,7 +378,8 @@ function buildCustomPost(input, context) {
     igMediaId: null,
     attempts: 0,
     error: null,
-    source: "custom"
+    source: "custom",
+    ...focus ? { focus } : {}
   };
 }
 const ACCOUNT_METRICS = [
@@ -869,12 +929,13 @@ export async function onRequest(context) {
       const body = await request.json().catch(() => ({}));
       const targetDate = body.date || getNextDayKarachi();
 
-      // Posts on chosen topics are written by the AI, which runs in GitHub Actions
-      // (with the bank as its fallback), so hand the whole request to the workflow.
+      // AI-written posts are produced in GitHub Actions (with the bank as fallback), so the
+      // whole request is handed to the workflow. source 'bank' is served right here instead.
       const topicIds = (Array.isArray(body.topics) ? body.topics : [])
         .map(t => String(t).toLowerCase().replace(/[^a-z0-9-]/g, '')).filter(Boolean).slice(0, 12);
       const customTopic = String(body.customTopic || '').replace(/[\r\n<>{}`$\\]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
-      if (topicIds.length || customTopic.length >= 3) {
+      const fromBank = body.source === 'bank';
+      if (!fromBank && (body.source === 'ai' || topicIds.length || customTopic.length >= 3)) {
         if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate)) return jsonResponse(400, { error: 'Invalid date' });
         const topicCount = Math.min(5, Math.max(1, Number(body.count) || 5));
         const dispatched = await dispatchWorkflow(env, 'generate.yml', {
@@ -888,7 +949,7 @@ export async function onRequest(context) {
           ok: true,
           pending: true,
           count: topicCount,
-          message: topicCount + (topicCount === 1 ? ' post is' : ' posts are') + ' being written on your chosen topics. They will appear in the queue in about 3-5 minutes; click Refresh then.'
+          message: topicCount + (topicCount === 1 ? ' post is' : ' posts are') + ' being written by the AI. They will appear in the queue in about 3-5 minutes; click Refresh then.'
         });
       }
 
@@ -914,9 +975,15 @@ export async function onRequest(context) {
       for (let i = 0; i < slots.length; i++) {
         const slot = slots[i];
         const postId = batchNum === 1 ? `${targetDate}-slot${slot.id}` : `${targetDate}-slot${slot.id}-b${batchNum}`;
-        let candidates = bank.filter(b => b.format === slot.format && !usedHeadlines.has((b.slides?.[0]?.headline || '').toLowerCase().trim()));
-        if (!candidates.length) candidates = bank.filter(b => b.format === slot.format);
-        if (!candidates.length) candidates = bank;
+        // With categories chosen, they are shared out across the posts in turn.
+        const categoryId = fromBank && topicIds.length ? topicIds[i % topicIds.length] : '';
+        const inCat = categoryId ? bank.filter(b => postInCategoryId(b, categoryId)) : [];
+        const pool = inCat.length ? inCat : bank;
+        const unused = b => !usedHeadlines.has((b.slides?.[0]?.headline || '').toLowerCase().trim());
+        let candidates = pool.filter(b => b.format === slot.format && unused(b));
+        if (!candidates.length) candidates = pool.filter(unused);
+        if (!candidates.length) candidates = pool.filter(b => b.format === slot.format);
+        if (!candidates.length) candidates = pool;
 
         const chosen = candidates[Math.floor(Math.random() * candidates.length)];
         const headline = (chosen.slides?.[0]?.headline || '').toLowerCase().trim();
@@ -933,6 +1000,7 @@ export async function onRequest(context) {
           approved: true,
           pillar: chosen.pillar || slot.suggestedPillar,
           format: chosen.format || slot.format,
+          ...(chosen.focus ? { focus: chosen.focus } : {}),
           template: templateId,
           design: {
             palette: palettes[(i + batchNum) % palettes.length],
@@ -977,7 +1045,7 @@ export async function onRequest(context) {
       ]);
       let post;
       try {
-        post = buildCustomPost(body, { bank, queue });
+        post = buildCustomPost(body, { bank, queue, inCategory: postInCategoryId });
       } catch (err) {
         return jsonResponse(400, { error: err.message });
       }

@@ -22,7 +22,7 @@ import { InstagramGraphClient, resolveGraphBaseUrl } from './publish/instagramGr
 import { loadTokenState } from './publish/tokenRefresh.js';
 import { getNextDayKarachi } from './schedule/scheduler.js';
 import { buildCustomPost } from './content/customPost.js';
-import { TOPICS, resolveTopics } from './content/topics.js';
+import { TOPICS, resolveTopics, postInCategoryId } from './content/topics.js';
 import { fetchInstagramAnalytics } from './publish/instagramAnalytics.js';
 
 const PORT = Number(process.env.PORT || 3000);
@@ -300,6 +300,13 @@ export function getDashboardHtml(): string {
     .topic-chip:hover { border-color: #3b82f6; }
     .topic-chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
     .topic-row input[type=text] { flex: 1 1 220px; max-width: 320px; }
+    .bank-picker { max-height: 320px; overflow-y: auto; border: 1px solid var(--border); border-radius: 12px; }
+    .bank-pick { display: flex; gap: 12px; align-items: baseline; width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid var(--border); color: #e2e8f0; padding: 11px 14px; cursor: pointer; font-family: inherit; font-size: 14px; }
+    .bank-pick:last-child { border-bottom: none; }
+    .bank-pick:hover { background: rgba(59,130,246,0.08); }
+    .bank-pick.on { background: rgba(37,99,235,0.22); box-shadow: inset 3px 0 0 #3b82f6; }
+    .bank-pick .h { flex: 1; font-weight: 600; }
+    .bank-pick .m { font-size: 12px; color: var(--muted); white-space: nowrap; }
     .cat-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 20px; }
     .cat-bar .topic-chip .n { opacity: 0.65; font-weight: 500; margin-left: 5px; }
     .cat-bar .topic-chip.empty { opacity: 0.45; }
@@ -629,16 +636,7 @@ export function getDashboardHtml(): string {
     <section id="sec-queue" class="section active">
       <div class="toolbar">
         <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-          <strong>Generate for date:</strong>
-          <input type="date" id="gen-date" />
-          <select id="gen-count" onchange="updateGenerateLabel()" title="How many posts to generate from the daily schedule">
-            <option value="1">1 post</option>
-            <option value="2">2 posts</option>
-            <option value="3">3 posts</option>
-            <option value="4">4 posts</option>
-            <option value="5" selected>5 posts</option>
-          </select>
-          <button class="btn" id="btn-generate" onclick="triggerGenerate()">⚡ Generate & Render 5 Posts</button>
+          <button class="btn" id="btn-generate" onclick="openGenerate()">⚡ Generate Post</button>
           <button class="btn btn-secondary" onclick="openComposer('single')">＋ Single Post</button>
           <button class="btn btn-secondary" onclick="openComposer('carousel')">＋ Carousel Post</button>
         </div>
@@ -646,11 +644,60 @@ export function getDashboardHtml(): string {
           <span style="font-size:13px; color:var(--muted);">Uploaded & rejected posts are automatically moved to their tabs.</span>
           <button class="btn btn-secondary" onclick="loadState()">↻ Refresh</button>
         </div>
-        <div class="topic-row">
-          <span class="topic-label">Topics:</span>
-          <span id="topic-chips" style="display:contents;"></span>
-          <input type="text" id="gen-custom-topic" maxlength="120" placeholder="Or type your own topic…" oninput="updateTopicHint()" />
-          <div class="topic-hint" id="topic-hint"></div>
+      </div>
+
+      <!-- Generate posts: asks how the posts should be made -->
+      <div class="composer" id="gen-panel">
+        <div class="composer-head">
+          <h3>Generate posts</h3>
+          <div class="seg" role="group" aria-label="Where the posts come from">
+            <button id="gen-mode-ai" class="on" onclick="setGenMode('ai')">Write new with AI</button>
+            <button id="gen-mode-bank" onclick="setGenMode('bank')">From content bank</button>
+            <button id="gen-mode-post" onclick="setGenMode('post')">One specific bank post</button>
+          </div>
+        </div>
+        <p class="composer-msg" id="gen-mode-help" style="margin:0 0 16px;"></p>
+
+        <div class="composer-grid">
+          <label class="field"><span>Date</span><input type="date" id="gen-date" /></label>
+          <label class="field" id="gen-count-field"><span>How many posts</span>
+            <select id="gen-count">
+              <option value="1">1 post</option>
+              <option value="2">2 posts</option>
+              <option value="3">3 posts</option>
+              <option value="4">4 posts</option>
+              <option value="5" selected>5 posts</option>
+            </select>
+          </label>
+          <label class="field" id="gen-time-field" style="display:none;"><span>Time (Pakistan)</span><input type="time" id="gen-time" value="12:00" /></label>
+        </div>
+
+        <div id="gen-topics-block">
+          <div class="topic-row">
+            <span class="topic-label">Category:</span>
+            <span id="topic-chips" style="display:contents;"></span>
+            <input type="text" id="gen-custom-topic" maxlength="120" placeholder="Or type your own topic…" oninput="updateTopicHint()" />
+            <div class="topic-hint" id="topic-hint"></div>
+          </div>
+        </div>
+
+        <div id="gen-post-block" style="display:none;">
+          <div class="composer-grid">
+            <label class="field"><span>Category</span>
+              <select id="gen-post-category" onchange="renderBankPicker()">
+                <option value="">All categories</option>
+                ${TOPICS.map(t => `<option value="${t.id}">${t.label}</option>`).join('')}
+              </select>
+            </label>
+            <label class="field"><span>Search</span><input type="text" id="gen-post-search" placeholder="Words in the headline…" oninput="renderBankPicker()" /></label>
+          </div>
+          <div class="bank-picker" id="gen-bank-list" role="listbox" aria-label="Content bank posts"></div>
+        </div>
+
+        <div class="composer-actions">
+          <button class="btn" id="gen-submit" onclick="triggerGenerate()">⚡ Generate</button>
+          <button class="btn btn-secondary" onclick="closeGenerate()">Cancel</button>
+          <span class="composer-msg" id="gen-msg"></span>
         </div>
       </div>
 
@@ -707,6 +754,12 @@ export function getDashboardHtml(): string {
           </div>
         </div>
         <div id="cp-bank" style="display:none;">
+          <label class="field" style="max-width:320px; margin-bottom:12px;"><span>Category</span>
+            <select id="cp-bank-category" onchange="updateBankInfo()">
+              <option value="">Any category</option>
+              ${TOPICS.map(t => `<option value="${t.id}">${t.label}</option>`).join('')}
+            </select>
+          </label>
           <p class="composer-msg" id="cp-bank-info" style="margin:0;"></p>
         </div>
 
@@ -833,10 +886,12 @@ export function getDashboardHtml(): string {
           </select>
         </div>
       </div>
+      <div class="cat-bar" id="cat-bar-bank" role="group" aria-label="Filter the content bank by category"></div>
       <table>
         <thead>
           <tr>
             <th>ID</th>
+            <th>Category</th>
             <th>Pillar</th>
             <th>Format</th>
             <th>Template</th>
@@ -996,7 +1051,7 @@ export function getDashboardHtml(): string {
       const published = getPublishedPosts();
       const rejected = getRejectedPosts();
 
-      document.getElementById('gen-date').value = appState.nextDay;
+      if (!document.getElementById('gen-date').value) document.getElementById('gen-date').value = appState.nextDay;
       document.getElementById('tab-queue-count').textContent = pending.length;
       document.getElementById('tab-published-count').textContent = published.length;
       document.getElementById('tab-rejected-count').textContent = rejected.length;
@@ -1382,8 +1437,8 @@ export function getDashboardHtml(): string {
       if (post.topic === cat.label) return true;
       if (cat.dev !== isDevelopmentPost(post)) return false;
       const text = (post.slides || []).map(function (s) {
-        return [s.headline, s.body, s.badge, s.category, s.myth, s.fact].filter(Boolean).join(' ');
-      }).join(' ') + ' ' + (post.caption || '');
+        return [s.headline, s.body, s.badge, s.category, s.myth, s.fact].concat(s.items || [], s.bullets || []).filter(function (v) { return typeof v === 'string'; }).join(' ');
+      }).join(' ');
       return cat.re.test(text.toLowerCase());
     }
 
@@ -1399,10 +1454,12 @@ export function getDashboardHtml(): string {
       renderPublished();
     }
 
-    function renderCategoryBar(elId, posts) {
+    function renderCategoryBar(elId, posts, active, handler) {
+      if (active === undefined) active = activeCategory;
+      handler = handler || 'setCategory';
       const chip = function (id, label, n) {
-        return '<button type="button" class="topic-chip' + (activeCategory === id ? ' on' : '') + (n === 0 ? ' empty' : '') +
-          '" aria-pressed="' + (activeCategory === id) + '" onclick="setCategory(\\'' + id + '\\')">' + label + '<span class="n">' + n + '</span></button>';
+        return '<button type="button" class="topic-chip' + (active === id ? ' on' : '') + (n === 0 ? ' empty' : '') +
+          '" aria-pressed="' + (active === id) + '" onclick="' + handler + '(\\'' + id + '\\')">' + label + '<span class="n">' + n + '</span></button>';
       };
       document.getElementById(elId).innerHTML = '<span class="topic-label" style="font-size:13px; color:var(--muted); font-weight:700;">Category:</span>' +
         chip('all', 'All', posts.length) +
@@ -1586,12 +1643,27 @@ export function getDashboardHtml(): string {
       }).join('');
     }
 
+    let activeBankCategory = 'all';
+
+    function setBankCategory(id) {
+      activeBankCategory = id;
+      renderBankTable();
+    }
+
     function renderBankTable() {
       const filter = document.getElementById('bank-pillar-filter').value;
-      const rows = appState.bank.filter(p => filter === 'all' || p.pillar === filter);
+      const inPillar = appState.bank.filter(p => filter === 'all' || p.pillar === filter);
+      renderCategoryBar('cat-bar-bank', inPillar, activeBankCategory, 'setBankCategory');
+      const bankCat = CATEGORIES.find(c => c.id === activeBankCategory);
+      const rows = bankCat ? inPillar.filter(p => postInCategory(p, bankCat)) : inPillar;
+      if (!rows.length) {
+        document.getElementById('bank-tbody').innerHTML = '<tr><td colspan="7" style="text-align:center; color:var(--muted); padding:28px;">No bank posts in this category yet. The nightly run adds new ones.</td></tr>';
+        return;
+      }
       document.getElementById('bank-tbody').innerHTML = rows.map(p => \`
         <tr>
           <td><code>\${p.id}</code></td>
+          <td style="font-size:12px;">\${CATEGORIES.filter(c => postInCategory(p, c)).map(c => c.label).join(', ') || '<span style="color:var(--muted)">General</span>'}</td>
           <td><span class="badge">\${p.pillar}</span></td>
           <td>\${p.format}</td>
           <td>\${p.template}</td>
@@ -1654,44 +1726,115 @@ export function getDashboardHtml(): string {
       renderTopicChips();
     }
 
+    let genMode = 'ai';
+    let selectedBankId = '';
+
     function updateTopicHint() {
-      const n = selectedTopics.size + (document.getElementById('gen-custom-topic').value.trim().length >= 3 ? 1 : 0);
+      const typed = genMode === 'ai' && document.getElementById('gen-custom-topic').value.trim().length >= 3 ? 1 : 0;
+      const n = selectedTopics.size + typed;
       document.getElementById('topic-hint').textContent = n === 0
-        ? 'No topic selected: posts follow the usual daily mix.'
-        : n === 1 ? 'Every generated post will be about this topic.'
-        : 'The ' + n + ' chosen topics are shared out across the generated posts in turn.';
+        ? (genMode === 'bank' ? 'No category selected: any unused posts from the content bank.' : 'No category selected: posts follow the usual daily mix.')
+        : n === 1 ? 'Every post will be about this category.'
+        : 'The ' + n + ' chosen categories are shared out across the posts in turn.';
     }
     renderTopicChips();
 
+    function openGenerate() {
+      closeComposer();
+      document.getElementById('gen-msg').textContent = '';
+      if (!document.getElementById('gen-date').value) document.getElementById('gen-date').value = appState.nextDay;
+      document.getElementById('gen-panel').classList.add('open');
+      setGenMode(genMode);
+      document.getElementById('gen-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function closeGenerate() {
+      document.getElementById('gen-panel').classList.remove('open');
+    }
+
+    function setGenMode(mode) {
+      genMode = mode;
+      ['ai', 'bank', 'post'].forEach(function (m) { document.getElementById('gen-mode-' + m).classList.toggle('on', m === mode); });
+      document.getElementById('gen-mode-help').textContent =
+        mode === 'ai' ? 'The AI writes brand-new posts. Choose one or more categories, type your own topic, or leave it empty for the usual mix.'
+        : mode === 'bank' ? 'Posts are taken from the content bank, skipping ones already queued or posted. Choose categories to narrow it down.'
+        : 'Choose the exact content bank post you want to schedule.';
+      document.getElementById('gen-topics-block').style.display = mode === 'post' ? 'none' : '';
+      document.getElementById('gen-custom-topic').style.display = mode === 'ai' ? '' : 'none';
+      document.getElementById('gen-post-block').style.display = mode === 'post' ? '' : 'none';
+      document.getElementById('gen-count-field').style.display = mode === 'post' ? 'none' : '';
+      document.getElementById('gen-time-field').style.display = mode === 'post' ? '' : 'none';
+      document.getElementById('gen-submit').textContent = mode === 'post' ? '⚡ Schedule this post' : '⚡ Generate';
+      updateTopicHint();
+      if (mode === 'post') renderBankPicker();
+    }
+
+    function renderBankPicker() {
+      const cat = CATEGORIES.find(function (c) { return c.id === document.getElementById('gen-post-category').value; });
+      const words = document.getElementById('gen-post-search').value.toLowerCase().trim();
+      const used = new Set((appState.queue || []).map(postContentKey));
+      const rows = (appState.bank || []).filter(function (b) {
+        return (!cat || postInCategory(b, cat)) && (!words || ((b.slides && b.slides[0] && b.slides[0].headline) || '').toLowerCase().indexOf(words) !== -1);
+      });
+      if (!rows.some(function (b) { return b.id === selectedBankId; })) selectedBankId = '';
+      document.getElementById('gen-bank-list').innerHTML = rows.length ? rows.map(function (b) {
+        const cats = CATEGORIES.filter(function (c) { return postInCategory(b, c); }).map(function (c) { return c.label; }).join(', ') || 'General';
+        return '<button type="button" role="option" class="bank-pick' + (b.id === selectedBankId ? ' on' : '') + '" aria-selected="' + (b.id === selectedBankId) +
+          '" data-id="' + escAttr(b.id) + '" onclick="pickBankRow(this.dataset.id)"><span class="h">' + escAttr((b.slides && b.slides[0] && b.slides[0].headline) || b.id) +
+          '</span><span class="m">' + escAttr(cats) + ' · ' + escAttr(b.format) + (used.has(postContentKey(b)) ? ' · already used' : '') + '</span></button>';
+      }).join('') : '<p class="composer-msg" style="padding:18px; margin:0;">No content bank posts match.</p>';
+    }
+
+    function pickBankRow(id) {
+      selectedBankId = id;
+      document.getElementById('gen-msg').textContent = '';
+      renderBankPicker();
+    }
+
     async function triggerGenerate() {
-      const btn = document.getElementById('btn-generate');
+      const btn = document.getElementById('gen-submit');
+      const msg = document.getElementById('gen-msg');
       const date = document.getElementById('gen-date').value;
+      if (genMode === 'post' && !selectedBankId) { msg.textContent = 'Pick a post from the list first.'; return; }
+      const label = btn.textContent;
       btn.disabled = true;
-      btn.textContent = '⏳ Generating & Rendering with Playwright...';
+      btn.textContent = '⏳ Working…';
+      msg.textContent = genMode === 'ai' ? 'Writing and rendering. This can take a minute or two.' : 'Rendering the images…';
       try {
-        const res = await fetch('/api/generate', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            date,
-            count: Number(document.getElementById('gen-count').value) || 5,
-            topics: Array.from(selectedTopics),
-            customTopic: document.getElementById('gen-custom-topic').value.trim()
-          })
-        });
+        const res = genMode === 'post'
+          ? await fetch('/api/create-post', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ source: 'bank', bankId: selectedBankId, date: date, time: document.getElementById('gen-time').value })
+            })
+          : await fetch('/api/generate', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                date: date,
+                count: Number(document.getElementById('gen-count').value) || 5,
+                source: genMode,
+                topics: Array.from(selectedTopics),
+                customTopic: genMode === 'ai' ? document.getElementById('gen-custom-topic').value.trim() : ''
+              })
+            });
         const data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Failed');
         await loadState();
+        msg.textContent = '';
+        closeGenerate();
         if (data.pending) {
           alert(data.message);
         } else if (data.renderDispatched === false) {
           alert('Posts were queued, but the render workflow could not be started:\\n' + data.renderError);
+        } else if (data.rendered === false) {
+          alert('Queued. Its images are being rendered and will appear in a few minutes; click Refresh then.');
         }
       } catch (e) {
-        alert('Error: ' + e.message);
+        msg.textContent = 'Error: ' + e.message;
       } finally {
         btn.disabled = false;
-        updateGenerateLabel();
+        btn.textContent = label;
       }
     }
 
@@ -1706,16 +1849,12 @@ export function getDashboardHtml(): string {
       return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
 
-    function updateGenerateLabel() {
-      const n = Number(document.getElementById('gen-count').value) || 5;
-      document.getElementById('btn-generate').textContent = '⚡ Generate & Render ' + n + (n === 1 ? ' Post' : ' Posts');
-    }
-
     function blankSlide() {
       return { label: '', headline: '', body: '', highlight: '', points: '' };
     }
 
     function openComposer(format) {
+      closeGenerate();
       composerFormat = format;
       composerSlides = format === 'carousel' ? [blankSlide(), blankSlide(), blankSlide()] : [blankSlide()];
       document.getElementById('composer-title').textContent = format === 'carousel' ? 'Create a carousel post' : 'Create a single post';
@@ -1751,10 +1890,12 @@ export function getDashboardHtml(): string {
       if (composerSource !== 'bank') return;
       const pillar = document.getElementById('cp-pillar').value;
       const used = new Set((appState.queue || []).map(postContentKey));
-      const free = (appState.bank || []).filter(b => b.format === composerFormat && (!pillar || b.pillar === pillar) && !used.has(postContentKey(b)));
+      const catId = document.getElementById('cp-bank-category').value;
+      const cat = CATEGORIES.find(c => c.id === catId);
+      const free = (appState.bank || []).filter(b => b.format === composerFormat && (!pillar || b.pillar === pillar) && (!cat || postInCategory(b, cat)) && !used.has(postContentKey(b)));
       document.getElementById('cp-bank-info').textContent = free.length
-        ? free.length + ' unused ' + composerFormat + ' post' + (free.length === 1 ? '' : 's') + ' available' + (pillar ? ' in "' + pillar + '"' : '') + '. One will be picked, so nothing already queued or posted is repeated.'
-        : 'No unused ' + composerFormat + ' posts left' + (pillar ? ' in "' + pillar + '"' : '') + '. Pick another topic or write your own.';
+        ? free.length + ' unused ' + composerFormat + ' post' + (free.length === 1 ? '' : 's') + ' available' + (cat ? ' in ' + cat.label : '') + (pillar ? ' in "' + pillar + '"' : '') + '. One will be picked, so nothing already queued or posted is repeated.'
+        : 'No unused ' + composerFormat + ' posts left' + (cat ? ' in ' + cat.label : '') + (pillar ? ' in "' + pillar + '"' : '') + '. Pick another category or topic, or write your own.';
     }
 
     function readComposerSlides() {
@@ -1817,6 +1958,7 @@ export function getDashboardHtml(): string {
         date: document.getElementById('cp-date').value,
         time: document.getElementById('cp-time').value,
         pillar: document.getElementById('cp-pillar').value,
+        category: composerSource === 'bank' ? document.getElementById('cp-bank-category').value : '',
         template: document.getElementById('cp-template').value,
         style: {
           photo: document.getElementById('cp-photo').value,
@@ -2407,7 +2549,8 @@ const server = http.createServer(async (req, res) => {
         postsPerDay: count,
         existingQueue,
         allowNewBatch: true,
-        topics: resolveTopics(body.topics, body.customTopic)
+        topics: resolveTopics(body.topics, body.source === 'bank' ? '' : body.customTopic),
+        bankOnly: body.source === 'bank'
       });
 
       for (const post of newPosts) await renderPostImages(post);
@@ -2421,7 +2564,7 @@ const server = http.createServer(async (req, res) => {
       const body = await readJsonBody(req);
       let post;
       try {
-        post = buildCustomPost(body, { bank: loadContentBank(), queue: loadQueue() });
+        post = buildCustomPost(body, { bank: loadContentBank(), queue: loadQueue(), inCategory: postInCategoryId });
       } catch (err: any) {
         sendJson(res, 400, { error: err.message });
         return;
