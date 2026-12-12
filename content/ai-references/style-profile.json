@@ -1,0 +1,14 @@
+{
+  "visualStyle": "Futuristic 3D digital illustration, sleek cyber-tech aesthetic, dark blue data-center background with glowing neon blue circuit lines, glowing server rack towers, shields, and holographic elements.",
+  "layout": "Vertical 4:5 ratio layout with strong alignment. Brand logo and name always top-center or top-left. Large bold headline text on the upper left, feature bullet points in neon boxed rows or left-aligned lists in the center, visual server 3D illustrations on the right or background, price tags and clear CTA buttons at the bottom.",
+  "colors": "Deep dark navy blue background (#030712), electric cyan and glowing neon blue accents (#00a6ff, #3b82f6), crisp white text for high contrast (#ffffff).",
+  "typography": "Clean bold sans-serif fonts. Headlines are extra-bold, uppercase, tracked wide for impact. Sub-elements use medium weight lowercase/sentence case. Prices and specific numbers highlighted in a much larger, bold gradient style.",
+  "textOnImage": "High density of text organized neatly into UI cards. Includes main headline, value propositions, bulleted features with icons, pricing details, and website URL/CTA button.",
+  "tone": "Direct, confident, urgent, highly professional yet tech-forward and action-oriented.",
+  "captionPattern": "Starts with an attention-grabbing hook utilizing an emoji and uppercase intro, followed by a brief descriptive body or detailed checkmarked list of specs, pricing/website URL, and ending with relevant industry hashtags.",
+  "hashtagStyle": "Between 10 to 20 relevant tags mixing specific technical keywords like #VPSHosting, #RDP, #NVMeSSD with brand tags.",
+  "imagePrompt": "A high-end 3D futuristic Instagram ad graphic for a tech hosting company, dark navy blue background with glowing neon blue digital circuits and nodes, sleek glowing server rack towers, holographic shield icon, dark moody atmosphere with vibrant electric cyan light flares, professional UI card elements integrated into the design, modern tech aesthetic, clean professional composition with empty spaces for text placement.",
+  "refsHash": "d002a30254ee",
+  "analyzedAt": "2026-12-12T17:36:46.429Z",
+  "model": "gemini:gemini-3.5-flash-lite"
+}
