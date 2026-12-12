@@ -3855,5 +3855,216 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "bank-ai-20261212-1",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "How to move your business off messy Excel sheets",
+        "body": "Running daily operations across random spreadsheets and chat threads leads to lost orders and stock errors. Custom software puts your inventory, billing, and team under one roof.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Replace spreadsheets with custom software"
+      }
+    ],
+    "caption": "Still managing your growing business using disconnected spreadsheets and group chats?\n\n• Centralize orders, inventory, and customer records in one secure place\n• Automate manual billing tasks to save hours every single week\n• Build a system tailored precisely to how your team operates\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #SoftwareDevelopment #BusinessAutomation #InventoryManagement #WebApps #AppDevelopment #BusinessSystems #TechSolutions #SoftwareSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#SoftwareDevelopment",
+      "#BusinessAutomation",
+      "#InventoryManagement",
+      "#WebApps",
+      "#AppDevelopment",
+      "#BusinessSystems",
+      "#TechSolutions",
+      "#SoftwareSolutions"
+    ],
+    "altText": "Split card graphic explaining how custom software replaces messy Excel sheets and streamlines business operations.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "bank-ai-20261212-2",
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "slides": [
+      {
+        "headline": "Are your SEO crawlers still running slow on local machines?",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "author": "Haan Hosting",
+        "role": "Technical Team"
+      }
+    ],
+    "caption": "Still running heavy SEO audits on your personal laptop?\n\n• Keep your SEO crawler running 24/7 on a dedicated remote desktop\n• Leverage 4 Cores CPU and 8 GB RAM on our Starter Windows RDP\n• Access clean IPs in USA, UK, or Singapore for accurate local ranking checks\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #RemoteDesktop #NVMeVPS #CloudHosting #WebHosting #DigitalMarketing #SEOCrawler #ServerHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#RemoteDesktop",
+      "#NVMeVPS",
+      "#CloudHosting",
+      "#WebHosting",
+      "#DigitalMarketing",
+      "#SEOCrawler",
+      "#ServerHosting"
+    ],
+    "altText": "A quote card asking SEO professionals if their crawlers are running slow on local machines, featuring Haan Hosting branding.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "bank-ai-20261212-3",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "slides": [
+      {
+        "headline": "Turn Instagram DMs into a Full‑Featured Online Store",
+        "body": "We’ll design a secure, mobile‑ready website with integrated payments so you can start selling 24/7, not just by chat.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "MyStore.com – Your New E‑Commerce Hub"
+      }
+    ],
+    "caption": "Launch a professional e‑commerce site and start taking orders online instantly\n\n• Secure checkout with multiple payment gateways\n• Mobile‑responsive design that looks great on any device\n• Automated inventory and order management\n\nMessage us on WhatsApp +92 317 7109812 or DM us your idea.\n\n#HaanHosting #WebDevelopment #Ecommerce #OnlineStore #DigitalBusiness #ShopOnline #CustomSoftware #AppDevelopment #PakistanBiz #Startup #TechSolutions #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#Ecommerce",
+      "#OnlineStore",
+      "#DigitalBusiness",
+      "#ShopOnline",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#PakistanBiz",
+      "#Startup",
+      "#TechSolutions",
+      "#BusinessGrowth"
+    ],
+    "altText": "Browser mockup showing a new e‑commerce website for a store owner, highlighting the transition from Instagram DMs to a full online shop.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "bank-ai-20261212-4",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "How to host client sites without shared server headaches",
+        "body": "Move your client projects to a dedicated NVMe VPS environment where you have full control over resources and server configuration.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "How to host client websites on your own private cloud server.\n\n• Get 4 Cores CPU and 8 GB RAM on our Starter Cloud VPS\n• Enjoy fast NVMe storage and reliable 10 Gbps port speed\n• Scale server resources easily as your freelance client base grows\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDeveloper #ServerManagement #NVMeVPS #FreelanceDeveloper #TechInfrastructure #HostingProvider #WebHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloper",
+      "#ServerManagement",
+      "#NVMeVPS",
+      "#FreelanceDeveloper",
+      "#TechInfrastructure",
+      "#HostingProvider",
+      "#WebHosting"
+    ],
+    "altText": "Minimal editorial slide showing a guide for freelance web developers on hosting client sites on a cloud VPS with haanhosting.store.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "bank-ai-20261212-5",
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Your product idea stuck in the prototype stage?",
+        "body": "Many businesses waste time on half‑built solutions that never launch.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Identify real user needs",
+          "Plan scalable architecture",
+          "Set realistic milestones"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "A polished website builds trust instantly",
+        "body": "A responsive, fast site shows professionalism and converts visitors into customers.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Mobile‑first design",
+          "SEO‑ready structure",
+          "Secure hosting ready"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Native mobile apps keep users engaged",
+        "body": "Tailored Android or iOS apps deliver performance and features your users expect.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Cross‑platform expertise",
+          "Push notifications",
+          "In‑app analytics"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Custom software automates your unique workflow",
+        "body": "We build dashboards and tools that fit exactly how your business operates, saving time and errors.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Process automation",
+          "Data integration",
+          "User‑focused UI"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Is your great idea still waiting for a finished product?\n\n• Turn concepts into launch‑ready solutions\n• Reduce rework with clear development roadmap\n• Scale smoothly as your business grows\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea.\n\n#HaanHosting #WebDevelopment #AppDevelopment #CustomSoftware #Outsource #TechPartner #SoftwareDevelopment #DigitalTransformation #BusinessGrowth #Startup #AgencyPartner",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#Outsource",
+      "#TechPartner",
+      "#SoftwareDevelopment",
+      "#DigitalTransformation",
+      "#BusinessGrowth",
+      "#Startup",
+      "#AgencyPartner"
+    ],
+    "altText": "Series of slides showing how professional web, app, and custom software development can solve business problems.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-12"
   }
 ]

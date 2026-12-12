@@ -1,5 +1,316 @@
 [
   {
+    "id": "2026-12-13-slot1",
+    "date": "2026-12-13",
+    "slot": 1,
+    "scheduledAt": "2026-12-13T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "design": {
+      "palette": "mint-fresh",
+      "seed": 2709984618,
+      "decoration": "corner-brackets",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Cheap hosting eats your profits.",
+        "body": "When a client site goes down during traffic spikes, you spend hours fixing things instead of building new projects.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "highlight": "Reliability beats saving pennies"
+      }
+    ],
+    "caption": "Stop losing client trust to unstable servers.\n\n• Keep every client website online with 99.9% uptime SLA\n• Scale up RAM and CPU instantly without losing your data\n• Get direct technical help from our Lahore team anytime via WhatsApp\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #WebHosting #ServerManagement #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdesign",
+      "#cpanelhosting",
+      "#servermanagement",
+      "#learntocode",
+      "#wordpresstips",
+      "#webspeed",
+      "#onlinebusiness",
+      "#pakistantech",
+      "#webdeveloper"
+    ],
+    "altText": "A clean tech graphic for freelance developers highlighting why reliable cloud VPS hosting protects client projects and saves time.",
+    "images": [
+      "media/2026-12-13/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-13-slot2",
+    "date": "2026-12-13",
+    "slot": 2,
+    "scheduledAt": "2026-12-13T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 2693206999,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "body": "Pouring months of work into an Android or iOS app before verifying what users actually need usually leads to a quiet launch.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Validate before you build"
+      }
+    ],
+    "caption": "Skipping user feedback is why many startup apps struggle after launch.\n\n• Test your core app idea with clickable wireframes before writing code\n• Focus your MVP on solving one specific problem for users\n• Partner with a team that builds clean Android and iOS apps\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your app idea.\n\n#HaanHosting #AppDevelopment #StartupIndia #MobileAppDevelopment #StartupPakistan #AndroidApp #iOSApp #SoftwareDevelopment #TechStartups #AppDesign #StartupFounder #CodeLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#appdevelopment",
+      "#softwaredevelopment",
+      "#softwarecompany",
+      "#androiddevelopment",
+      "#softwarehouse",
+      "#startuppakistan",
+      "#cloudhosting",
+      "#webhosting"
+    ],
+    "altText": "A modern slide about startup app development mistakes and how proper validation helps build better Android and iOS apps.",
+    "images": [
+      "media/2026-12-13/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-13-slot3",
+    "date": "2026-12-13",
+    "slot": 3,
+    "scheduledAt": "2026-12-13T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "design": {
+      "palette": "deep-violet",
+      "seed": 2676429380,
+      "decoration": "isometric-cube",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "From messy WhatsApp orders to a fast online shop",
+        "body": "Get a Starter Web Hosting plan for just $3.99/mo with free SSL, cPanel and 99.9% uptime—no tech headaches, just a reliable storefront.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "Launch Your Store on Secure Hosting"
+      }
+    ],
+    "caption": "Tired of juggling orders in WhatsApp? Switch to a real store in minutes.\n\n• Simple setup: cPanel, 1‑click WordPress, free SSL\n• NVMe speed keeps checkout fast for Pakistani customers\n• 24/7 WhatsApp support from Lahore, 99.9% uptime guarantee\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#businessonline",
+      "#smallbusinesspakistan",
+      "#localseo",
+      "#digitalpakistan",
+      "#freelancepakistan",
+      "#growyourbusiness",
+      "#webdeveloper",
+      "#pakistantech",
+      "#onlinebusiness"
+    ],
+    "altText": "Browser mockup showing a Pakistani shop owner’s new online store running on Haan Hosting’s Starter Web Hosting plan.",
+    "images": [
+      "media/2026-12-13/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-13-slot4",
+    "date": "2026-12-13",
+    "slot": 4,
+    "scheduledAt": "2026-12-13T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T05-offer-poster",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 2659651761,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Your portfolio deserves real server power, not a free tier",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "planName": "Starter Cloud VPS",
+        "price": "$11.99/mo",
+        "specs": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe",
+          "10 Gbps Port"
+        ],
+        "ctaButtonText": "Order at haanhosting.store"
+      }
+    ],
+    "caption": "Your portfolio deserves real server power, not a free tier\n\n• Deploy your portfolio on NVMe‑backed VPS for instant load times\n• 10 Gbps network keeps your APIs responsive worldwide\n• 99.9% SLA & 24/7 WhatsApp support from Lahore engineers\n\nOrder now at haanhosting.store or click the link in bio.",
+    "hashtags": [
+      "#HaanHosting",
+      "#nvmehosting",
+      "#budgethosting",
+      "#webhostingpakistan",
+      "#vpsdeal",
+      "#serverdeal",
+      "#forexvps",
+      "#cloudhosting",
+      "#webhosting"
+    ],
+    "altText": "Image shows a clean tech graphic highlighting the Starter Cloud VPS plan with its price $11.99/mo and specs, emphasizing it as a fast NVMe cloud server for students' portfolio and API hosting.",
+    "images": [
+      "media/2026-12-13/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-13-slot5",
+    "date": "2026-12-13",
+    "slot": 5,
+    "scheduledAt": "2026-12-13T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 2642874142,
+      "decoration": "circuit-lines",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Running SEO crawlers on shared hosting is a mistake",
+        "body": "Shared servers lack resources and can get blocked, hurting your audit speed.",
+        "badge": "Hosting Mistake",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Limited CPU power",
+          "Shared IP reputation issues",
+          "Unpredictable performance spikes"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Use a dedicated Windows RDP for uninterrupted crawls",
+        "body": "A full‑admin remote desktop gives you isolated CPU, RAM, and a clean IP to run tools 24/7.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "4 cores, 8 GB RAM",
+          "Dedicated clean IP address",
+          "99.9% uptime SLA"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "NVMe Cloud VPS powers fast data fetching",
+        "body": "With 10 Gbps ports and NVMe storage, your crawler reads pages in milliseconds, reducing queue time.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "4 cores, 8 GB RAM",
+          "50 GB NVMe SSD storage",
+          "10 Gbps network port"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Switch now and keep your SEO bots running smoothly",
+        "body": "Choose the plan that fits your load and get 24/7 support from Lahore experts.",
+        "badge": "Get Started",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Starter RDP $11.99/mo",
+          "Starter VPS $11.99/mo",
+          "Starter Web Hosting $3.99/mo"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Your SEO bots deserve a server that won’t throttle them.\n\n• Shared hosting can slow down crawlers.\n• Dedicated RDP isolates your tools.\n• NVMe VPS speeds up data fetching.\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#devopscommunity",
+      "#cloudcomputing",
+      "#techlearning",
+      "#vpshosting",
+      "#techfacts",
+      "#linuxserver",
+      "#webdeveloper",
+      "#onlinebusiness",
+      "#pakistantech"
+    ],
+    "altText": "Carousel showing why shared hosting hurts SEO crawlers and how Haan Hosting's Windows RDP and NVMe VPS provide dedicated resources for 24/7 audits.",
+    "images": [
+      "media/2026-12-13/slot5-1.jpg",
+      "media/2026-12-13/slot5-2.jpg",
+      "media/2026-12-13/slot5-3.jpg",
+      "media/2026-12-13/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-13/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-13/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-13/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-11-ai1",
     "date": "2026-12-11",
     "slot": 101,
