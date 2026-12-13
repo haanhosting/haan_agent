@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-13-ai1",
+    "date": "2026-12-13",
+    "slot": 101,
+    "scheduledAt": "2026-12-13T17:16:04Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 3076589036,
+      "decoration": "isometric-cube",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "How to get a website that brings paying customers",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "statNumber": "24/7",
+        "statLabel": "Customer Access",
+        "items": [
+          "Custom websites for local businesses",
+          "Mobile apps for Android and iOS",
+          "Software built around your workflow"
+        ]
+      }
+    ],
+    "caption": "🚀 Starter Cloud VPS – Enterprise Performance Starting at Just $11.99/mo\n\nNeed reliable power for your growing websites, applications, or business workloads? Our Starter Cloud VPS delivers dedicated resources with ultra-fast NVMe storage and robust security.\n\n✅ 4 Cores CPU\n✅ 8 GB RAM\n✅ 50 GB NVMe Storage\n✅ 10 Gbps Port\n✅ DDoS Protection\n✅ 99.9% Uptime\n\n💰 Only $11.99/Month\n\n🌐 Order Now: haanhosting.store",
+    "hashtags": [
+      "#VPSHosting",
+      "#CloudServer",
+      "#VirtualPrivateServer",
+      "#NVMeSSD",
+      "#CloudComputing",
+      "#ServerHosting",
+      "#BusinessHosting",
+      "#FastHosting",
+      "#HaanHosting"
+    ],
+    "altText": "An Instagram post graphic showcasing HAAN Hosting's Starter Cloud VPS plan for $11.99/mo featuring 4 CPU cores, 8 GB RAM, 50 GB NVMe storage, and a 10 Gbps port.",
+    "images": [
+      "media/2026-12-13/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-13/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-14-slot1",
     "date": "2026-12-14",
     "slot": 1,
