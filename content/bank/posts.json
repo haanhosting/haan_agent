@@ -4066,5 +4066,172 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "bank-ai-20261213-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "Local laptop crawls. Cloud RDP just runs.",
+        "body": "Running heavy SEO crawlers on a personal laptop drains battery and throttles internet. A remote Windows RDP keeps your audit tools working 24/7 in the cloud.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "highlight": "24/7 automated audits"
+      }
+    ],
+    "caption": "Stop running heavy SEO audits on your laptop.\n\n• Keep crawlers and data tools running 24/7 without interruption\n• Full admin access on dedicated USA, UK, or Singapore IPs\n• Reliable performance backed by a 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #RemoteDesktop #CloudComputing #NVMeVPS #WebHosting #DigitalMarketing #ServerHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#RemoteDesktop",
+      "#CloudComputing",
+      "#NVMeVPS",
+      "#WebHosting",
+      "#DigitalMarketing",
+      "#ServerHosting"
+    ],
+    "altText": "A split card graphic for Haan Hosting contrasting local laptop audits with remote Windows RDP crawler setups.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "bank-ai-20261213-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Selling in DMs is costing you trust.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "beforeText": "Prices in chat, manual bank transfers, and messy order notes in a notebook",
+        "afterText": "Automated cart, instant online payments, and clear order history in one place"
+      }
+    ],
+    "caption": "Buyers hesitate when a store has no checkout page.\n\n• Customers trust a proper e-commerce website with clear return policies\n• Accept cards and local payments automatically without manual screenshots\n• Keep your inventory and customer details organized in one dashboard\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your store setup.\n\n#HaanHosting #WebDevelopment #EcommerceStore #OnlineBusiness #ShopifyAlternative #CustomWebsite #WebDeveloperPakistan #BusinessGrowth #DigitalStore #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommerceStore",
+      "#OnlineBusiness",
+      "#ShopifyAlternative",
+      "#CustomWebsite",
+      "#WebDeveloperPakistan",
+      "#BusinessGrowth",
+      "#DigitalStore",
+      "#LahoreTech"
+    ],
+    "altText": "A comparison slide showing the difference between selling through social media messages versus having a professional e-commerce website with online payments.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "bank-ai-20261213-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "slides": [
+      {
+        "headline": "Hosting multiple client sites on a single shared account",
+        "badge": "Freelance VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "Audit resource limits for each client site",
+          "Move heavy client apps to a dedicated VPS",
+          "Isolate databases to prevent cross-site outages",
+          "Set up isolated environments for safer testing"
+        ]
+      }
+    ],
+    "caption": "Why sharing one small account for all your client sites slows you down.\n\n• Keep client sites isolated on independent server partitions\n• Protect your portfolio from one crashing database\n• Scale resources easily as client traffic grows\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerManagement #WebHosting #DevLife #WebDevTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerManagement",
+      "#WebHosting",
+      "#DevLife",
+      "#WebDevTips"
+    ],
+    "altText": "A timeline guide illustrating the steps to safely migrate freelance client websites from shared hosting to a dedicated Cloud VPS.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "bank-ai-20261213-4",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "slides": [
+      {
+        "headline": "Chasing freelancers vs hiring a steady team",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Consistent code standards daily",
+          "Direct communication channels",
+          "Built for long-term growth",
+          "Transparent milestone tracking"
+        ]
+      }
+    ],
+    "caption": "Tired of chasing unreliable freelancers? Here is what changes when you partner with a dedicated development team.\n\n• Clean code and structured architecture for your web or mobile apps\n• Direct access to experienced developers in Lahore for real-time updates\n• Reliable delivery from business websites to custom software systems\n\nDM us your idea or message us on WhatsApp (+92 317 7109812) to discuss your project.\n\n#HaanHosting #WebDevelopment #AppDevelopment #CustomSoftware #SoftwareHouse #MobileAppDeveloper #WebDeveloper #StartupLife #BusinessTech #Outsourcing #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#SoftwareHouse",
+      "#MobileAppDeveloper",
+      "#WebDeveloper",
+      "#StartupLife",
+      "#BusinessTech",
+      "#Outsourcing",
+      "#TechSolutions"
+    ],
+    "altText": "A bento grid layout comparing unpredictable freelance work with structured team development for web and mobile apps by Haan Hosting.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "bank-ai-20261213-5",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "A professional website beats a crowded Instagram page.",
+        "body": "Customers trust a business with its own domain and store infrastructure far more than a chat inbox. Own your storefront.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "highlight": "Own your digital storefront"
+      }
+    ],
+    "caption": "Selling only through chat messages limits how much your local business can grow.\n\n• Get a professional web presence with Starter Web Hosting at $3.99/mo\n• Includes free SSL, cPanel, and 1-click WordPress setup\n• Reach customers 24/7 with reliable 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #EcommercePakistan #WordPressHosting #OnlineStore #BusinessGrowth #WebDevelopment #LocalBusiness #cPanelHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#SmallBusinessPakistan",
+      "#EcommercePakistan",
+      "#WordPressHosting",
+      "#OnlineStore",
+      "#BusinessGrowth",
+      "#WebDevelopment",
+      "#LocalBusiness",
+      "#cPanelHosting"
+    ],
+    "altText": "A clean visual showing a small business store launch message with Haan Hosting web hosting details.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-13"
   }
 ]

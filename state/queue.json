@@ -1,5 +1,306 @@
 [
   {
+    "id": "2026-12-14-slot1",
+    "date": "2026-12-14",
+    "slot": 1,
+    "scheduledAt": "2026-12-14T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "sunset-violet",
+      "seed": 1024945555,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "A Facebook page is not a real business website.",
+        "body": "When a customer searches for your services on Google and finds only a social media page, they often assume your business is closed or unverified.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Own your digital presence"
+      }
+    ],
+    "caption": "Scrolling social media is easy, but trusting a business without a website is hard for new buyers.\n\n• Turn casual social media browsers into paying customers with a proper business website\n• Give your brand instant credibility and a permanent home online\n• Showcase your products and services clearly on Google search\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your web development project.\n\n#HaanHosting #WebDevelopment #PakistaniBusiness #ShopOwner #SmallBusinessPakistan #BusinessWebsite #WebDesignPakistan #StartupPakistan #Lahore #Karachi #Islamabad #DigitalTransformation",
+    "hashtags": [
+      "#HaanHosting",
+      "#mobileappdevelopment",
+      "#uiuxdesign",
+      "#softwarehouse",
+      "#softwaredevelopment",
+      "#digitaltransformation",
+      "#webdevelopment",
+      "#pakistantech",
+      "#webdeveloper",
+      "#cloudhosting"
+    ],
+    "altText": "A clean, modern workspace showcasing a professional web design on a laptop screen, emphasizing the importance of having a business website.",
+    "images": [
+      "media/2026-12-14/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-14-slot2",
+    "date": "2026-12-14",
+    "slot": 2,
+    "scheduledAt": "2026-12-14T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "design": {
+      "palette": "deep-violet",
+      "seed": 1041723174,
+      "decoration": "corner-brackets",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Running trading bots on home internet",
+        "body": "A brief power blink or Wi-Fi drop at home cuts your EA connection, interrupting trades and risking positions during market hours.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "highlight": "Keep your EA running 24/5"
+      }
+    ],
+    "caption": "Why trading from a home PC instead of an RDP costs you during market hours.\n\n• Deploy in London, New York, or Singapore near major brokers\n• Full admin access to run MT4 and MT5 24/5 without interruptions\n• 99.9% uptime SLA backed by reliable data center infrastructure\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #ForexTrader #MT4 #MT5 #TradingVPS #CloudHosting #TraderLife #ServerHosting #RemoteDesktop",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdevcommunity",
+      "#techcommunity",
+      "#techpoll",
+      "#codingquiz",
+      "#opinionpoll",
+      "#developerhumor",
+      "#webhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "A dark tech graphic for Haan Hosting highlighting the risks of running MT4 and MT5 trading bots on home internet instead of a dedicated Windows RDP.",
+    "images": [
+      "media/2026-12-14/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-14-slot3",
+    "date": "2026-12-14",
+    "slot": 3,
+    "scheduledAt": "2026-12-14T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 1058500793,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Is your business running on WhatsApp and Excel?",
+        "body": "Manual tracking wastes hours and leads to lost orders. Custom software automates your inventory, billing, and customer records so your team works faster.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Managing orders in chats and ledgers works until you start growing.\n\n• Centralize your customer data, stock, and invoices in one secure place\n• Eliminate manual data entry errors and missing order slips\n• Scale your daily operations without hiring extra administrative staff\n\nMessage us on WhatsApp (+92 317 7109812) to discuss your project.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #TechSolutions #BusinessGrowth #WebApps #AppDevelopment #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#uiuxdesign",
+      "#businesswebsite",
+      "#startuppakistan",
+      "#customsoftware",
+      "#mobileappdevelopment",
+      "#softwaredevelopment",
+      "#webdeveloper",
+      "#cloudhosting",
+      "#pakistantech"
+    ],
+    "altText": "A clean typography slide contrasting manual business operations with automated custom software solutions.",
+    "images": [
+      "media/2026-12-14/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-14-slot4",
+    "date": "2026-12-14",
+    "slot": 4,
+    "scheduledAt": "2026-12-14T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T17-forex-telemetry",
+    "design": {
+      "palette": "sand-terracotta",
+      "seed": 1075278412,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Home internet drops kill trades.",
+        "body": "Run your MT4 or MT5 robots 24/5 on a dedicated Windows RDP with full admin access, starting at $11.99/mo.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Your trading robot needs a stable connection that never sleeps.\n\n• 4 Cores CPU and 8 GB RAM on the Starter Windows RDP\n• Dedicated clean IP to protect your broker access\n• Located in USA, UK, and Singapore data centers\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #ForexVPS #WindowsRDP #MT4 #MT5 #TradingRobot #ForexTrader #CloudHosting #DevOps #ServerHosting #RemoteDesktop #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#serverdeal",
+      "#webhostingpakistan",
+      "#vpsdeal",
+      "#cheaphosting",
+      "#forexvps",
+      "#windowsrdp",
+      "#webhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "An Instagram graphic highlighting the Starter Windows RDP for forex traders running automated MT4 and MT5 strategies.",
+    "images": [
+      "media/2026-12-14/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-14-slot5",
+    "date": "2026-12-14",
+    "slot": 5,
+    "scheduledAt": "2026-12-14T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1092056031,
+      "decoration": "isometric-cube",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Managing orders in DMs is costing you sales.",
+        "body": "When customers have to ask for prices and wait for a reply, many simply leave and buy elsewhere.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Lost messages in chat",
+          "No clear product catalog",
+          "Zero automated order tracking"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why manual chats slow down your growth",
+        "body": "Your time is spent repeating product details and bank accounts instead of marketing your products.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Repetitive price questions",
+          "Manual payment confirmations",
+          "Missed night-time orders"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "What a proper e-commerce store changes",
+        "body": "A custom online store lets buyers browse, select sizes, and pay instantly without human delay.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "24/7 automated ordering",
+          "Clear stock and pricing",
+          "Direct checkout integration"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to build your online store?",
+        "body": "Let our development team build a fast, secure website tailored to your business model.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Custom web applications",
+          "Secure payment setups",
+          "Mobile-friendly design"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Still sending prices in the DMs instead of directing buyers to a real online store? 🛒\n\n• Manual chat orders cause delays and lost sales\n• Customers prefer instant checkout and clear pricing\n• A dedicated website handles orders while you sleep\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your web development project.\n\n#HaanHosting #WebDevelopment #EcommerceStore #BusinessWebsite #CustomSoftware #OnlineStore #WebDevLahore #MobileAppDevelopment #StartupPakistan #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#androiddevelopment",
+      "#appdevelopment",
+      "#webdevelopment",
+      "#mobileappdevelopment",
+      "#softwaredevelopment",
+      "#softwarehouse",
+      "#cloudhosting",
+      "#pakistantech",
+      "#webdeveloper"
+    ],
+    "altText": "Carousel slides explaining the limitations of selling through direct messages and the advantages of building a proper e-commerce website.",
+    "images": [
+      "media/2026-12-14/slot5-1.jpg",
+      "media/2026-12-14/slot5-2.jpg",
+      "media/2026-12-14/slot5-3.jpg",
+      "media/2026-12-14/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-14/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-14/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-14/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
     "id": "2026-12-12-ai1",
     "date": "2026-12-12",
     "slot": 101,
