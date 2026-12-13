@@ -383,5 +383,16 @@
     "headline": "Is your clinic or restaurant still taking manual bookings?",
     "pillar": "tips",
     "captionHash": "316785276"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": 4,
+    "template": "T05-offer-poster",
+    "palette": "electric-indigo",
+    "decoration": "dots-grid",
+    "layoutVariant": 0,
+    "headline": "Your portfolio deserves real server power, not a free tier",
+    "pillar": "offers",
+    "captionHash": "2067104178"
   }
 ]
