@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-14-ai1",
+    "date": "2026-12-14",
+    "slot": 101,
+    "scheduledAt": "2026-12-14T18:39:41Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 2761281171,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How to Deploy Client Sites on NVMe VPS in 4 Steps",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "Choose the Starter Cloud VPS plan",
+          "Select the nearest data center",
+          "Configure your domain and SSL",
+          "Upload the client website files"
+        ]
+      }
+    ],
+    "caption": "🚀 OUTGROWN SHARED HOSTING? TIME TO SCALE WITH POWER!\n\nWhen your web traffic spikes, databases expand, and applications demand reliable compute power, basic shared hosting holds you back. Take total command of your infrastructure with dedicated cloud performance.\n\n✅ 4 CPU Cores\n✅ 8GB RAM\n✅ 50GB NVMe SSD Storage\n✅ 10 Gbps Network Port\n✅ DDoS Protection Included\n✅ 99.9% Uptime SLA\n✅ Full Root / Administrative Access\n\n💰 Starting at just $11.99/Month\n\nGive your platform the dedicated headroom it needs to grow seamlessly without downtime or slowdowns.\n\n🌐 Order instantly: haanhosting.store\n💬 Questions? WhatsApp our Lahore team: +92 317 7109812",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#VPSHosting",
+      "#NVMeSSD",
+      "#ServerHosting",
+      "#CloudInfrastructure",
+      "#WebHosting",
+      "#TechGrowth",
+      "#HostingProvider",
+      "#HighPerformanceCloud"
+    ],
+    "altText": "UI card advertisement for HAAN Hosting Cloud VPS with technical specs showing 4 CPU Cores, 8GB RAM, and 50GB NVMe for $11.99 per month on haanhosting.store.",
+    "images": [
+      "media/2026-12-14/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-14/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.8-flash+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-15-slot1",
     "date": "2026-12-15",
     "slot": 1,
