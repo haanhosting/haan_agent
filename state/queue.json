@@ -1,5 +1,327 @@
 [
   {
+    "id": "2026-12-15-slot1",
+    "date": "2026-12-15",
+    "slot": 1,
+    "scheduledAt": "2026-12-15T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 2223997324,
+      "decoration": "isometric-cube",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "A slow database server will break your client relationship.",
+        "badge": "Client Site VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "Test query response times under simulated load",
+          "Keep database storage separate from system files",
+          "Monitor active connections during peak traffic hours",
+          "Provision enough RAM to cache frequent table queries"
+        ]
+      }
+    ],
+    "caption": "Why do client websites lag after deployment even with clean code?\n\n• Shared server limits throttle database queries unpredictably\n• NVMe storage keeps data retrieval fast under load\n• 4 Cores CPU and 8 GB RAM handle heavy plugin stacks\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #DeveloperLife #TechTips #ServerManagement #NVMeVPS #WebHosting #FreelanceDeveloper",
+    "hashtags": [
+      "#HaanHosting",
+      "#cpanelhosting",
+      "#wordpresstips",
+      "#websecurity",
+      "#webdesign",
+      "#developerslife",
+      "#servermanagement",
+      "#pakistantech",
+      "#onlinebusiness",
+      "#cloudhosting"
+    ],
+    "altText": "An Instagram checklist slide showing key steps to optimize database performance on a client server using Haan Hosting NVMe Cloud VPS.",
+    "images": [
+      "media/2026-12-15/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-15/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-15-slot2",
+    "date": "2026-12-15",
+    "slot": 2,
+    "scheduledAt": "2026-12-15T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 2274330181,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Huge time waste"
+          },
+          {
+            "letter": "B",
+            "text": "Total disaster"
+          }
+        ],
+        "promptText": "Comment your answer below"
+      }
+    ],
+    "caption": "Skipping user feedback before coding your startup app leads straight to wasted budgets.\n\n• Test simple wireframes with real users before writing code\n• Focus your Android and iOS app on solving one clear problem\n• Partner with a team that designs around real user behavior\n\nDM us your idea to discuss your project.\n\n#HaanHosting #AppDevelopment #StartupFounder #MobileApp #AndroidApp #IOSApp #StartupTips #CustomSoftware #TechStartup #AppIdeas #SoftwareDevelopment",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdevelopment",
+      "#ecommercewebsite",
+      "#softwaredevelopment",
+      "#digitaltransformation",
+      "#uiuxdesign",
+      "#androiddevelopment",
+      "#webhosting",
+      "#webdeveloper"
+    ],
+    "altText": "An Instagram poll post asking startup founders about the risk of building mobile apps without prior user testing.",
+    "images": [
+      "media/2026-12-15/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-15/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-15-slot3",
+    "date": "2026-12-15",
+    "slot": 3,
+    "scheduledAt": "2026-12-15T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 2257552562,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Renting a storefront vs building your own shop",
+        "badge": "Online Shop",
+        "cta": "haanhosting.store",
+        "beforeText": "Relying on chat apps and DMs where orders get lost in endless threads and manual messages.",
+        "afterText": "Launching an online store with automated checkout, secure payments, and 24/7 uptime."
+      }
+    ],
+    "caption": "Stop losing sales in WhatsApp chats and build a real shop.\n\n• Centralize all your product listings and inventory in one place\n• Give first-time customers a professional checkout experience\n• Keep your store online around the clock with reliable web hosting\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #EcommerceTips #OnlineStore #WebsiteBuilder #cPanelHosting #BusinessGrowth #StartupPakistan #WebDeveloper #LocalBusiness",
+    "hashtags": [
+      "#HaanHosting",
+      "#businessonline",
+      "#digitalpakistan",
+      "#ecommercepakistan",
+      "#entrepreneurship",
+      "#growyourbusiness",
+      "#digitalmarketing",
+      "#cloudhosting",
+      "#onlinebusiness",
+      "#pakistantech"
+    ],
+    "altText": "A comparison card showing the difference between managing orders through manual chat messages versus launching a professional online store with a web hosting provider.",
+    "images": [
+      "media/2026-12-15/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-15/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-15-slot4",
+    "date": "2026-12-15",
+    "slot": 4,
+    "scheduledAt": "2026-12-15T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T23-pricing-tier",
+    "design": {
+      "palette": "sand-terracotta",
+      "seed": 2173664467,
+      "decoration": "glow-orb",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Free tiers are not enough for real APIs",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "planName": "Starter Cloud VPS",
+        "price": "$11.99/mo",
+        "items": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe",
+          "10 Gbps Port"
+        ]
+      }
+    ],
+    "caption": "Your portfolio and APIs deserve more than random connection drops.\n\n• Deploy your personal projects on dedicated hardware\n• 4 Cores CPU and 8 GB RAM ready for your stack\n• 10 Gbps port speed with DDoS protection included\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #DeveloperLife #ServerHosting #DevOps #NVMeVPS #TechLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#serverdeal",
+      "#cheaphosting",
+      "#forexvps",
+      "#budgethosting",
+      "#nvmehosting",
+      "#rdpserver",
+      "#webdeveloper",
+      "#webhosting"
+    ],
+    "altText": "A clean pricing graphic for Haan Hosting Starter Cloud VPS showing specs like 4 Cores CPU, 8 GB RAM, and 50 GB NVMe for $11.99 per month.",
+    "images": [
+      "media/2026-12-15/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-15/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-15-slot5",
+    "date": "2026-12-15",
+    "slot": 5,
+    "scheduledAt": "2026-12-15T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 2156886848,
+      "decoration": "circuit-lines",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Running SEO crawlers on shared hosting",
+        "body": "Automated site audits and heavy log parsing will quickly overload shared server limits.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Hits CPU limits fast",
+          "Triggers security lockouts",
+          "Stops your crawlers mid-run"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why shared plans choke on heavy logs",
+        "body": "Shared web hosting is built for standard visitor traffic, not parallel requests from heavy audit scripts.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Resource caps restrict background tasks",
+          "Shared IPs get flagged by firewalls",
+          "Database queries time out"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "The fix for uninterrupted site audits",
+        "body": "Move your SEO crawlers to a dedicated Windows RDP or NVMe Cloud VPS with full admin control.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full admin access to install tools",
+          "Dedicated clean IP address",
+          "Run tasks 24/7 without blocks"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Give your crawlers room to run",
+        "body": "Deploy a Starter Cloud VPS from $11.99/mo with 4 cores CPU and 8 GB RAM to handle your heavy SEO toolsets.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Plans from $11.99/mo",
+          "Fast 50 GB NVMe storage",
+          "USA, UK, and Singapore datacenters"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Running heavy SEO crawlers on shared web hosting will get your tasks blocked fast.\n\n• Shared servers restrict background CPU usage\n• Automated requests can trigger host security limits\n• Dedicated environments keep your audit tools running smoothly\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WindowsRDP #SEOTools #WebHosting #ServerManagement #NVMeVPS #TechTips #DeveloperLife #ServerHosting #Uptime #RemoteDesktop",
+    "hashtags": [
+      "#HaanHosting",
+      "#devopscommunity",
+      "#linuxserver",
+      "#sysadmin",
+      "#cloudcomputing",
+      "#vpshosting",
+      "#techfacts",
+      "#cloudhosting",
+      "#pakistantech",
+      "#onlinebusiness"
+    ],
+    "altText": "Carousel slides explaining why running automated SEO crawlers on shared hosting fails and how moving to an NVMe Cloud VPS solves resource limits.",
+    "images": [
+      "media/2026-12-15/slot5-1.jpg",
+      "media/2026-12-15/slot5-2.jpg",
+      "media/2026-12-15/slot5-3.jpg",
+      "media/2026-12-15/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-15/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-15/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-15/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-15/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-13-ai1",
     "date": "2026-12-13",
     "slot": 101,

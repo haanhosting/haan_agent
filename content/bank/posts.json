@@ -4233,5 +4233,179 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "bank-ai-20261214-1",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "Tired of taking orders in Instagram DMs?",
+        "body": "Running a store through direct messages means endless typing, missed orders, and manual payment screenshots. A proper e-commerce website handles checkout automatically 24/7.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Automate your online sales"
+      }
+    ],
+    "caption": "Tired of taking manual orders and payment screenshots in your DMs every single day?\n\n• Customers can browse your catalog, select sizes, and pay instantly without asking for prices.\n• Keep your inventory, customer records, and order history organized in one central dashboard.\n• Give your store a professional look that builds instant trust with first-time buyers.\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your store project.\n\n#HaanHosting #WebDevelopment #EcommerceWebsite #OnlineStore #ShopifyDeveloper #BusinessWebsite #SmallBusinessTips #WebDesignServices #CustomWebsite #StartupPakistan #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommerceWebsite",
+      "#OnlineStore",
+      "#ShopifyDeveloper",
+      "#BusinessWebsite",
+      "#SmallBusinessTips",
+      "#WebDesignServices",
+      "#CustomWebsite",
+      "#StartupPakistan",
+      "#LahoreTech"
+    ],
+    "altText": "A social media graphic for HAAN HOSTING focused on web development, highlighting the shift from manual DM orders to a professional e-commerce website.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "bank-ai-20261214-2",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Host multiple client sites on one cloud VPS",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "Deploy a fresh NVMe cloud server",
+          "Install your preferred web control panel",
+          "Point individual client domains easily",
+          "Isolate projects with root access"
+        ]
+      }
+    ],
+    "caption": "How to manage multiple client sites without messy shared hosting limits.\n\n• Get a dedicated 10 Gbps port for fast file transfers\n• Scale server resources as your client list grows\n• Rely on 99.9% uptime SLA for your projects\n\nLink in bio to order your VPS at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerManagement #WebHosting #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerManagement",
+      "#WebHosting",
+      "#TechTips",
+      "#DeveloperLife",
+      "#VpsHosting"
+    ],
+    "altText": "A checklist graphic explaining how freelancers can host multiple client websites on a single NVMe cloud VPS using Haan Hosting.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "bank-ai-20261214-3",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "How to outsource software safely",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "myth": "Offshore development always leads to messy code and missed goals.",
+        "fact": "Clear daily updates, code reviews, and direct developer communication keep your project on track."
+      }
+    ],
+    "caption": "How to outsource a web or app project without losing control of the process.\n\n• Direct access to your dedicated development team in Lahore\n• Clean, maintainable code for your web apps and mobile solutions\n• Structured milestone tracking from initial idea to launch\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #SoftwareDevelopment #WebDevelopment #AppDevelopment #CustomSoftware #TechOutsourcing #StartupFounder #BusinessTech #MobileAppDev #WebDevAgency #SoftwareEngineer",
+    "hashtags": [
+      "#HaanHosting",
+      "#SoftwareDevelopment",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#TechOutsourcing",
+      "#StartupFounder",
+      "#BusinessTech",
+      "#MobileAppDev",
+      "#WebDevAgency",
+      "#SoftwareEngineer"
+    ],
+    "altText": "An educational slide breaking down the myth and fact of outsourcing software development for businesses and startups.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "bank-ai-20261214-4",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "Ready to launch your first online shop?",
+        "body": "Before you take orders, make sure your site runs on reliable hosting with free SSL and easy cPanel setup.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Is your first online store ready for its first customer?\n\n• Start from just $3.99/mo with 1-click WordPress install\n• Keep customer data secure with free SSL included\n• Get 24/7 technical support whenever you need help\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #EcommercePakistan #WordPressHosting #ShopifyAlternative #BusinessWebsite #OnlineStore #CloudHosting #WebHostingServices",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#SmallBusinessPakistan",
+      "#EcommercePakistan",
+      "#WordPressHosting",
+      "#ShopifyAlternative",
+      "#BusinessWebsite",
+      "#OnlineStore",
+      "#CloudHosting",
+      "#WebHostingServices"
+    ],
+    "altText": "A clean bold statement slide asking if you are ready to launch your first online shop, pointing to reliable web hosting at haanhosting.store.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "bank-ai-20261214-5",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Turn your startup app idea into Android and iOS apps",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Have a clear product spec"
+          },
+          {
+            "letter": "B",
+            "text": "Still in the planning stage"
+          }
+        ],
+        "promptText": "Vote in our poll"
+      }
+    ],
+    "caption": "Turn your app idea into a real product that users can download on Android and iOS.\n\n• Custom mobile app development for startups and businesses\n• Built around your specific workflow and feature list\n• Dedicated team in Lahore ready to design and code\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileApp",
+      "#StartupFounder",
+      "#AndroidDev",
+      "#iOSDev",
+      "#SoftwareDevelopment",
+      "#TechStartup",
+      "#AppIdea",
+      "#CustomSoftware"
+    ],
+    "altText": "An Instagram poll slide asking startup founders about their app development stage with options to vote.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-14"
   }
 ]
