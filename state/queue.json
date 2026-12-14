@@ -102,9 +102,10 @@
       "https://haan-agent.pages.dev/media/2026-12-14/slot1.jpg"
     ],
     "igMediaId": null,
-    "attempts": 0,
-    "error": null,
-    "focus": "development"
+    "attempts": 1,
+    "error": "[IG Graph HTTP 500] Code 1 (subcode undefined): An unknown error has occurred.",
+    "focus": "development",
+    "rejectedAt": null
   },
   {
     "id": "2026-12-14-slot2",
