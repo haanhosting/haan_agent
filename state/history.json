@@ -416,5 +416,16 @@
     "headline": "Is your business running on WhatsApp and Excel?",
     "pillar": "growth",
     "captionHash": "4194556642"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "slate-cyan",
+    "decoration": "circuit-lines",
+    "layoutVariant": 0,
+    "headline": "Running SEO crawlers on shared hosting",
+    "pillar": "educational",
+    "captionHash": "2922209664"
   }
 ]
