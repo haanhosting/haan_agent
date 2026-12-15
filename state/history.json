@@ -394,5 +394,16 @@
     "headline": "Your portfolio deserves real server power, not a free tier",
     "pillar": "offers",
     "captionHash": "2067104178"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": 101,
+    "template": "T22-guarantee-seal",
+    "palette": "slate-cyan",
+    "decoration": "isometric-cube",
+    "layoutVariant": 0,
+    "headline": "How to get a website that brings paying customers",
+    "pillar": "growth",
+    "captionHash": "1497083241"
   }
 ]
