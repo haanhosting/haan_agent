@@ -405,5 +405,16 @@
     "headline": "How to get a website that brings paying customers",
     "pillar": "growth",
     "captionHash": "1497083241"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": 3,
+    "template": "T01-bold-statement",
+    "palette": "slate-cyan",
+    "decoration": "dots-grid",
+    "layoutVariant": 0,
+    "headline": "Is your business running on WhatsApp and Excel?",
+    "pillar": "growth",
+    "captionHash": "4194556642"
   }
 ]
