@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-16-ai2",
+    "date": "2026-12-16",
+    "slot": 102,
+    "scheduledAt": "2026-12-16T14:13:16Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T24-global-locations",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 2112634208,
+      "decoration": "wave-curves",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "How to Speed Up Your Site by Picking the Right Data Center",
+        "body": "Our servers in New York, London, and Singapore let you host close to your visitors, reducing latency and improving user experience.",
+        "badge": "Global Servers",
+        "cta": "haanhosting.store",
+        "items": [
+          "USA · New York",
+          "UK · London",
+          "Singapore"
+        ]
+      }
+    ],
+    "caption": "🚀 Reliable Infrastructure Built For Your Growing Business\n\nDon't let downtime cost you visitors and revenue. Our robust hosting infrastructure in the USA, UK, and Singapore delivers dependable performance with 99.9% uptime, 24/7 technical support, and high-speed NVMe storage.\n\n✅ 99.9% Uptime SLA\n✅ NVMe SSD Storage\n✅ 24/7 Technical Support\n✅ DDoS Protection\n✅ USA, UK & Singapore Datacenters\n\n🌐 Visit: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudHosting",
+      "#ServerHosting",
+      "#ReliableHosting",
+      "#VPSHosting",
+      "#WebHosting",
+      "#BusinessHosting",
+      "#TechInfrastructure",
+      "#Uptime",
+      "#HostingProvider"
+    ],
+    "altText": "An infographic highlighting HAAN Hosting's reliable infrastructure, 99.9% uptime SLA, and 24/7 technical support.",
+    "images": [
+      "media/2026-12-16/ai2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-16/ai2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-17-slot1",
     "date": "2026-12-17",
     "slot": 1,
