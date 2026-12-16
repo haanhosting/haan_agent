@@ -1,5 +1,328 @@
 [
   {
+    "id": "2026-12-17-slot1",
+    "date": "2026-12-17",
+    "slot": 1,
+    "scheduledAt": "2026-12-17T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T09-terminal",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 4215089902,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Most disk space issues come from hidden logs.",
+        "body": "Running low on disk space usually means log files or old package caches are filling up your NVMe storage silently.",
+        "badge": "Server Tip",
+        "cta": "haanhosting.store",
+        "command": "du -sh /var/log/* | sort -hr | head -n 5",
+        "output": "1.2G\t/var/log/journal\n450M\t/var/log/syslog\n120M\t/var/log/nginx",
+        "successLine": "Top space hogs identified in seconds."
+      }
+    ],
+    "caption": "Stop letting hidden log files eat up all your server storage.\n\n• Check folder sizes instantly without leaving the terminal\n• Target large log files before they fill your disk\n• Keep your cloud VPS running smoothly every day\n\nSave this for later and visit haanhosting.store for reliable hosting.\n\n#HaanHosting #CloudVPS #LinuxTips #ServerManagement #NVMeVPS #DevOpsLife #WebHosting #SystemAdmin",
+    "hashtags": [
+      "#HaanHosting",
+      "#sslcertificate",
+      "#learntocode",
+      "#websecurity",
+      "#wordpresstips",
+      "#seoexpert",
+      "#cpanelhosting",
+      "#webhosting",
+      "#cloudhosting",
+      "#webdeveloper"
+    ],
+    "altText": "A terminal screen showing a command to check disk space usage by directories on a Linux cloud VPS.",
+    "images": [
+      "media/2026-12-17/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-17-slot2",
+    "date": "2026-12-17",
+    "slot": 2,
+    "scheduledAt": "2026-12-17T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 4198312283,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "What’s the biggest mistake you’ve seen in early app builds?",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Skipping user testing"
+          },
+          {
+            "letter": "B",
+            "text": "Ignoring design"
+          },
+          {
+            "letter": "C",
+            "text": "Choosing wrong platform"
+          }
+        ],
+        "promptText": "Comment your answer below"
+      }
+    ],
+    "caption": "Skipping user testing is the #1 reason apps flop\n\n• Validate your idea with real users early\n• Build a cross‑platform app that scales\n• Turn feedback into features that drive growth\n\nMessage us on WhatsApp (+92 317 7109812) to discuss your project\n\n#HaanHosting #AppDevelopment #MobileApp #StartupFounder #TechStartup #ProductDesign #CustomSoftware #BuildYourApp #Entrepreneur #NoCodeMistake",
+    "hashtags": [
+      "#HaanHosting",
+      "#softwarecompany",
+      "#ecommercewebsite",
+      "#startuppakistan",
+      "#digitaltransformation",
+      "#iosdevelopment",
+      "#androiddevelopment",
+      "#pakistantech",
+      "#onlinebusiness"
+    ],
+    "altText": "A startup founder looking at a phone with a question mark, highlighting the common mistake of skipping user testing before building an app.",
+    "images": [
+      "media/2026-12-17/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-17-slot3",
+    "date": "2026-12-17",
+    "slot": 3,
+    "scheduledAt": "2026-12-17T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 4181534664,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Managing orders in DMs vs a real web store",
+        "badge": "Web Store Setup",
+        "cta": "haanhosting.store",
+        "beforeText": "Tracking payments in chat threads and losing order details in busy WhatsApp conversations.",
+        "afterText": "Setting up a clean online store with automated checkout and cPanel web hosting."
+      }
+    ],
+    "caption": "Stop losing customer details in endless chat threads.\n\n• Keep your product catalog organized in one professional online storefront\n• Give customers a clear checkout experience with Starter Web Hosting from $3.99/mo\n• Enjoy free SSL and 1-click WordPress installation on every plan\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #EcommercePakistan #WordPressHosting #OnlineStore #cPanelHosting #WebDevelopment",
+    "hashtags": [
+      "#HaanHosting",
+      "#growyourbusiness",
+      "#businessonline",
+      "#freelancepakistan",
+      "#digitalmarketing",
+      "#entrepreneurship",
+      "#smallbusinesspakistan",
+      "#cloudhosting",
+      "#webhosting",
+      "#webdeveloper"
+    ],
+    "altText": "A comparison slide showing the transition from managing sales manually in chat messages to running a professional web store on Haan Hosting.",
+    "images": [
+      "media/2026-12-17/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-17-slot4",
+    "date": "2026-12-17",
+    "slot": 4,
+    "scheduledAt": "2026-12-17T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T20-stat-dashboard",
+    "design": {
+      "palette": "sand-terracotta",
+      "seed": 4010701,
+      "decoration": "wave-curves",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Free tiers are not enough for real APIs",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "statNumber": "$11.99",
+        "statLabel": "Per Month Starter VPS",
+        "items": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe"
+        ]
+      }
+    ],
+    "caption": "Your side projects and APIs need real cloud power.\n\n• 10 Gbps Port speed included\n• Full root access to install your stack\n• DDoS protection to keep services online\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #NVMeVPS #WebHosting #DeveloperLife #TechStartup #ServerHosting #DevOpsTools #LinuxServer #CodeDeployment",
+    "hashtags": [
+      "#HaanHosting",
+      "#serverdeal",
+      "#windowsrdp",
+      "#forexvps",
+      "#nvmehosting",
+      "#rdpserver",
+      "#cheaphosting",
+      "#pakistantech",
+      "#onlinebusiness"
+    ],
+    "altText": "An Instagram post template showcasing the Starter Cloud VPS specifications including 4 CPU cores, 8 GB RAM, and 50 GB NVMe storage starting at $11.99 per month.",
+    "images": [
+      "media/2026-12-17/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-17-slot5",
+    "date": "2026-12-17",
+    "slot": 5,
+    "scheduledAt": "2026-12-17T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 4282200378,
+      "decoration": "glow-orb",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Running heavy SEO crawlers on shared hosting",
+        "body": "Automated SEO audits and continuous link scraping require sustained CPU and memory that shared environments block instantly.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "High CPU usage triggers blocks",
+          "Crawler processes killed unexpectedly",
+          "Incomplete logs ruin site audits"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why shared plans drop active crawler scripts",
+        "body": "Shared web hosting limits process run times and concurrent connections to protect other users on the same node.",
+        "badge": "Resource Limits",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Strict limits on process duration",
+          "Out of memory errors on loops",
+          "IP blocks from shared neighbors"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Move crawlers to dedicated remote environments",
+        "body": "Running automated Python scripts and audit tools on a dedicated Windows RDP or NVMe VPS gives you full control and consistent power.",
+        "badge": "Remote Desktop",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full admin access for custom tools",
+          "Zero interference from other users",
+          "Stable background execution 24/7"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Upgrade to dedicated server resources",
+        "body": "Get reliable performance with Starter Windows RDP or Starter Cloud VPS starting at $11.99/mo.",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "4 Cores CPU and 8 GB RAM",
+          "50 GB NVMe storage included",
+          "Dedicated clean IP address"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Running continuous SEO crawlers on shared hosting leads to sudden process kills.\n\n• Shared nodes restrict long-running tasks\n• Crawler scripts need dedicated memory\n• Remote desktops keep scripts running 24/7\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#cloudcomputing",
+      "#devopscommunity",
+      "#vpshosting",
+      "#cybersecurity",
+      "#dnsmanagement",
+      "#serverspeed",
+      "#cloudhosting",
+      "#webhosting",
+      "#webdeveloper"
+    ],
+    "altText": "Carousel slides explaining why running automated SEO crawlers on shared hosting fails and how moving to a dedicated Windows RDP or Cloud VPS solves it.",
+    "images": [
+      "media/2026-12-17/slot5-1.jpg",
+      "media/2026-12-17/slot5-2.jpg",
+      "media/2026-12-17/slot5-3.jpg",
+      "media/2026-12-17/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-17/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-17/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-17/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-16-ai1",
     "date": "2026-12-16",
     "slot": 101,

@@ -4614,5 +4614,218 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-15"
+  },
+  {
+    "id": "bank-ai-20261216-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "Ship your next web app without building an in-house team",
+        "body": "Partner with a dedicated development team to turn your product roadmap into clean, maintainable web and mobile applications.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Scale your digital product without hiring overhead.\n\n• Clean code and structured architecture built to scale with your user base.\n• Full-cycle development for business websites, Android and iOS apps, and custom web applications.\n• Direct communication with engineers based in Lahore via our 24/7 technical line.\n\nMessage us on WhatsApp (+92 317 7109812) or DM your project idea today.\n\n#HaanHosting #WebDevelopment #AppDevelopment #SoftwareDevelopment #CustomSoftware #MobileApps #StartupFounders #Outsourcing #TechTeam #WebApps #BusinessGrowth #SoftwareEngineer",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#SoftwareDevelopment",
+      "#CustomSoftware",
+      "#MobileApps",
+      "#StartupFounders",
+      "#Outsourcing",
+      "#TechTeam",
+      "#WebApps",
+      "#BusinessGrowth",
+      "#SoftwareEngineer"
+    ],
+    "altText": "A minimal editorial style graphic for Haan Hosting software development services, featuring a clean headline about shipping web apps without an in-house team.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "bank-ai-20261216-2",
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "How to set up your store hosting",
+        "body": "Getting your first online shop online does not have to be difficult. Here are the core steps to set up your hosting correctly.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Choose your platform",
+          "Select the right plan",
+          "Point your domain"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Pick reliable web hosting",
+        "body": "Your store needs to stay online consistently so customers can browse and buy at any time of day.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "99.9% uptime SLA",
+          "Starter Web Hosting at $3.99/mo",
+          "10 GB SSD storage"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Install WordPress with cPanel",
+        "body": "Use built-in tools to launch your website quickly without dealing with complex server configurations.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "1-click WordPress install",
+          "Free SSL included",
+          "cPanel control panel"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Launch and test your store",
+        "body": "Before sending traffic, verify your checkout works and your site loads smoothly on mobile and desktop.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Test payment gateways",
+          "Check mobile responsiveness",
+          "Reach out to 24/7 support"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "How to launch your first online shop with proper hosting\n\n• Start with reliable cPanel web hosting at $3.99/mo\n• Use free SSL and 1-click WordPress setup\n• Get 24/7 technical assistance whenever needed\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #WordPressHosting #SmallBusinessPakistan #OnlineStore #cPanel #WebHostingPakistan #BusinessHosting #EcommerceTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#WordPressHosting",
+      "#SmallBusinessPakistan",
+      "#OnlineStore",
+      "#cPanel",
+      "#WebHostingPakistan",
+      "#BusinessHosting",
+      "#EcommerceTips"
+    ],
+    "altText": "A four-slide carousel outlining how to set up reliable web hosting for a new online shop.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "bank-ai-20261216-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "Got an app idea and no tech team to build it?",
+        "body": "Turning a startup concept into a reliable Android and iOS application takes more than just writing code. You need architecture that scales from day one.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Build your app right"
+      }
+    ],
+    "caption": "Got an app idea sitting in your notes app waiting for the right team?\n\n• End-to-end Android and iOS app development for startups\n• Clean, maintainable code built for long-term growth\n• Direct collaboration with experienced software engineers\n\nDM us your idea or message us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #AppDevelopment #MobileAppDevelopment #AndroidDev #iOSDev #StartupLife #AppStartup #CustomSoftware #TechFounders #SoftwareDevelopment #MobileApps",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileAppDevelopment",
+      "#AndroidDev",
+      "#iOSDev",
+      "#StartupLife",
+      "#AppStartup",
+      "#CustomSoftware",
+      "#TechFounders",
+      "#SoftwareDevelopment",
+      "#MobileApps"
+    ],
+    "altText": "A clean split card graphic for Haan Hosting app development services, asking if you have an app idea and no tech team to build it.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "bank-ai-20261216-4",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Run SEO crawlers without slowing your local laptop",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "beforeText": "Running heavy audits on your personal machine while background processes freeze your workflow",
+        "afterText": "Running automated SEO crawler and audit tools 24/7 on a remote Windows RDP desktop in the USA, UK, or Singapore"
+      }
+    ],
+    "caption": "Run your SEO crawls on dedicated cloud hardware instead of tying up your local laptop.\n\n• Full admin access to install and configure your favorite audit tools\n• 99.9% uptime SLA to keep long-running site analysis tasks uninterrupted\n• Dedicated clean IP located in USA, UK, or Singapore\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #CloudHosting #RemoteDesktop #DigitalMarketing #ServerHosting #WebOptimization",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#CloudHosting",
+      "#RemoteDesktop",
+      "#DigitalMarketing",
+      "#ServerHosting",
+      "#WebOptimization",
+      "#AdminAccess",
+      "#TechInfrastructure"
+    ],
+    "altText": "A comparison showing the shift from running heavy SEO audit tools on a local laptop to running them continuously on a remote Windows RDP desktop.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "bank-ai-20261216-5",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "slides": [
+      {
+        "headline": "How to automate clinic or school bookings",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Replace messy chat logs with web booking",
+          "Build a custom client management portal",
+          "Send automatic appointment reminders",
+          "Track daily patient or student records safely"
+        ]
+      }
+    ],
+    "caption": "How to upgrade your clinic, school, or restaurant with a custom booking system.\n\n• Replace messy chat logs with direct online scheduling\n• Build a mobile app for easy client management\n• Keep your daily records organized in one place\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #WebDevelopment #AppDevelopment #BusinessAutomation #ClinicManagement #SchoolPortal #SoftwareDevelopment #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#BusinessAutomation",
+      "#ClinicManagement",
+      "#SchoolPortal",
+      "#SoftwareDevelopment",
+      "#TechSolutions"
+    ],
+    "altText": "A timeline graphic outlining steps to automate bookings and management systems for clinics, schools, and restaurants using custom software.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-16"
   }
 ]
