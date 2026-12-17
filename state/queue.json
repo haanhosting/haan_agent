@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-17-ai1",
+    "date": "2026-12-17",
+    "slot": 101,
+    "scheduledAt": "2026-12-17T09:27:50Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T23-pricing-tier",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 202393600,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How to deliver fast client sites with NVMe VPS",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "planName": "Starter Cloud VPS",
+        "price": "$11.99/mo",
+        "items": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe",
+          "10 Gbps Port"
+        ]
+      }
+    ],
+    "caption": "Want client sites to load instantly? Here’s a simple setup.\n\n• NVMe storage cuts load times dramatically\n• 10 Gbps port keeps traffic smooth\n• 99.9% SLA ensures client uptime\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#VPS",
+      "#WebDeveloper",
+      "#FreelanceLife",
+      "#NVMe",
+      "#CloudHosting",
+      "#TechStack",
+      "#DeveloperTools",
+      "#WebDesign",
+      "#Hosting",
+      "#Lahore",
+      "#Support"
+    ],
+    "altText": "A laptop screen showing a fast-loading client website backed by Haan Hosting's NVMe Cloud VPS.",
+    "images": [
+      "media/2026-12-17/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-17/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null,
+    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-flash is no longer available. Please u"
+  },
+  {
     "id": "2026-12-18-slot1",
     "date": "2026-12-18",
     "slot": 1,
