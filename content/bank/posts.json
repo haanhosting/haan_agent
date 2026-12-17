@@ -4827,5 +4827,171 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": "bank-ai-20261217-1",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "slides": [
+      {
+        "headline": "Choosing the cheapest shared hosting for your new shop",
+        "badge": "Server Setup",
+        "cta": "haanhosting.store",
+        "items": [
+          "Frequent downtime loses orders",
+          "Slow loads frustrate buyers",
+          "Shared IPs hurt email delivery",
+          "NVMe VPS fixes speed limits"
+        ]
+      }
+    ],
+    "caption": "Launching an online shop on a weak server is a risk your business doesn't need.\n\n• 99.9% uptime SLA keeps your store open\n• Fast NVMe storage for quick page loads\n• 24/7 technical support via WhatsApp\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebHosting",
+      "#SmallBusiness",
+      "#ECommerceTips",
+      "#ServerHosting",
+      "#BusinessOwner",
+      "#TechSupport",
+      "#OnlineStore"
+    ],
+    "altText": "A bento grid layout highlighting common pitfalls of cheap shared hosting and why business owners should choose reliable NVMe VPS infrastructure.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bank-ai-20261217-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "An app idea without a tech team stays on paper.",
+        "body": "Building a reliable Android and iOS application requires specialized engineering, clean architecture, and consistent testing. Let our team handle the code while you focus on your users.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Turn your vision into real code"
+      }
+    ],
+    "caption": "Most app ideas stay stuck in notes because finding the right development team is hard.\n\n• End-to-end Android and iOS app development\n• Clean code and structured backend architecture\n• Dedicated engineering team based in Lahore\n\nMessage us on WhatsApp at +92 317 7109812 or DM us your idea to discuss your project.\n\n#HaanHosting #AppDevelopment #MobileAppDeveloper #StartupFounder #AndroidDev #iOSDev #CustomSoftware #AppDesign #TechStartup #SoftwareDevelopment #AppLaunch",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileAppDeveloper",
+      "#StartupFounder",
+      "#AndroidDev",
+      "#iOSDev",
+      "#CustomSoftware",
+      "#AppDesign",
+      "#TechStartup",
+      "#SoftwareDevelopment",
+      "#AppLaunch"
+    ],
+    "altText": "A clean visual showing the contrast between having an app idea on paper and building it with a professional development team.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bank-ai-20261217-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "Your SEO bot will die on a laptop, not on an RDP",
+        "body": "Run your crawlers on a Starter Windows RDP for just $11.99/mo and get dedicated admin access, clean IP, and 99.9% uptime—no more local lag or crashes.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "highlight": "Run crawlers on RDP"
+      }
+    ],
+    "caption": "Your laptop can’t keep up with 24/7 SEO crawlers—use a remote desktop instead.\n\n• Dedicated clean IP avoids IP bans during massive crawls\n• 8 GB RAM + 4 cores handles parallel audit tools smoothly\n• 24/7 support ensures you’re never stuck mid‑crawl\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #SEO #RemoteDesktop #WindowsRDP #Crawlers #TechTips #Hosting #Server #Automation #DigitalMarketing #WebTools",
+    "hashtags": [
+      "#HaanHosting",
+      "#SEO",
+      "#RemoteDesktop",
+      "#WindowsRDP",
+      "#Crawlers",
+      "#TechTips",
+      "#Hosting",
+      "#Server",
+      "#Automation",
+      "#DigitalMarketing",
+      "#WebTools"
+    ],
+    "altText": "A sleek cyber‑style graphic showing a remote desktop screen with SEO crawler icons, highlighting Windows RDP hosting for SEO professionals.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bank-ai-20261217-4",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Relying on paper logs for daily business ops",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Digitize appointments with a custom web portal",
+          "Centralize customer records in one secure database",
+          "Automate reminders to reduce missed client visits",
+          "Build a custom app around your exact workflow"
+        ]
+      }
+    ],
+    "caption": "Stuck managing appointments and records on messy paper logs or separate notes?\n\n• Custom web and mobile apps built around your exact business workflow\n• Centralized databases that keep your customer records secure and organized\n• Automated booking systems that save hours of manual coordination\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project and ideas.\n\n#HaanHosting #CustomSoftware #WebDevelopment #AppDevelopment #BusinessSoftware #SoftwareSolutions #TechSupport #BusinessGrowth #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#BusinessSoftware",
+      "#SoftwareSolutions",
+      "#TechSupport",
+      "#BusinessGrowth",
+      "#LahoreTech"
+    ],
+    "altText": "An Instagram checklist slide for custom software development detailing how businesses can move from manual logs to digital systems.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bank-ai-20261217-5",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "Hosting client sites on basic shared plans",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "myth": "Putting every client website on the same cheap shared plan saves time and keeps management simple.",
+        "fact": "A single overloaded neighbor site can slow down all your client projects. Moving to a Starter Cloud VPS at $11.99/mo gives your apps dedicated resources."
+      }
+    ],
+    "caption": "Why shared plans slow down growing client websites\n\n• Shared resources mean other sites can impact your load times\n• A Starter Cloud VPS gives you 4 Cores CPU and 8 GB RAM\n• Keep your projects fast and reliable under traffic spikes\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerManagement #WebHosting #DeveloperLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerManagement",
+      "#WebHosting",
+      "#DeveloperLife"
+    ],
+    "altText": "An educational graphic comparing the myth of using shared plans for all client sites with the fact that Starter Cloud VPS provides isolated resources from $11.99/mo.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-17"
   }
 ]
