@@ -1,5 +1,315 @@
 [
   {
+    "id": "2026-12-19-slot1",
+    "date": "2026-12-19",
+    "slot": 1,
+    "scheduledAt": "2026-12-19T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T04-big-number",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 328873568,
+      "decoration": "wave-curves",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Slow client sites destroy your freelance reputation.",
+        "body": "When a client site crawls on cheap shared hosting, you take the blame. Move them to a dedicated NVMe VPS for real speed.",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "statNumber": "10 Gbps",
+        "statLabel": "Network Port Speed"
+      }
+    ],
+    "caption": "Your client's site speed reflects directly on your development skills.\n\n• Stop sharing server resources with noisy neighbor websites\n• Give every client site clean NVMe storage and fast IOPS\n• Scale server resources as your client traffic grows\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerHosting #WebHosting #DevLife #WebDevTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#learntocode",
+      "#developerslife",
+      "#websecurity",
+      "#techtricks",
+      "#webdevelopment",
+      "#cpanelhosting",
+      "#cloudhosting",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "An Instagram graphic showing a 10 Gbps network port speed metric for freelance developers hosting client sites on NVMe VPS.",
+    "images": [
+      "media/2026-12-19/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-19-slot2",
+    "date": "2026-12-19",
+    "slot": 2,
+    "scheduledAt": "2026-12-19T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "design": {
+      "palette": "sunset-violet",
+      "seed": 379206425,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "body": "Pouring months of work into features your audience never asked for is an expensive detour. Test the core flow early to protect your startup budget.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Building an app without validating the core user flow first.\n\n• Focus your MVP on solving one real problem for your early users\n• Gather feedback from actual testers before writing complex custom code\n• Partner with a team that builds native Android and iOS apps designed to scale\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your app idea.\n\n#HaanHosting #AppDevelopment #StartupFounder #MobileApp #AndroidDev #iOSDev #SoftwareDevelopment #TechStartup #AppIdea #StartupLife #BusinessApp",
+    "hashtags": [
+      "#HaanHosting",
+      "#softwaredevelopment",
+      "#iosdevelopment",
+      "#startuppakistan",
+      "#softwarecompany",
+      "#digitaltransformation",
+      "#appdevelopment",
+      "#pakistantech",
+      "#webhosting"
+    ],
+    "altText": "A bold text statement on a dark background warning startup founders against building mobile apps without prior user testing.",
+    "images": [
+      "media/2026-12-19/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-19-slot3",
+    "date": "2026-12-19",
+    "slot": 3,
+    "scheduledAt": "2026-12-19T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 362428806,
+      "decoration": "glow-orb",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Most shops take orders in chat. You can own a store.",
+        "body": "Relying on manual direct messages means lost orders when you are offline. Moving to a real website gives your customers a professional place to shop 24 hours a day.",
+        "badge": "Online Shop",
+        "cta": "haanhosting.store",
+        "highlight": "Own your sales channel"
+      }
+    ],
+    "caption": "Stop losing sales while you sleep because orders are stuck in chat threads.\n\n• List products with clear prices and stock levels\n• Give buyers a smooth checkout process\n• Build real trust with a professional web address\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #SmallBusinessPakistan #EcommercePakistan #WebHosting #ShopifyAlternative #OnlineStore #PakistaniEntrepreneurs #WebDevelopment #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#startuptips",
+      "#ecommercepakistan",
+      "#digitalpakistan",
+      "#growyourbusiness",
+      "#localseo",
+      "#businessonline",
+      "#webdeveloper",
+      "#cloudhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "Split card graphic comparing manual chat ordering with owning a professional online store for small businesses.",
+    "images": [
+      "media/2026-12-19/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-19-slot4",
+    "date": "2026-12-19",
+    "slot": 4,
+    "scheduledAt": "2026-12-19T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T05-offer-poster",
+    "design": {
+      "palette": "sand-terracotta",
+      "seed": 412761663,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Stop testing apps on your laptop",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "planName": "Starter Cloud VPS",
+        "price": "$11.99/mo",
+        "specs": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe",
+          "10 Gbps Port"
+        ],
+        "ctaButtonText": "Order at haanhosting.store"
+      }
+    ],
+    "caption": "Your side projects deserve a real server environment.\n\n• 4 Cores CPU and 8 GB RAM for smooth testing\n• 50 GB NVMe storage for fast database reads\n• 10 Gbps port speed with DDoS protection included\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #DeveloperLife #WebHosting #TechCommunity #ServerHosting #DevOps #CodingLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#cheaphosting",
+      "#serverdeal",
+      "#webhostingpakistan",
+      "#rdpserver",
+      "#nvmehosting",
+      "#forexvps",
+      "#pakistantech",
+      "#webhosting"
+    ],
+    "altText": "An offer poster for Haan Hosting Starter Cloud VPS featuring 4 Cores CPU, 8 GB RAM, and 50 GB NVMe storage starting at $11.99 per month.",
+    "images": [
+      "media/2026-12-19/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-19-slot5",
+    "date": "2026-12-19",
+    "slot": 5,
+    "scheduledAt": "2026-12-19T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 395984044,
+      "decoration": "circuit-lines",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Running heavy SEO crawlers on shared hosting",
+        "body": "Running automated site audits and continuous SEO crawlers on basic shared plans can overload server limits and trigger performance blocks.",
+        "badge": "SEO Audit",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "High CPU consumption",
+          "Process limits hit",
+          "IP blocks risk"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "The limits of restricted server resources",
+        "body": "Shared environments share resources across hundreds of users. Heavy background loops easily exhaust memory allocations and stop audit scripts mid-run.",
+        "badge": "Resource Limits",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Random task failures",
+          "Slow site indexing",
+          "Limited RAM headroom"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Moving crawler workloads to dedicated desktop environments",
+        "body": "Running your SEO audit software on a dedicated Windows RDP gives you full admin access, guaranteed RAM, and uninterrupted background uptime.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full admin permissions",
+          "Dedicated clean IP",
+          "Uninterrupted scripts"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Upgrade your audit workflow today",
+        "body": "Get 4 Cores CPU, 8 GB RAM, and 50 GB NVMe storage on Starter Windows RDP for $11.99/mo. Order now at haanhosting.store.",
+        "badge": "Get Started",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "USA, UK, Singapore datacenters",
+          "Full admin access included",
+          "24/7 technical support"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Don't let shared server limits stop your SEO audit scripts.\n\n• Run 24/7 background tasks without interruptions\n• Isolate your scraper IPs on dedicated infrastructure\n• Scale resources as your client list grows\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#vpshosting",
+      "#cloudcomputing",
+      "#devopscommunity",
+      "#cybersecurity",
+      "#sysadmin",
+      "#techlearning",
+      "#cloudhosting",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "A 4-slide Instagram carousel explaining why running heavy SEO crawlers on shared hosting fails and how to set them up on a remote Windows RDP.",
+    "images": [
+      "media/2026-12-19/slot5-1.jpg",
+      "media/2026-12-19/slot5-2.jpg",
+      "media/2026-12-19/slot5-3.jpg",
+      "media/2026-12-19/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-19/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-19/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-19/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-17-ai1",
     "date": "2026-12-17",
     "slot": 101,

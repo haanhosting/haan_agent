@@ -4993,5 +4993,191 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "bank-ai-20261218-1",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Do you run your SEO audits from a Windows RDP or a Linux VPS?",
+        "badge": "Remote SEO",
+        "cta": "haanhosting.store",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Windows RDP (4‑core, 8 GB RAM)"
+          },
+          {
+            "letter": "B",
+            "text": "Linux Cloud VPS (4‑core, 8 GB RAM)"
+          }
+        ],
+        "promptText": "Comment your answer below"
+      }
+    ],
+    "caption": "Running SEO crawls 24/7 on a remote desktop? Let’s talk speed and stability.\n\n• Dedicated Windows RDP with 4‑core CPU & 8 GB RAM for nonstop crawling\n• 10 Gbps port & DDoS protection keeps your audits uninterrupted\n• Choose USA, UK or Singapore location for fastest site access\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #SEO #WebCrawling #RemoteDesktop #WindowsRDP #LinuxVPS #Hosting #DigitalMarketing #TechTools #DataCenter #Automation #LahoreTeam",
+    "hashtags": [
+      "#HaanHosting",
+      "#SEO",
+      "#WebCrawling",
+      "#RemoteDesktop",
+      "#WindowsRDP",
+      "#LinuxVPS",
+      "#Hosting",
+      "#DigitalMarketing",
+      "#TechTools",
+      "#DataCenter",
+      "#Automation",
+      "#LahoreTeam"
+    ],
+    "altText": "Poll graphic asking SEO professionals whether they use Windows RDP or Linux VPS for 24/7 crawling, with two option boxes.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-18"
+  },
+  {
+    "id": "bank-ai-20261218-2",
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Manage your clinic or school online",
+        "body": "Stop losing time and client details on manual paperwork and messy chat threads.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Built for local businesses",
+          "Clear daily schedules",
+          "Direct client bookings"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Let clients book appointments 24/7",
+        "body": "Give patients, parents, or customers a simple way to pick slots and pay without calling you.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Automated calendar updates",
+          "Instant booking confirmation",
+          "Fewer missed appointments"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Track records in one secure place",
+        "body": "Replace paper registers and scattered files with a custom dashboard built for your team.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Role-based staff access",
+          "Quick customer history search",
+          "Daily operational reports"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to build your business system?",
+        "body": "Tell us what your clinic, school, or restaurant needs and let us build it for you.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Websites and apps",
+          "Custom management software",
+          "Direct team support"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Turn manual daily bookings into an automated online system.\n\n• Replace paper logs with custom software\n• Let clients book slots directly\n• Keep all records in one dashboard\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #WebDevelopment #AppDevelopment #BusinessAutomation #ClinicManagement #SchoolManagement #RestaurantTech #SoftwareCompany #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#BusinessAutomation",
+      "#ClinicManagement",
+      "#SchoolManagement",
+      "#RestaurantTech",
+      "#SoftwareCompany",
+      "#LahoreTech"
+    ],
+    "altText": "A 4-slide carousel explaining how custom software and websites help clinics, schools, and restaurants manage bookings and records online.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-18"
+  },
+  {
+    "id": "bank-ai-20261218-3",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "How to host client sites without VPS slowdowns",
+        "body": "Keep your client projects running smoothly on dedicated hardware with full control, predictable performance, and reliable 99.9% uptime SLA.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "How to host client sites without server bottlenecks slowing your work down.\n\n• Deploy on Starter Cloud VPS with 4 Cores CPU and 8 GB RAM\n• Count on 99.9% uptime SLA for your important client websites\n• Reach our 24/7 technical support team via WhatsApp anytime\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDeveloper #ServerHosting #DevLife #NVMeVPS #TechSupport #DeveloperTools",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloper",
+      "#ServerHosting",
+      "#DevLife",
+      "#NVMeVPS",
+      "#TechSupport",
+      "#DeveloperTools",
+      "#FreelanceDeveloper"
+    ],
+    "altText": "Minimal editorial style graphic for Haan Hosting showing text about how to host client sites reliably on cloud VPS infrastructure.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-18"
+  },
+  {
+    "id": "bank-ai-20261218-4",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "Is your old website costing you clients?",
+        "body": "If your site looks outdated or takes too long to load, potential customers will leave before they even see your offer.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "First impressions matter online"
+      }
+    ],
+    "caption": "Is your current website turning customers away instead of bringing them in?\n\n• Clean, modern layouts that build instant trust with visitors\n• Fast-loading pages designed to work smoothly on mobile and desktop\n• Professional web applications tailored to your business goals\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #WebsiteRedesign #BusinessWebsite #WebDev #UIUX #CustomSoftware #AppDevelopment #WebDesign #ClientProject",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#WebsiteRedesign",
+      "#BusinessWebsite",
+      "#WebDev",
+      "#UIUX",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#WebDesign",
+      "#ClientProject"
+    ],
+    "altText": "A split card graphic for Haan Hosting asking if an old website is costing clients, featuring text about web development and a WhatsApp call to action.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-18"
   }
 ]
