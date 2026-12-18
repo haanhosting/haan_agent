@@ -5179,5 +5179,214 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "bank-ai-20261219-1",
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "slides": [
+      {
+        "headline": "Running SEO audits on a laptop drains battery. Running them on a dedicated cloud VPS keeps them active 24/7.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "author": "Haan Hosting",
+        "role": "Cloud Infrastructure"
+      }
+    ],
+    "caption": "Stop running heavy crawler tasks on your local machine.\n\n• Deploy to a dedicated environment\n• Keep audit tools running uninterrupted\n• Access your workspace from anywhere\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WindowsRDP #SEOTools #WebHosting #NVMeVPS #ServerManagement #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#WebHosting",
+      "#NVMeVPS",
+      "#ServerManagement",
+      "#TechTips",
+      "#RemoteDesktop",
+      "#DeveloperLife"
+    ],
+    "altText": "A quote card comparing running SEO audit tools locally versus on a high-speed cloud VPS.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bank-ai-20261219-2",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "slides": [
+      {
+        "headline": "A missing booking system loses three patients a day.",
+        "body": "When patients cannot book online, they call another clinic. We build custom software and web applications tailored to how your practice works.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "clinic management and online booking"
+      }
+    ],
+    "caption": "Your clinic loses patients every time the phone goes to voicemail.\n\n• Custom booking portals built around your clinic hours\n• Mobile apps for patient records and appointment updates\n• Automated reminders that reduce missed visits\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #WebDevelopment #AppDevelopment #ClinicManagement #SoftwareDeveloper #LahoreTech #BusinessAutomation",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#ClinicManagement",
+      "#SoftwareDeveloper",
+      "#LahoreTech",
+      "#BusinessAutomation",
+      "#SoftwareCompany"
+    ],
+    "altText": "A browser mockup displaying clinic management and custom software development details for healthcare providers by Haan Hosting.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bank-ai-20261219-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "Hosting client sites on your local machine",
+        "body": "Running multiple client websites locally creates version conflicts and offline downtime when your laptop shuts down. Move them to a dedicated cloud server.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Stop running client staging sites on your personal laptop.\n\n• Deploy on Starter Cloud VPS with 4 Cores CPU and 8 GB RAM\n• Keep 50 GB NVMe storage for fast database queries\n• Access reliable 99.9% uptime SLA for every project\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #DeveloperLife #ServerHosting #NVMeVPS #WebDev #FreelanceDeveloper #TechInfrastructure #HostingSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#DeveloperLife",
+      "#ServerHosting",
+      "#NVMeVPS",
+      "#WebDev",
+      "#FreelanceDeveloper",
+      "#TechInfrastructure",
+      "#HostingSolutions"
+    ],
+    "altText": "A minimal editorial style slide highlighting the risk of hosting client sites on local machines and suggesting a cloud VPS alternative.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bank-ai-20261219-4",
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Slow site vs fast site",
+        "body": "An outdated website makes visitors leave before they read a single word of your offer.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "First impressions matter",
+          "Speed builds trust",
+          "Design affects sales"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "The old way of building",
+        "body": "Using clunky templates and heavy plugins that slow down page loads and break on mobile screens.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Too many plugins",
+          "Slow mobile experience",
+          "Hard to update"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "The modern clean approach",
+        "body": "Building custom web pages focused on fast loading times, clear layouts, and smooth user navigation.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Clean custom code",
+          "Fast loading pages",
+          "Mobile first layout"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Upgrade your web presence",
+        "body": "Turn your old site into a fast, professional platform that represents your business properly.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Professional redesign",
+          "Better user journey",
+          "Built for growth"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Is your old website losing clients before they even read your offer?\n\n• An outdated layout creates doubt\n• Slow loading turns away buyers\n• Clean design builds instant trust\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #WebsiteRedesign #BusinessWebsite #WebDev #CustomWebsites #AppDevelopment #CustomSoftware #TechSolutions #WebAgency #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#WebsiteRedesign",
+      "#BusinessWebsite",
+      "#WebDev",
+      "#CustomWebsites",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#TechSolutions",
+      "#WebAgency",
+      "#LahoreTech"
+    ],
+    "altText": "Carousel slides comparing an old slow website design to a modern professional web development approach.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bank-ai-20261219-5",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "A slow online shop loses your next buyer",
+        "body": "When pages take too long to load, visitors close the tab and buy from someone else. Fast web hosting keeps your store open and responsive.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "highlight": "Speed builds customer trust"
+      }
+    ],
+    "caption": "Your online shop is competing with every other tab open on your customer's phone.\n\n• Starter web hosting plan starts at just $3.99 per month with 1-click WordPress setup\n• Includes free SSL certificates so your visitors see a secure connection\n• 24/7 technical support available via WhatsApp when you need help getting set up\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #PakistanBusiness #SmallBusinessPK #WordPressHosting #EcommercePakistan #OnlineStore #WebsiteHosting #CloudHosting #WebHostingPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#PakistanBusiness",
+      "#SmallBusinessPK",
+      "#WordPressHosting",
+      "#EcommercePakistan",
+      "#OnlineStore",
+      "#WebsiteHosting",
+      "#CloudHosting",
+      "#WebHostingPakistan"
+    ],
+    "altText": "A split card graphic for Haan Hosting highlighting how slow page loads affect online shops and promoting reliable web hosting solutions.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-19"
   }
 ]
