@@ -438,5 +438,16 @@
     "headline": "Trading from home internet",
     "pillar": "engagement",
     "captionHash": "219201456"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 2,
+    "template": "T10-question-poll",
+    "palette": "sand-terracotta",
+    "decoration": "none",
+    "layoutVariant": 0,
+    "headline": "Where do you run your MT4 or MT5 EA robots?",
+    "pillar": "engagement",
+    "captionHash": "872215834"
   }
 ]
