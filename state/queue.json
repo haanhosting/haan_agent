@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-18-ai1",
+    "date": "2026-12-18",
+    "slot": 101,
+    "scheduledAt": "2026-12-18T09:22:22Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 1074247879,
+      "decoration": "wave-curves",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "How to Host Client Projects on NVMe VPS Quickly",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "statNumber": "99.9%",
+        "statLabel": "Uptime SLA",
+        "items": [
+          "99.9% guaranteed uptime",
+          "24/7 WhatsApp support",
+          "DDoS protection included"
+        ]
+      }
+    ],
+    "caption": "🚀 TRUSTED PERFORMANCE – YOUR BUSINESS DESERVES IT\nWhen uptime matters, choose a host backed by a local Lahore team and worldwide data centers. Our Starter Windows RDP gives you full admin access, a dedicated clean IP, and DDoS protection—all for $11.99/mo.\n✅ 4 CPU Cores\n✅ 8 GB RAM\n✅ 50 GB NVMe SSD\n✅ Dedicated Clean IP (USA/UK/SG)\n✅ 99.9% Uptime SLA\n✅ 24/7 WhatsApp Support (+92 317 7109812)\n✅ DDoS Protection\n💰 Only $11.99/mo\n🌐 Order now: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#VPSHosting",
+      "#NVMeSSD",
+      "#DDoSProtection",
+      "#LahoreSupport",
+      "#GlobalDatacenter",
+      "#99point9Uptime",
+      "#TechPakistan",
+      "#CloudHosting"
+    ],
+    "altText": "Image displaying a UI card with the headline 'Trusted by Developers Worldwide', a brief line about 99.9% uptime and support, a badge labeled 'Secure & Reliable', and a call‑to‑action button showing 'haanhosting.store'.",
+    "images": [
+      "media/2026-12-18/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-18/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption groq:openai/gpt-oss-120b+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-19-slot1",
     "date": "2026-12-19",
     "slot": 1,
