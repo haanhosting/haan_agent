@@ -449,5 +449,16 @@
     "headline": "Where do you run your MT4 or MT5 EA robots?",
     "pillar": "engagement",
     "captionHash": "872215834"
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 4,
+    "template": "T20-stat-dashboard",
+    "palette": "electric-indigo",
+    "decoration": "diagonal-stripes",
+    "layoutVariant": 2,
+    "headline": "Stop testing code on your laptop",
+    "pillar": "offers",
+    "captionHash": "4093041224"
   }
 ]
