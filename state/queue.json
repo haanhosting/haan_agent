@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-19-ai1",
+    "date": "2026-12-19",
+    "slot": 101,
+    "scheduledAt": "2026-12-19T09:09:39Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 2028724974,
+      "decoration": "wave-curves",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "How to turn a local shop into a digital store",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Audit current customer orders",
+          "Map simple product catalog",
+          "Build mobile-ready web store",
+          "Launch business online"
+        ]
+      }
+    ],
+    "caption": "🚀 NVMe vs Standard SSD: Why Storage Speed Matters for Your Server\n\nWhen you are running a database, an eCommerce store, or a high-traffic web application, the speed of your storage disk can make or break your user experience. Traditional SATA SSDs are fast, but NVMe drives utilize the PCIe bus to deliver significantly higher input/output operations per second.\n\n✅ Blazing fast data transfer speeds\n✅ Drastically reduced read and write latency\n✅ Better handling of concurrent database queries\n✅ Superior overall server responsiveness\n\nUpgrade your infrastructure with high-performance NVMe storage starting at just $11.99/mo with our Starter Cloud VPS.\n\n🌐 Visit: haanhosting.store\n\nHashtags:\n#NVMeSSD #CloudHosting #ServerPerformance #CloudVPS #TechTips #WebHosting #HostingProvider #HAANHosting #ServerInfrastructure #DataStorage #TechPakistan",
+    "hashtags": [
+      "#NVMeSSD",
+      "#CloudHosting",
+      "#ServerPerformance",
+      "#CloudVPS",
+      "#TechTips",
+      "#WebHosting",
+      "#HostingProvider",
+      "#HAANHosting",
+      "#ServerInfrastructure",
+      "#DataStorage",
+      "#TechPakistan"
+    ],
+    "altText": "An educational Instagram post graphic explaining the differences between standard SSD and high-speed NVMe storage for VPS hosting.",
+    "images": [
+      "media/2026-12-19/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-19/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-20-slot1",
     "date": "2026-12-20",
     "slot": 1,
