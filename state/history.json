@@ -471,5 +471,16 @@
     "headline": "Building an app without user testing first",
     "pillar": "engagement",
     "captionHash": "3961210952"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "navy-sky",
+    "decoration": "circuit-lines",
+    "layoutVariant": 2,
+    "headline": "Running heavy SEO crawlers on shared hosting",
+    "pillar": "educational",
+    "captionHash": "2934094090"
   }
 ]
