@@ -460,5 +460,16 @@
     "headline": "Stop testing code on your laptop",
     "pillar": "offers",
     "captionHash": "4093041224"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 2,
+    "template": "T01-bold-statement",
+    "palette": "sunset-violet",
+    "decoration": "mesh-gradient",
+    "layoutVariant": 0,
+    "headline": "Building an app without user testing first",
+    "pillar": "engagement",
+    "captionHash": "3961210952"
   }
 ]
