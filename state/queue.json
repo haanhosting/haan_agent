@@ -1,5 +1,311 @@
 [
   {
+    "id": "2026-12-21-slot1",
+    "date": "2026-12-21",
+    "slot": 1,
+    "scheduledAt": "2026-12-21T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 3528123819,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Cheap shared hosting ruins client trust",
+        "body": "When a client site goes down during a traffic spike, the blame falls on you, not the budget server.",
+        "badge": "Freelance Devs",
+        "cta": "haanhosting.store",
+        "highlight": "Host on dedicated NVMe"
+      }
+    ],
+    "caption": "Your client's reputation is tied directly to your server performance.\n\n• Deploy Starter Cloud VPS with 4 Cores CPU and 8 GB RAM\n• Keep every site isolated with full root control\n• Scale resources easily as client traffic grows\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #ServerManagement #NVMeHosting #WebHosting #DevLife #TechTips #WebHostingProvider",
+    "hashtags": [
+      "#HaanHosting",
+      "#techtricks",
+      "#webdesign",
+      "#sslcertificate",
+      "#wordpresstips",
+      "#seoexpert",
+      "#developerslife",
+      "#webhosting",
+      "#cloudhosting",
+      "#pakistantech"
+    ],
+    "altText": "A minimalist dark background displaying a technical tip for freelance web developers about switching client sites from shared hosting to NVMe Cloud VPS.",
+    "images": [
+      "media/2026-12-21/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-21/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-21-slot2",
+    "date": "2026-12-21",
+    "slot": 2,
+    "scheduledAt": "2026-12-21T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 3544901438,
+      "decoration": "glow-orb",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "body": "Pouring months of work into an Android and iOS app before testing the core flow with real users often leads to expensive rewrites.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Validate before you build"
+      }
+    ],
+    "caption": "Skipping user feedback before writing code is a trap.\n\n• Map out user flows to spot friction early\n• Build a focused prototype for your core feature\n• Test with real Android and iOS users before scaling development\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your app idea.",
+    "hashtags": [
+      "#HaanHosting",
+      "#ecommercewebsite",
+      "#mobileappdevelopment",
+      "#startuppakistan",
+      "#softwarecompany",
+      "#androiddevelopment",
+      "#softwaredevelopment",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "A minimalist workspace showing smartphone app wireframes and development notes on a desk.",
+    "images": [
+      "media/2026-12-21/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-21/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-21-slot3",
+    "date": "2026-12-21",
+    "slot": 3,
+    "scheduledAt": "2026-12-21T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 3561679057,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Slow shared hosting vs fast NVMe VPS",
+        "badge": "Shop Growth",
+        "cta": "haanhosting.store",
+        "items": [
+          "Instant page loads",
+          "Full admin access",
+          "Dedicated local resources",
+          "Reliable 99.9% uptime"
+        ]
+      }
+    ],
+    "caption": "Most local shops lose online buyers because their store takes forever to load.\n\n• Upgrade from shared servers to a dedicated NVMe cloud setup\n• Keep your checkout fast during peak visitor hours\n• Protect customer checkout pages with free SSL and solid security\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #ShopOwner #OnlineStore #SmallBusinessPk #WebHosting #NVMeVPS #BusinessGrowth #PakistanBusiness #EcommerceTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#smallbusinesspakistan",
+      "#ecommercepakistan",
+      "#digitalmarketing",
+      "#entrepreneurship",
+      "#localseo",
+      "#businessonline",
+      "#webhosting",
+      "#cloudhosting",
+      "#pakistantech"
+    ],
+    "altText": "A bento grid graphic comparing slow shared hosting with fast NVMe VPS for small business online shops.",
+    "images": [
+      "media/2026-12-21/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-21/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-21-slot4",
+    "date": "2026-12-21",
+    "slot": 4,
+    "scheduledAt": "2026-12-21T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T17-forex-telemetry",
+    "design": {
+      "palette": "mint-fresh",
+      "seed": 3578456676,
+      "decoration": "corner-brackets",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Your MT4 trading robot needs an internet connection that never drops.",
+        "body": "Running automated strategies on home wifi exposes your account to sudden disconnects and power cuts.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Home internet drops kill trades. Move your MT4 or MT5 robots to a dedicated Windows RDP.\n\n• 4 Cores CPU, 8 GB RAM, and 50 GB NVMe SSD\n• Full admin access with a dedicated clean IP\n• Hosted in USA, UK, or Singapore datacenters\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #ForexVPS #WindowsRDP #TradingRobot #MT4 #MT5 #CloudVPS #ForexTrader #ServerHosting #RemoteDesktop #TradingDesk #Datacenter",
+    "hashtags": [
+      "#HaanHosting",
+      "#hostingoffer",
+      "#cheaphosting",
+      "#nvmehosting",
+      "#vpsdeal",
+      "#webhostingpakistan",
+      "#windowsrdp",
+      "#onlinebusiness",
+      "#webdeveloper"
+    ],
+    "altText": "A minimalist graphic explaining why running trading robots on home internet risks disconnects, promoting our Windows RDP solution.",
+    "images": [
+      "media/2026-12-21/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-21/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-21-slot5",
+    "date": "2026-12-21",
+    "slot": 5,
+    "scheduledAt": "2026-12-21T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 3595234295,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Running heavy SEO crawlers on shared hosting",
+        "body": "Running automated SEO audits and crawlers on cheap shared hosting plans often triggers resource limits and server throttling.",
+        "badge": "SEO VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Hits CPU limits fast",
+          "Triggers server throttling",
+          "Risk of account suspension"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why local server limits hurt your audits",
+        "body": "Heavy log analysis, site scraping, and deep link checks need dedicated system resources that shared environments simply cannot provide safely.",
+        "badge": "SEO VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Shared CPU queues",
+          "Limited RAM buffers",
+          "Slow disk I/O bottlenecks"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Move your crawler tasks to NVMe Cloud VPS",
+        "body": "Isolate your heavy SEO tools on a dedicated virtual private server with guaranteed RAM and fast NVMe storage for continuous background execution.",
+        "badge": "SEO VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Dedicated core allocation",
+          "Fast NVMe disk speed",
+          "Run 24/7 background jobs"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Get your dedicated environment today",
+        "body": "Upgrade to Starter Cloud VPS featuring 4 Cores CPU, 8 GB RAM, and 50 GB NVMe storage for smooth tool performance.",
+        "badge": "SEO VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Only $11.99 per month",
+          "Full root access included",
+          "USA, UK & Singapore nodes"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Running your SEO crawlers on shared hosting is a quiet bottleneck for your audits.\n\n• Avoid sudden account suspensions from high CPU usage\n• Keep background crawler tasks running smoothly 24/7\n• Scale resources as your data processing needs grow\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #SEO #WebHosting #NVMeVPS #ServerManagement #TechTips #Developers #VPSHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#techlearning",
+      "#linuxserver",
+      "#serverspeed",
+      "#vpshosting",
+      "#cloudcomputing",
+      "#devopscommunity",
+      "#cloudhosting",
+      "#pakistantech",
+      "#webhosting"
+    ],
+    "altText": "A four-slide carousel explaining why running SEO crawlers on shared hosting causes bottlenecks and how NVMe Cloud VPS solves it.",
+    "images": [
+      "media/2026-12-21/slot5-1.jpg",
+      "media/2026-12-21/slot5-2.jpg",
+      "media/2026-12-21/slot5-3.jpg",
+      "media/2026-12-21/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-21/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-21/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-21/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-21/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-19-ai1",
     "date": "2026-12-19",
     "slot": 101,

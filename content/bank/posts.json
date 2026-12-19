@@ -5388,5 +5388,136 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-19"
+  },
+  {
+    "id": "bank-ai-20261220-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Still taking patient bookings on phone calls?",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "beforeText": "Missing patient calls during peak clinic hours and losing walk-in bookings to messy paper registers.",
+        "afterText": "Automating appointments with a clean web system built for your clinic's daily workflow."
+      }
+    ],
+    "caption": "Are phone calls and paper notebooks still managing your clinic bookings?\n\n• Custom web booking systems built around your exact hours and staff schedule\n• Mobile access so you and your team can check appointments from anywhere\n• Reliable software that keeps your patient records organized and secure\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #ClinicManagement #CustomSoftware #AppDevelopment #SoftwareHouse #LocalBusiness #BusinessGrowth #TechSolutions #WebDesign #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#ClinicManagement",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#SoftwareHouse",
+      "#LocalBusiness",
+      "#BusinessGrowth",
+      "#TechSolutions",
+      "#WebDesign",
+      "#LahoreTech"
+    ],
+    "altText": "A comparison slide showing the shift from manual clinic phone bookings to an automated web booking system.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-20"
+  },
+  {
+    "id": "bank-ai-20261220-2",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "slides": [
+      {
+        "headline": "How to turn a slow website into sales",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Clean modern code",
+          "Fast page loading",
+          "Clear user journey",
+          "Mobile friendly layout"
+        ]
+      }
+    ],
+    "caption": "Is your outdated website costing you potential clients every single day?\n\n• Built around how your specific business actually operates\n• Modern design that builds instant trust with visitors\n• Fully responsive layouts for smooth mobile browsing\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project or DM us your idea.",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#WebRedesign",
+      "#BusinessWebsite",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#SoftwareCompany",
+      "#LahoreTech",
+      "#WebDeveloper",
+      "#MobileApp"
+    ],
+    "altText": "A bento grid layout showing modern web development practices for updating old business websites.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-20"
+  },
+  {
+    "id": "bank-ai-20261220-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "Can your new shop handle its first sale spike?",
+        "body": "Launching an online store takes work. Make sure your web hosting does not crash when your first customers arrive all at once.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "highlight": "Reliable hosting keeps doors open"
+      }
+    ],
+    "caption": "Is your web hosting ready for your first big order?\n\n• Get cPanel web hosting starting at just $3.99/mo\n• Includes free SSL certificates and 1-click WordPress install\n• Backed by 24/7 technical support via WhatsApp and tickets\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #OnlineShop #WordPressHosting #EcommercePakistan #StartupLife #WebHostingServices",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#SmallBusinessPakistan",
+      "#OnlineShop",
+      "#WordPressHosting",
+      "#EcommercePakistan",
+      "#StartupLife",
+      "#WebHostingServices"
+    ],
+    "altText": "A clean visual showing a web hosting overview for small business owners launching an online shop.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-20"
+  },
+  {
+    "id": "bank-ai-20261220-4",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "Turn offline buyers into loyal website customers",
+        "body": "When customers search online and find your competitor instead of you, you lose business every single day.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Get a professional business website"
+      }
+    ],
+    "caption": "Stop losing local customers to competitors who have a real website.\n\n• Showcase your products and services 24/7 to buyers across Pakistan\n• Build instant trust with a clean, professional online presence\n• Make it easy for clients to contact you directly from their phones\n\nMessage us on WhatsApp (+92 317 7109812) to discuss your project.\n\n#HaanHosting #WebDevelopment #PakistaniBusiness #ShopOwner #SmallBusinessPakistan #BusinessWebsite #WebDesignPakistan #CustomSoftware #AppDevelopment #LahoreBusiness",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#PakistaniBusiness",
+      "#ShopOwner",
+      "#SmallBusinessPakistan",
+      "#BusinessWebsite",
+      "#WebDesignPakistan",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#LahoreBusiness"
+    ],
+    "altText": "A clean business slide explaining how a professional website helps shop owners in Pakistan win customers who currently choose competitors online.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-20"
   }
 ]
