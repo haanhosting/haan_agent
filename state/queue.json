@@ -1,5 +1,322 @@
 [
   {
+    "id": "2026-12-22-slot1",
+    "date": "2026-12-22",
+    "slot": 1,
+    "scheduledAt": "2026-12-22T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "design": {
+      "palette": "deep-violet",
+      "seed": 1881678470,
+      "decoration": "isometric-cube",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Having no website means losing clients every single day",
+        "body": "When customers search for your services online and find nothing, they go straight to your competitors who have web presence.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Build trust online"
+      }
+    ],
+    "caption": "Your competitors are winning customers simply because they show up online first.\n\n• Turn casual browsers into paying clients with a clean web presence\n• Showcase your services clearly instead of sending price lists in chat DMs\n• Build real trust with a professional website designed for your business\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #PakistaniBusinesses #BusinessWebsite #LocalBusinessPK #AppDevelopment #CustomSoftware #WebDesignPK #LahoreTech #StartupPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdesign",
+      "#appdevelopment",
+      "#softwaredevelopment",
+      "#iosdevelopment",
+      "#customsoftware",
+      "#ecommercewebsite",
+      "#webdeveloper",
+      "#webhosting",
+      "#pakistantech"
+    ],
+    "altText": "A modern graphic for Haan Hosting highlighting why local businesses in Pakistan need a professional website to avoid losing customers to competitors.",
+    "images": [
+      "media/2026-12-22/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-22/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-22-slot2",
+    "date": "2026-12-22",
+    "slot": 2,
+    "scheduledAt": "2026-12-22T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 1864900851,
+      "decoration": "corner-brackets",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Where do you run your EA robots?",
+        "badge": "Forex RDP",
+        "cta": "haanhosting.store",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Home laptop"
+          },
+          {
+            "letter": "B",
+            "text": "London Windows RDP"
+          },
+          {
+            "letter": "C",
+            "text": "New York VPS"
+          }
+        ],
+        "promptText": "Vote or comment below"
+      }
+    ],
+    "caption": "Running trading bots on home internet or a remote server?\n\n• Home Wi-Fi drops can disrupt active trade executions\n• London and New York servers keep MT4/MT5 online 24/5\n• Starter Windows RDP gives full admin access for $11.99/mo\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #ForexVPS #MT4 #MT5 #TradingBot #CloudHosting #ServerManagement #TechCommunity #PakistaniTech #RemoteDesktop",
+    "hashtags": [
+      "#HaanHosting",
+      "#techpoll",
+      "#codingquiz",
+      "#programmerlife",
+      "#askdevelopers",
+      "#opinionpoll",
+      "#techcommunity",
+      "#onlinebusiness",
+      "#cloudhosting"
+    ],
+    "altText": "An Instagram poll graphic asking users where they run their Forex trading robots with options for home laptop, London RDP, and New York VPS.",
+    "images": [
+      "media/2026-12-22/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-22/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-22-slot3",
+    "date": "2026-12-22",
+    "slot": 3,
+    "scheduledAt": "2026-12-22T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 1848123232,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Scattered WhatsApp chats and manual Excel sheets",
+        "body": "When customer orders, inventory records, and team updates live in separate chat threads, nothing connects. A custom software solution brings your entire workflow into one organized dashboard.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Centralize your operations"
+      }
+    ],
+    "caption": "Running your entire business through chat DMs and spreadsheets holds back your daily operations.\n\n• Replace manual message tracking with structured databases\n• Keep your inventory, billing, and team tasks in sync\n• Scale your internal workflows without adding staff\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your custom software project.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #LahoreTech #WebDevelopment #AppDevelopment #BusinessGrowth #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#mobileappdevelopment",
+      "#softwarehouse",
+      "#digitaltransformation",
+      "#androiddevelopment",
+      "#uiuxdesign",
+      "#ecommercewebsite",
+      "#pakistantech",
+      "#webdeveloper",
+      "#webhosting"
+    ],
+    "altText": "A split card slide showing a contrast between chaotic manual business processes and an organized custom software dashboard.",
+    "images": [
+      "media/2026-12-22/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-22/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-22-slot4",
+    "date": "2026-12-22",
+    "slot": 4,
+    "scheduledAt": "2026-12-22T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 1965566565,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "A laptop cannot handle permanent cloud deployments.",
+        "body": "Keep your personal portfolio and backend APIs online 24/7 with 4 Cores CPU, 8 GB RAM, and 50 GB NVMe storage on a 10 Gbps port.",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "Starter Cloud VPS"
+      }
+    ],
+    "caption": "Your side projects deserve to run on real cloud infrastructure.\n\n• 4 Cores CPU and 8 GB RAM\n• 50 GB NVMe storage on a 10 Gbps port\n• DDoS protection included with 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #NVMeVPS #DeveloperTools #WebHosting #WindowsRDP #TechPakistan #SoftwareDev #DevOps #ServerHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#rdpserver",
+      "#cheaphosting",
+      "#vpsdeal",
+      "#hostingoffer",
+      "#nvmehosting",
+      "#serverdeal",
+      "#onlinebusiness",
+      "#cloudhosting"
+    ],
+    "altText": "A browser mockup showcasing the Starter Cloud VPS specifications including 4 Cores CPU, 8 GB RAM, and NVMe storage for developers.",
+    "images": [
+      "media/2026-12-22/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-22/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-22-slot5",
+    "date": "2026-12-22",
+    "slot": 5,
+    "scheduledAt": "2026-12-22T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1948788946,
+      "decoration": "dots-grid",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Selling only through chat DMs",
+        "body": "Running your entire store through chat messages wastes time and loses customers who want to checkout instantly.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Manual payment confirmations",
+          "Lost chat orders",
+          "No order history"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why buyers leave chat stores",
+        "body": "Customers expect to see prices, stock levels, and a secure checkout button without waiting for a reply.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Delayed replies lose sales",
+          "No clear stock visibility",
+          "Trust issues with cash"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "What a real web store changes",
+        "body": "A professional e-commerce website handles orders, payments, and product listings automatically 24 hours a day.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Automated cart and checkout",
+          "Instant payment gateway",
+          "Professional brand look"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to build your store?",
+        "body": "Let Haan Hosting build a custom e-commerce website designed around how your business sells.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Custom web design",
+          "Secure payment setup",
+          "Mobile responsive layout"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Still taking orders in chat messages? Here is why a real web store brings more paying customers.\n\n• Automated checkouts remove friction for buyers\n• Clear product catalogs build brand trust instantly\n• Orders process securely without manual DMs\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your online store.\n\n#HaanHosting #WebDevelopment #EcommerceStore #OnlineBusiness #WebDesign #CustomSoftware #ShopifyAlternative #BusinessWebsite #StartupPakistan #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdevelopment",
+      "#androiddevelopment",
+      "#startuppakistan",
+      "#uiuxdesign",
+      "#iosdevelopment",
+      "#webdesign",
+      "#pakistantech",
+      "#webhosting",
+      "#webdeveloper"
+    ],
+    "altText": "Carousel slides explaining why selling through DMs hurts sales and how an e-commerce website helps businesses grow.",
+    "images": [
+      "media/2026-12-22/slot5-1.jpg",
+      "media/2026-12-22/slot5-2.jpg",
+      "media/2026-12-22/slot5-3.jpg",
+      "media/2026-12-22/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-22/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-22/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-22/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-22/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
     "id": "2026-12-20-ai1",
     "date": "2026-12-20",
     "slot": 101,

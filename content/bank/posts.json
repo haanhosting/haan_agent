@@ -5519,5 +5519,232 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-20"
+  },
+  {
+    "id": "bank-ai-20261221-1",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Shared hosting ruins your client site speed.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "Isolate client sites on dedicated resources",
+          "Scale RAM and CPU without noisy neighbors",
+          "Deliver 99.9% uptime SLA to your clients",
+          "Deploy on NVMe storage for fast load times"
+        ]
+      }
+    ],
+    "caption": "Why shared hosting fails freelance developers trying to scale.\n\n• Avoid resource limits from other users on the same server\n• Get full root access to configure environments your way\n• Host multiple client projects with stable performance\n\nLink in bio to order Starter Cloud VPS at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerManagement #WebHosting #DevLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerManagement",
+      "#WebHosting",
+      "#DevLife",
+      "#VPSHosting"
+    ],
+    "altText": "An Instagram checklist slide showing reasons why freelance web developers should switch from shared hosting to a cloud VPS for client sites.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "bank-ai-20261221-2",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "Keeping a website unchanged for years",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "myth": "A website is a one-time project you build once and leave alone to run your business.",
+        "fact": "Old designs, slow load times, and broken links turn potential buyers away before they ever read your offer."
+      }
+    ],
+    "caption": "Leaving an outdated website up is costing you clients every single day.\n\n• An old design makes your brand look inactive or untrustworthy\n• Slow performance causes visitors to leave within seconds\n• A modern rebuild fixes mobile layout issues and speed\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your website redesign.\n\n#HaanHosting #WebDevelopment #WebsiteRedesign #WebDesignCompany #CustomWebsites #BusinessWebsite #WebDevLahore #SoftwareHouse #MobileAppDevelopment #StartupPakistan #WebAgency",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#WebsiteRedesign",
+      "#WebDesignCompany",
+      "#CustomWebsites",
+      "#BusinessWebsite",
+      "#WebDevLahore",
+      "#SoftwareHouse",
+      "#MobileAppDevelopment",
+      "#StartupPakistan",
+      "#WebAgency"
+    ],
+    "altText": "An educational Instagram post contrasting the myth of a set-and-forget website with the fact that outdated sites lose clients.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "bank-ai-20261221-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "Slow shops lose buyers. Fast NVMe loads instantly.",
+        "body": "Running your first online store on cheap shared hosting leads to lags when traffic peaks. Upgrade to Starter Web Hosting at $3.99/mo for reliable cPanel performance.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Is your online shop ready for its first rush of buyers?\n\n• Get 1 website, 10 GB SSD, and free SSL for $3.99/mo\n• Launch quickly with easy 1-click WordPress setup\n• Reach customers globally with 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #ShopifyAlternative #OnlineStore #SmallBusinessPK #WordPressHosting #LahoreTech #EcomPakistan #CloudHosting #WebDevelopment",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#OnlineStore",
+      "#SmallBusinessPK",
+      "#WordPressHosting",
+      "#LahoreTech",
+      "#EcomPakistan",
+      "#CloudHosting",
+      "#WebDevelopment",
+      "#cPanelHosting"
+    ],
+    "altText": "A bold text slide comparing slow shared hosting with fast NVMe web hosting for small online shops.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "bank-ai-20261221-4",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Your competitors are taking your local customers every single day.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Yes, we need a website now"
+          },
+          {
+            "letter": "B",
+            "text": "We already have one"
+          },
+          {
+            "letter": "C",
+            "text": "Still figuring it out"
+          }
+        ],
+        "promptText": "Vote in our poll and share your thoughts"
+      }
+    ],
+    "caption": "Does your business still not have a website in 2026?\n\n• Customers search Google before visiting any physical shop in Lahore or beyond\n• A professional web presence builds immediate trust with new buyers\n• Custom business websites help you capture leads around the clock\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#BusinessWebsite",
+      "#LahoreBusiness",
+      "#PakistanStartups",
+      "#ShopOnline",
+      "#WebDesign",
+      "#CustomSoftware",
+      "#AppDevelopment",
+      "#SmallBusinessTips",
+      "#DigitalPresence",
+      "#TechSolutions"
+    ],
+    "altText": "An Instagram poll slide asking business owners if they have a website, labeled Web Development.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-21"
+  },
+  {
+    "id": "bank-ai-20261221-5",
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Running SEO crawlers on Wi-Fi",
+        "body": "Crawling massive site structures on a local connection leads to dropped packets and stalled audit reports.",
+        "badge": "SEO Workflow",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Local network dropouts",
+          "Interrupted crawling tasks",
+          "Slow site indexing checks"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Run site audits on a remote server",
+        "body": "Moving your automated SEO audit tools to a dedicated Windows RDP keeps your crawler running without local computer shutdowns.",
+        "badge": "SEO Workflow",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "24/7 continuous operation",
+          "Full local admin control",
+          "High-speed data connection"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Keep audit bots running overnight",
+        "body": "Let your heavy site scraping and index checking tasks finish in the background while your laptop stays safely closed.",
+        "badge": "SEO Workflow",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "No local RAM limits",
+          "Independent remote environment",
+          "Uninterrupted log exports"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Upgrade your SEO setup today",
+        "body": "Deploy a Starter Windows RDP with 4 Cores CPU and 8 GB RAM starting at $11.99/mo for reliable crawler performance.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Clean dedicated IP",
+          "USA, UK, or Singapore locations",
+          "24/7 technical assistance"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Stop letting local Wi-Fi drops ruin your long SEO site audits.\n\n• Run heavy SEO tools on a dedicated remote desktop\n• Keep audit bots processing data 24/7 without laptop limits\n• Access your environment securely from anywhere\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#RemoteDesktop",
+      "#SEOTools",
+      "#SEOAudit",
+      "#WebOptimization",
+      "#CloudHosting",
+      "#NVMeVPS",
+      "#TechTips",
+      "#ServerHosting"
+    ],
+    "altText": "A carousel post detailing how to run heavy SEO audit crawlers on a dedicated Windows RDP instead of a local laptop.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-21"
   }
 ]
