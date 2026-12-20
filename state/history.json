@@ -482,5 +482,16 @@
     "headline": "Running heavy SEO crawlers on shared hosting",
     "pillar": "educational",
     "captionHash": "2934094090"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 101,
+    "template": "T14-datacenter-spotlight",
+    "palette": "navy-sky",
+    "decoration": "wave-curves",
+    "layoutVariant": 2,
+    "headline": "How to pick the right server location",
+    "pillar": "trust",
+    "captionHash": "2366604794"
   }
 ]
