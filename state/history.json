@@ -493,5 +493,16 @@
     "headline": "How to pick the right server location",
     "pillar": "trust",
     "captionHash": "2366604794"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 4,
+    "template": "T05-offer-poster",
+    "palette": "forest-lime",
+    "decoration": "mesh-gradient",
+    "layoutVariant": 1,
+    "headline": "Free tiers are not enough for real APIs",
+    "pillar": "offers",
+    "captionHash": "573267225"
   }
 ]
