@@ -504,5 +504,16 @@
     "headline": "Free tiers are not enough for real APIs",
     "pillar": "offers",
     "captionHash": "573267225"
+  },
+  {
+    "date": "2026-12-21",
+    "slot": 2,
+    "template": "T19-photo-diagonal-hero",
+    "palette": "ocean-blue",
+    "decoration": "glow-orb",
+    "layoutVariant": 0,
+    "headline": "Building an app without user testing first",
+    "pillar": "engagement",
+    "captionHash": "1696448787"
   }
 ]
