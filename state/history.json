@@ -515,5 +515,16 @@
     "headline": "Building an app without user testing first",
     "pillar": "engagement",
     "captionHash": "1696448787"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": 4,
+    "template": "T08-browser-mockup",
+    "palette": "coral-pop",
+    "decoration": "diagonal-stripes",
+    "layoutVariant": 1,
+    "headline": "A laptop cannot handle permanent cloud deployments.",
+    "pillar": "offers",
+    "captionHash": "1570505892"
   }
 ]

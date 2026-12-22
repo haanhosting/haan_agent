@@ -600,7 +600,7 @@
     "date": "2026-12-22",
     "slot": 4,
     "scheduledAt": "2026-12-22T19:30:00+05:00",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "offers",
     "format": "single",
@@ -640,10 +640,11 @@
     "imageUrls": [
       "https://haan-agent.pages.dev/media/2026-12-22/slot4.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "18073729874619373",
     "attempts": 0,
     "error": null,
-    "focus": "hosting"
+    "focus": "hosting",
+    "postedAt": "2026-12-22T15:14:42.759Z"
   },
   {
     "id": "2026-12-22-slot5",
