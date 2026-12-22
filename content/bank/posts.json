@@ -5838,5 +5838,141 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-22"
+  },
+  {
+    "id": "bank-ai-20261223-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "Competitors get your customers first",
+        "body": "While you rely on DMs and phone calls, buyers choose the shop with an instant online catalog.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "A professional website builds instant trust"
+      }
+    ],
+    "caption": "Does your local shop lose buyers to stores with websites?\n\n• Look professional to first-time visitors\n• Showcase your complete product catalog 24/7\n• Let customers order without waiting for a reply\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your website project.\n\n#HaanHosting #WebDevelopment #LocalBusinessPakistan #EcommercePakistan #ShopifyAlternative #BusinessWebsite #LahoreBusiness #DigitalStore #PakistanStartups #SmallBusinessPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#LocalBusinessPakistan",
+      "#EcommercePakistan",
+      "#ShopifyAlternative",
+      "#BusinessWebsite",
+      "#LahoreBusiness",
+      "#DigitalStore",
+      "#PakistanStartups",
+      "#SmallBusinessPakistan"
+    ],
+    "altText": "A split card graphic for Haan Hosting contrasting informal social media selling with a professional business website.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "bank-ai-20261223-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Running SEO crawlers on a local laptop slows you down",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "beforeText": "Running heavy 24/7 site audits on local hardware that crashes when memory spikes",
+        "afterText": "Running continuous audits on a Starter Windows RDP with dedicated clean IP and 8 GB RAM"
+      }
+    ],
+    "caption": "Never let heavy SEO crawls freeze your workstation again.\n\n• Keep automated audit tools running 24/7 on a remote Windows desktop\n• Isolate resource-heavy tasks away from your primary local machine\n• Access from anywhere with full admin control and reliable USA, UK, or Singapore locations\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #RemoteDesktop #NVMeVPS #WebHosting #CloudComputing #ServerManagement #TechInfrastructure #DigitalWorkflows #WebOptimization",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#RemoteDesktop",
+      "#NVMeVPS",
+      "#WebHosting",
+      "#CloudComputing",
+      "#ServerManagement",
+      "#TechInfrastructure",
+      "#DigitalWorkflows",
+      "#WebOptimization"
+    ],
+    "altText": "A comparison showing the difference between running heavy SEO crawler tools on a local laptop versus running them on a dedicated Windows RDP server.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "bank-ai-20261223-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "slides": [
+      {
+        "headline": "Running your business on messy Excel sheets",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Audit your daily operational bottlenecks",
+          "Map out your core inventory and billing workflow",
+          "Replace manual sheets with custom software",
+          "Train your team on the new platform"
+        ]
+      }
+    ],
+    "caption": "Managing orders and inventory across endless spreadsheets slows down your entire team.\n\n• Centralize all business data in one secure dashboard\n• Automate daily invoicing and stock tracking\n• Eliminate manual data entry errors completely\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your custom software requirements.\n\n#HaanHosting #CustomSoftware #SoftwareDevelopment #BusinessAutomation #InventoryManagement #WebApps #AppDevelopment #BusinessGrowth #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#SoftwareDevelopment",
+      "#BusinessAutomation",
+      "#InventoryManagement",
+      "#WebApps",
+      "#AppDevelopment",
+      "#BusinessGrowth",
+      "#TechSolutions"
+    ],
+    "altText": "A timeline graphic outlining the steps to transition a business from manual Excel sheets to a custom software solution.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-23"
+  },
+  {
+    "id": "bank-ai-20261223-4",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "slides": [
+      {
+        "headline": "Shared hosting limits vs dedicated NVMe VPS power",
+        "badge": "Developer VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "4 dedicated CPU cores",
+          "8 GB dedicated RAM",
+          "50 GB fast NVMe storage",
+          "10 Gbps network port"
+        ]
+      }
+    ],
+    "caption": "Tired of client sites slowing down on cheap shared servers?\n\n• Run multiple client sites on your own VPS\n• Scale up resources as your agency grows\n• Get direct help via WhatsApp when needed\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDeveloper #NVMeVPS #ServerHosting #DevLife #WebHosting #TechSupport",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerHosting",
+      "#DevLife",
+      "#WebHosting",
+      "#TechSupport",
+      "#DeveloperTools"
+    ],
+    "altText": "A bento grid layout comparing shared hosting limits with dedicated NVMe VPS specifications for freelance web developers.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-23"
   }
 ]
