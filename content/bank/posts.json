@@ -5746,5 +5746,97 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-21"
+  },
+  {
+    "id": "bank-ai-20261222-1",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "Turn your outdated website into a modern asset",
+        "body": "A slow or dated website turns customers away before they read a word. We rebuild your web presence to look sharp, load fast, and work reliably on every device.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Your website should work as hard as you do.\n\n• Custom web development built around your business goals\n• Clean code and responsive design for phone and desktop screens\n• Direct support from our in-house team in Lahore\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #WebDesign #CustomSoftware #BusinessWebsite #AppDevelopment #SoftwareHouse #LahoreTech #WebDeveloper #ClientFirst",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#WebDesign",
+      "#CustomSoftware",
+      "#BusinessWebsite",
+      "#AppDevelopment",
+      "#SoftwareHouse",
+      "#LahoreTech",
+      "#WebDeveloper",
+      "#ClientFirst"
+    ],
+    "altText": "Minimal editorial style slide about modernizing outdated business websites through professional web development.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-22"
+  },
+  {
+    "id": "bank-ai-20261222-2",
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "slides": [
+      {
+        "headline": "How many customers walk away when your shop has no website?",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "author": "Haan Hosting",
+        "role": "Development Team"
+      }
+    ],
+    "caption": "Jab customer apko Google pe search kare aur kuch na mile, wo competitor ke paas chal jata hai.\n\n• Get a clean, professional business website that builds trust\n• Showcase your products and services online 24/7\n• Convert casual browsers into paying customers\n\nDM us your idea or message us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #PakistaniBusinesses #SmallBusinessPakistan #EcommercePakistan #MobileAppDevelopment #CustomSoftware #WebDesignPakistan #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#PakistaniBusinesses",
+      "#SmallBusinessPakistan",
+      "#EcommercePakistan",
+      "#MobileAppDevelopment",
+      "#CustomSoftware",
+      "#WebDesignPakistan",
+      "#LahoreTech"
+    ],
+    "altText": "A quote card asking shop owners how many customers they lose without a website, with a badge for Web Development.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-22"
+  },
+  {
+    "id": "bank-ai-20261222-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "How to replace messy Excel sheets with custom software",
+        "body": "Keep your inventory, billing, and team tasks in one secure dashboard built exactly around how your business works.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "How to run your growing business without relying on WhatsApp chats and scattered Excel files.\n\n• Centralize orders, inventory, and customer details into one web dashboard\n• Custom business logic tailored to your exact daily workflow\n• Clean code and scalable databases built by our Lahore-based engineering team\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #SoftwareDevelopment #WebDevelopment #BusinessGrowth #LahoreTech #TechSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#BusinessAutomation",
+      "#SoftwareDevelopment",
+      "#WebDevelopment",
+      "#BusinessGrowth",
+      "#LahoreTech",
+      "#TechSolutions",
+      "#SoftwareCompany"
+    ],
+    "altText": "Minimal editorial design slide outlining how custom software replaces Excel sheets for growing businesses.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-22"
   }
 ]

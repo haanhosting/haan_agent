@@ -1,5 +1,329 @@
 [
   {
+    "id": "2026-12-23-slot1",
+    "date": "2026-12-23",
+    "slot": 1,
+    "scheduledAt": "2026-12-23T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 907533973,
+      "decoration": "none",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Your client sites need NVMe, not shared hosting",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "items": [
+          "NVMe SSD storage",
+          "10 Gbps network port",
+          "99.9% uptime SLA",
+          "Full admin Windows RDP"
+        ]
+      }
+    ],
+    "caption": "Clients notice lag. Stop losing them to slow servers.\n\n• NVMe VPS cuts page load to seconds\n• 10 Gbps port keeps APIs responsive\n• 24/7 WhatsApp support from Lahore\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #VPS #WebDev #Freelancer #NVMe #HostingTips #WindowsRDP #cPanel #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#webdevelopment",
+      "#webdesign",
+      "#websecurity",
+      "#wordpresstips",
+      "#webspeed",
+      "#seoexpert",
+      "#webdeveloper",
+      "#webhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "A split-screen image showing a developer’s laptop with a slow-loading website next to a fast NVMe VPS control panel, illustrating the performance boost for client sites.",
+    "images": [
+      "media/2026-12-23/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-23/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-23-slot2",
+    "date": "2026-12-23",
+    "slot": 2,
+    "scheduledAt": "2026-12-23T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 857201116,
+      "decoration": "isometric-cube",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Huge time loss"
+          },
+          {
+            "letter": "B",
+            "text": "Fix it later"
+          }
+        ],
+        "promptText": "Comment your answer below"
+      }
+    ],
+    "caption": "Skipping user feedback before writing code is a costly path for startups.\n\n• Validate wireframes with real users early\n• Build Android and iOS apps that solve exact problems\n• Test core features before full development\n\nMessage us on WhatsApp at +92 317 7109812 or DM us your idea to discuss your app project.\n\n#HaanHosting #AppDevelopment #MobileApps #AndroidApp #iOSApp #StartupFounders #AppIdeas #SoftwareDevelopment #TechStartups #CodeQuality #ProductDesign #UserTesting",
+    "hashtags": [
+      "#HaanHosting",
+      "#startuppakistan",
+      "#androiddevelopment",
+      "#customsoftware",
+      "#softwaredevelopment",
+      "#appdevelopment",
+      "#softwarecompany",
+      "#cloudhosting",
+      "#pakistantech"
+    ],
+    "altText": "An Instagram poll graphic asking whether building an app without user testing is a major risk for startup founders.",
+    "images": [
+      "media/2026-12-23/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-23/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-23-slot3",
+    "date": "2026-12-23",
+    "slot": 3,
+    "scheduledAt": "2026-12-23T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 873978735,
+      "decoration": "dots-grid",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Selling in chat vs owning a web store",
+        "badge": "Online Shop",
+        "cta": "haanhosting.store",
+        "beforeText": "Sending screenshots and manual price lists in endless WhatsApp DMs to every new buyer.",
+        "afterText": "Setting up an online store with cPanel web hosting so customers buy 24/7."
+      }
+    ],
+    "caption": "Turn your Instagram DMs into a real automated shop online.\n\n• Get cPanel web hosting from $3.99/mo with 1-click WordPress setup\n• Add free SSL and 10 GB SSD storage to build trust with buyers\n• Reach customers around the clock without manual replies\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #ShopifyAlternative #PakistanBusiness #SmallBusinessPakistan #WordPressHosting #EcommercePakistan #OnlineStore #cPanelHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#freelancepakistan",
+      "#digitalmarketing",
+      "#digitalpakistan",
+      "#growyourbusiness",
+      "#smallbusinesspakistan",
+      "#businessonline",
+      "#webdeveloper",
+      "#webhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "A comparison showing the difference between managing sales through manual WhatsApp DMs versus running a professional online store on cPanel web hosting.",
+    "images": [
+      "media/2026-12-23/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-23/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-23-slot4",
+    "date": "2026-12-23",
+    "slot": 4,
+    "scheduledAt": "2026-12-23T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T24-global-locations",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 823645878,
+      "decoration": "circuit-lines",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Your users are not all in the same time zone.",
+        "body": "Deploy your server right next to your target audience. Choose from Tier-3 datacenters in three major global hubs.",
+        "badge": "Global Servers",
+        "cta": "haanhosting.store",
+        "items": [
+          "USA · New York",
+          "UK · London",
+          "Singapore"
+        ]
+      }
+    ],
+    "caption": "Where are your users actually sitting today?\n\n• Deploy NVMe Cloud VPS or Windows RDP in New York, London, or Singapore\n• Reliable 99.9% uptime SLA with DDoS protection included on all servers\n• Full admin access and 10 Gbps port speed ready for your workloads\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WindowsRDP #WebHosting #NewYork #London #Singapore #ServerHosting #NVMeVPS #DevOps #TechInfrastructure #ServerLocations",
+    "hashtags": [
+      "#HaanHosting",
+      "#rdpserver",
+      "#webhostingpakistan",
+      "#forexvps",
+      "#serverdeal",
+      "#vpsdeal",
+      "#windowsrdp",
+      "#pakistantech",
+      "#cloudhosting"
+    ],
+    "altText": "A clean infrastructure layout graphic highlighting server deployments in New York, London, and Singapore for Haan Hosting cloud services.",
+    "images": [
+      "media/2026-12-23/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-23/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-23-slot5",
+    "date": "2026-12-23",
+    "slot": 5,
+    "scheduledAt": "2026-12-23T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 840423497,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Hosting your first online shop?",
+        "body": "Avoid the common beginner mistakes that slow down your store and frustrate buyers in Pakistan.",
+        "badge": "Shop Setup Guide",
+        "category": "E-Commerce",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Pick the right storage type",
+          "Secure customer data instantly",
+          "Keep your uptime stable"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why NVMe matters for your store",
+        "body": "Standard hard drives lag when multiple customers browse your product catalog at once. NVMe reads data lightning-fast.",
+        "badge": "Tip #01",
+        "category": "Performance",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Faster product image loads",
+          "Instant checkout response",
+          "Better handling of peak traffic"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Never skip the Free SSL certificate",
+        "body": "Shoppers look for the secure padlock in the browser bar before typing their card details or trusting your checkout.",
+        "badge": "Tip #02",
+        "category": "Security",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Encrypts user data safely",
+          "Builds immediate trust",
+          "Required for modern browsers"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to launch your online store?",
+        "body": "Start small with reliable cPanel web hosting featuring 1-click WordPress installation and 24/7 technical support.",
+        "badge": "Get Started",
+        "category": "Action",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Starter plans from $3.99/mo",
+          "24/7 support via WhatsApp",
+          "99.9% uptime SLA"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Launching your first online shop in Pakistan? Setting up your digital storefront requires more than just installing WordPress. From choosing fast NVMe storage to securing customer checkouts with free SSL, every technical detail impacts your sales.\n\n- Prioritize NVMe storage for fast catalog loading\n- Secure every transaction with a free SSL certificate\n- Rely on 24/7 technical assistance for peace of mind\n\nSave this for later and visit haanhosting.store to launch your online shop today.",
+    "hashtags": [
+      "#HaanHosting",
+      "#sysadmin",
+      "#serverspeed",
+      "#hardwarefacts",
+      "#devopscommunity",
+      "#techfacts",
+      "#cloudcomputing",
+      "#onlinebusiness",
+      "#webhosting",
+      "#webdeveloper"
+    ],
+    "altText": "A carousel guide for small business owners in Pakistan launching their first online shop, covering NVMe storage, free SSL certificates, and web hosting essentials at haanhosting.store.",
+    "images": [
+      "media/2026-12-23/slot5-1.jpg",
+      "media/2026-12-23/slot5-2.jpg",
+      "media/2026-12-23/slot5-3.jpg",
+      "media/2026-12-23/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-23/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-23/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-23/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-23/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-21-ai1",
     "date": "2026-12-21",
     "slot": 101,
