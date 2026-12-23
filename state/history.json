@@ -559,5 +559,16 @@
     "headline": "Selling only through chat DMs",
     "pillar": "educational",
     "captionHash": "4242376372"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": 4,
+    "template": "T24-global-locations",
+    "palette": "electric-indigo",
+    "decoration": "circuit-lines",
+    "layoutVariant": 0,
+    "headline": "Your users are not all in the same time zone.",
+    "pillar": "offers",
+    "captionHash": "3969901957"
   }
 ]
