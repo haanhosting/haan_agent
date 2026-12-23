@@ -526,5 +526,16 @@
     "headline": "A laptop cannot handle permanent cloud deployments.",
     "pillar": "offers",
     "captionHash": "1570505892"
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 3,
+    "template": "T02-split-card",
+    "palette": "midnight-gold",
+    "decoration": "glow-orb",
+    "layoutVariant": 0,
+    "headline": "Most shops take orders in chat. You can own a store.",
+    "pillar": "growth",
+    "captionHash": "3543659368"
   }
 ]
