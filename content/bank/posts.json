@@ -5974,5 +5974,131 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-23"
+  },
+  {
+    "id": "bank-ai-20261224-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "How to get local buyers to trust your shop online",
+        "body": "When a customer searches for your product and finds only competitor stores with professional websites, you lose the sale before the chat even starts.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Build trust with a real site"
+      }
+    ],
+    "caption": "Turn casual Instagram browsers into confident paying customers with a professional business website.\n\n• Look established from the first click\n• Make it easy for buyers to order anytime\n• Stop losing orders to local competitors\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #PakistanBusiness #ShopifyPakistan #SmallBusinessPakistan #LocalBusinessPK #CustomWebsite #EcommercePakistan #StartupPakistan",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#PakistanBusiness",
+      "#ShopifyPakistan",
+      "#SmallBusinessPakistan",
+      "#LocalBusinessPK",
+      "#CustomWebsite",
+      "#EcommercePakistan",
+      "#StartupPakistan"
+    ],
+    "altText": "A clean visual showing a professional business website on a laptop screen, highlighting how online presence builds trust for local shops.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-24"
+  },
+  {
+    "id": "bank-ai-20261224-2",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "Running heavy SEO audits on your local laptop?",
+        "body": "Keep your SEO crawler running 24/7 on a remote Windows RDP without tying up your personal machine or dealing with dropped home Wi-Fi connections.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "highlight": "Run SEO crawlers remotely"
+      }
+    ],
+    "caption": "Tired of your SEO scraper crashing when your laptop goes to sleep?\n\n• Keep automated audit tools running round the clock\n• Use dedicated resources without slowing down your local workflow\n• Access your remote workspace securely from anywhere\n\nLink in bio to order your Starter Windows RDP at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #WebOptimization #RemoteDesktop #ServerManagement #NVMeVPS #TechTips #DigitalMarketing #CloudHosting #WebsiteAudit",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#WebOptimization",
+      "#RemoteDesktop",
+      "#ServerManagement",
+      "#NVMeVPS",
+      "#TechTips",
+      "#DigitalMarketing",
+      "#CloudHosting",
+      "#WebsiteAudit"
+    ],
+    "altText": "A dark cyberpunk-styled slide showing tips for running automated SEO audit tools on a remote Windows RDP server instead of a local laptop.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-24"
+  },
+  {
+    "id": "bank-ai-20261224-3",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "How to host client sites on a single VPS",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "myth": "You need a separate cheap shared plan for every single client website you build.",
+        "fact": "One Starter Cloud VPS with 4 Cores and 8 GB RAM handles multiple client sites smoothly under your own control."
+      }
+    ],
+    "caption": "How to manage multiple client sites without buying separate plans for each.\n\n• Run multiple client sites on one $11.99/mo VPS\n• Get 4 Cores CPU and 8 GB RAM for steady performance\n• Keep full control over your server environment\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #FreelanceDev #ServerManagement #NVMeVPS #WebHosting #DevLife",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#FreelanceDev",
+      "#ServerManagement",
+      "#NVMeVPS",
+      "#WebHosting",
+      "#DevLife",
+      "#DeveloperTips"
+    ],
+    "altText": "An educational Instagram post contrasting the myth of buying separate shared hosting plans with the fact of running multiple client sites on a single Starter Cloud VPS.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-24"
+  },
+  {
+    "id": "bank-ai-20261224-4",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "Tired of quoting prices in DM replies?",
+        "body": "A proper e-commerce website lets buyers order instantly with clear pricing and automated checkout, saving your time for growing the business.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Still sending product photos and prices manually through Instagram direct messages?\n\n• Showcase your entire catalogue with clean categories and search\n• Let customers place orders securely without waiting for a reply\n• Build real brand trust with a dedicated online storefront\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your store website.\n\n#HaanHosting #WebDevelopment #EcommerceStore #OnlineBusiness #ShopifyAlternative #CustomWebsite #WebDesignPakistan #StartupPakistan #BusinessGrowth #SmallBusinessTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommerceStore",
+      "#OnlineBusiness",
+      "#ShopifyAlternative",
+      "#CustomWebsite",
+      "#WebDesignPakistan",
+      "#StartupPakistan",
+      "#BusinessGrowth",
+      "#SmallBusinessTips"
+    ],
+    "altText": "Bold text on screen asking if you are tired of quoting prices in DMs, promoting professional web development for online stores by Haan Hosting.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-24"
   }
 ]
