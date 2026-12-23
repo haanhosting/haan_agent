@@ -548,5 +548,16 @@
     "headline": "Stop losing sales in the DMs. Get a real online store.",
     "pillar": "quotes",
     "captionHash": "2001091582"
+  },
+  {
+    "date": "2026-12-22",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "ocean-blue",
+    "decoration": "dots-grid",
+    "layoutVariant": 1,
+    "headline": "Selling only through chat DMs",
+    "pillar": "educational",
+    "captionHash": "4242376372"
   }
 ]
