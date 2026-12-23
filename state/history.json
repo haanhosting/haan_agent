@@ -537,5 +537,16 @@
     "headline": "Most shops take orders in chat. You can own a store.",
     "pillar": "growth",
     "captionHash": "3543659368"
+  },
+  {
+    "date": "2026-12-12",
+    "slot": 4,
+    "template": "T06-quote-card",
+    "palette": "berry-cream",
+    "decoration": "none",
+    "layoutVariant": 0,
+    "headline": "Stop losing sales in the DMs. Get a real online store.",
+    "pillar": "quotes",
+    "captionHash": "2001091582"
   }
 ]
