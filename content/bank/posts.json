@@ -6100,5 +6100,199 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-24"
+  },
+  {
+    "id": "bank-ai-20261225-1",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Which platform powers your 24/7 SEO crawler?",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Shared Linux VPS"
+          },
+          {
+            "letter": "B",
+            "text": "Dedicated Windows RDP"
+          },
+          {
+            "letter": "C",
+            "text": "NVMe Cloud VPS"
+          }
+        ],
+        "promptText": "Comment your answer below"
+      }
+    ],
+    "caption": "Tired of throttled crawls on shared servers? Switch to a dedicated Windows RDP.\n\n• Run audits 24/7 with full admin access\n• Clean IP avoids blocks from target sites\n• 99.9% uptime keeps data collection consistent\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #CrawlEfficiency #RemoteDesktop #HostingSolutions #NVMeVPS #TechTips #DigitalMarketing #WebCrawling #SEO #Automation",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#CrawlEfficiency",
+      "#RemoteDesktop",
+      "#HostingSolutions",
+      "#NVMeVPS",
+      "#TechTips",
+      "#DigitalMarketing",
+      "#WebCrawling",
+      "#SEO",
+      "#Automation"
+    ],
+    "altText": "A split-screen image showing a cluttered shared Linux server console versus a clean Windows RDP desktop for running SEO crawlers.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-25"
+  },
+  {
+    "id": "bank-ai-20261225-2",
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Your Excel sheets are stealing sales",
+        "body": "Every manual entry adds delay and error, pushing customers to competitors.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Manual data entry",
+          "Hidden errors",
+          "Lost revenue"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "A professional website turns browsers into buyers",
+        "body": "A responsive site showcases your brand and captures leads 24/7.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Online presence",
+          "Lead capture",
+          "Brand trust"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Mobile apps keep your customers in your pocket",
+        "body": "Push notifications and offline access let you serve clients wherever they are.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Instant updates",
+          "Offline mode",
+          "Higher engagement"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Custom software automates the chaos you manage today",
+        "body": "Integrate inventory, billing, CRM and HR into one system built for your workflow.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "All‑in‑one dashboard",
+          "Real‑time data",
+          "Scalable automation"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Your business is still living in Excel – that’s a profit leak.\n\n• Stop guessing, get real‑time insights\n• Let customers book, pay and get updates themselves\n• Free up your team for growth, not data entry\n\nMessage us on WhatsApp +92 317 7109812 or DM us your idea.\n",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#BusinessAutomation",
+      "#NoMoreExcel",
+      "#DigitalTransformation",
+      "#SmallBiz",
+      "#TechPakistan",
+      "#SoftwareSolutions",
+      "#WhatsAppBusiness",
+      "#GrowthHack",
+      "#Entrepreneur",
+      "#PakistanTech"
+    ],
+    "altText": "Illustration showing a business moving from Excel sheets and WhatsApp to a custom software solution with web, mobile app and dashboard.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-25"
+  },
+  {
+    "id": "bank-ai-20261225-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "From DM orders to a full online store",
+        "body": "A custom e‑commerce site lets shoppers pay instantly, tracks inventory, and frees you from endless messages.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Turn DMs into sales"
+      }
+    ],
+    "caption": "Selling via Instagram DMs? Imagine customers checking out with a click.\n\n• Secure online payments keep cash flow steady.\n• Automated inventory saves time and errors.\n• Mobile‑friendly design reaches shoppers everywhere.\n\nMessage us on WhatsApp (+92 317 7109812) to discuss your project\n\n#HaanHosting #WebDevelopment #Ecommerce #OnlineStore #CustomSoftware #DigitalTransformation #SmallBusiness #Entrepreneur #PakistanTech #LahoreDev",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#Ecommerce",
+      "#OnlineStore",
+      "#CustomSoftware",
+      "#DigitalTransformation",
+      "#SmallBusiness",
+      "#Entrepreneur",
+      "#PakistanTech",
+      "#LahoreDev"
+    ],
+    "altText": "Split‑card image showing a frustrated shop owner handling Instagram DMs on one side and a sleek e‑commerce website on the other, highlighting the shift from manual messages to automated online sales.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-25"
+  },
+  {
+    "id": "bank-ai-20261225-4",
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "slides": [
+      {
+        "headline": "A slow online store loses customers before they even see your products.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "author": "Haan Hosting",
+        "role": "Hosting Team"
+      }
+    ],
+    "caption": "Your online shop needs speed to keep buyers on the page.\n\n• Start with reliable cPanel web hosting and free SSL\n• Keep your store online with our 99.9% uptime SLA\n• Get 24/7 technical support whenever you need help\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #OnlineStore #WordPressHosting #EcommercePakistan #WebsiteHosting #CloudHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#SmallBusinessPakistan",
+      "#OnlineStore",
+      "#WordPressHosting",
+      "#EcommercePakistan",
+      "#WebsiteHosting",
+      "#CloudHosting"
+    ],
+    "altText": "A quote card from Haan Hosting stating that a slow online store loses customers before they see products.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-25"
   }
 ]
