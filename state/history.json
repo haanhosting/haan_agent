@@ -570,5 +570,16 @@
     "headline": "Your users are not all in the same time zone.",
     "pillar": "offers",
     "captionHash": "3969901957"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 4,
+    "template": "T18-vip-promo-poster",
+    "palette": "slate-cyan",
+    "decoration": "isometric-cube",
+    "layoutVariant": 2,
+    "headline": "Your laptop cannot host a live portfolio",
+    "pillar": "offers",
+    "captionHash": "4261550829"
   }
 ]
