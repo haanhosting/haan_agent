@@ -1,5 +1,313 @@
 [
   {
+    "id": "2026-12-27-slot1",
+    "date": "2026-12-27",
+    "slot": 1,
+    "scheduledAt": "2026-12-27T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "midnight-gold",
+      "seed": 174260721,
+      "decoration": "corner-brackets",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Cheap hosting ruins your freelance reputation",
+        "body": "When client sites crash under sudden traffic, the blame lands on you. Hosting them on a proper NVMe VPS keeps your code fast and your clients happy.",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "highlight": "Keep client sites fast"
+      }
+    ],
+    "caption": "Your client sites deserve better than budget shared hosting.\n\n• Host multiple client projects on your own 4-core VPS\n• Enjoy fast NVMe storage and dependable 99.9% uptime SLA\n• Get 24/7 technical support via WhatsApp when you need help\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #WebDeveloper #NVMeVPS #ServerManagement #TechTips #FreelanceDeveloper",
+    "hashtags": [
+      "#HaanHosting",
+      "#sslcertificate",
+      "#seoexpert",
+      "#webdevelopment",
+      "#learntocode",
+      "#wordpresstips",
+      "#servermanagement",
+      "#webdeveloper",
+      "#cloudhosting",
+      "#onlinebusiness"
+    ],
+    "altText": "A minimalist tech workspace showing code on a modern monitor with a clean server configuration panel open.",
+    "images": [
+      "media/2026-12-27/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-27-slot2",
+    "date": "2026-12-27",
+    "slot": 2,
+    "scheduledAt": "2026-12-27T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 123927864,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "body": "Pouring months of work into screens nobody wants to touch is an expensive mistake. Validate your idea with a focused MVP before writing complex production code.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Test first, build smart"
+      }
+    ],
+    "caption": "Skipping early user testing is how great app ideas run out of budget before launch.\n\n• Validate your core features with a clean Android and iOS MVP\n• Keep your user flows simple and focused on solving one real problem\n• Partner with an experienced team that designs for actual user behavior\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your project.\n\n#HaanHosting #AppDevelopment #StartupFounder #AndroidApp #iOSApp #CustomSoftware #MobileAppDevelopment #StartupLife #SoftwareHouse #TechStartup #AppDesign #BuildYourApp",
+    "hashtags": [
+      "#HaanHosting",
+      "#digitaltransformation",
+      "#webdesign",
+      "#softwarehouse",
+      "#softwaredevelopment",
+      "#androiddevelopment",
+      "#customsoftware",
+      "#pakistantech",
+      "#webhosting"
+    ],
+    "altText": "A dark cyber-themed slide highlighting the common mistake of building a mobile app without user testing first, with text directing startups to contact Haan Hosting on WhatsApp.",
+    "images": [
+      "media/2026-12-27/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2026-12-27-slot3",
+    "date": "2026-12-27",
+    "slot": 3,
+    "scheduledAt": "2026-12-27T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "design": {
+      "palette": "deep-violet",
+      "seed": 140705483,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Shared hosting slows down shops. NVMe VPS keeps buyers.",
+        "body": "When your online shop takes seconds to load, buyers leave for competitors. Moving to an NVMe VPS gives your store the reliable speed it needs.",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "Store Performance Upgrade"
+      }
+    ],
+    "caption": "Is your online shop losing buyers because pages take too long to load?\n\n• Shared servers slow down under traffic spikes\n• NVMe storage loads product images instantly\n• 99.9% uptime SLA keeps your store open 24/7\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #ShopifyAlternative #EcommercePakistan #NVMeVPS #BusinessHosting #WebPerformance #SmallBusinessPK",
+    "hashtags": [
+      "#HaanHosting",
+      "#startuptips",
+      "#ecommercepakistan",
+      "#digitalmarketing",
+      "#localseo",
+      "#growyourbusiness",
+      "#freelancepakistan",
+      "#cloudhosting",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "A browser mockup displaying an e-commerce performance comparison between slow shared hosting and fast NVMe VPS for small business owners in Pakistan.",
+    "images": [
+      "media/2026-12-27/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-27-slot4",
+    "date": "2026-12-27",
+    "slot": 4,
+    "scheduledAt": "2026-12-27T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T24-global-locations",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 224593578,
+      "decoration": "dots-grid",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Your users are not all in the same time zone.",
+        "body": "Deploy your server close to your target audience to keep connection times low and user experience smooth.",
+        "badge": "Server Locations",
+        "cta": "haanhosting.store",
+        "items": [
+          "USA · New York",
+          "UK · London",
+          "Singapore"
+        ]
+      }
+    ],
+    "caption": "Where are your users actually sitting today?\n\n• Choose New York, London, or Singapore data centers\n• Starter Cloud VPS includes 4 Cores CPU, 8 GB RAM, and 50 GB NVMe\n• Backed by our 99.9% uptime SLA and 24/7 technical support\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #ServerLocations #NVMeVPS #WindowsRDP #WebHosting #TechInfrastructure #DeveloperTools",
+    "hashtags": [
+      "#HaanHosting",
+      "#webhostingpakistan",
+      "#vpsdeal",
+      "#forexvps",
+      "#rdpserver",
+      "#cheaphosting",
+      "#nvmehosting",
+      "#pakistantech",
+      "#webhosting"
+    ],
+    "altText": "A clean graphic showing server locations in New York, London, and Singapore for Haan Hosting cloud servers.",
+    "images": [
+      "media/2026-12-27/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2026-12-27-slot5",
+    "date": "2026-12-27",
+    "slot": 5,
+    "scheduledAt": "2026-12-27T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "mint-fresh",
+      "seed": 241371197,
+      "decoration": "circuit-lines",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Using shared hosting for 24/7 SEO crawlers",
+        "body": "Shared plans throttle bandwidth and limit CPU, causing missed pages and bans.",
+        "badge": "Shared Hosting",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Limited resources",
+          "IP blocks",
+          "Unreliable uptime"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why shared hosting can’t handle continuous crawls",
+        "body": "Your crawler spikes CPU and uses bandwidth, which shared servers treat as abuse.",
+        "badge": "VPS Limits",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "CPU throttling",
+          "Bandwidth caps",
+          "No DDoS protection"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Switch to an NVMe Cloud VPS for stable crawls",
+        "body": "Starter Cloud VPS offers 4 cores, 8 GB RAM, 50 GB NVMe and 10 Gbps port, 99.9% SLA.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Dedicated resources",
+          "Fast storage",
+          "DDoS protection"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Get a Windows RDP for full admin control",
+        "body": "Starter Windows RDP gives you admin access, clean IP and 50 GB NVMe, perfect for SEO tools.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full admin",
+          "Dedicated IP",
+          "USA/UK/SG locations"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Most SEO pros waste time on shared hosts that choke their crawlers.\n\n• Shared plans limit CPU and bandwidth\n• Your crawler gets IP‑blocked\n• NVMe VPS gives dedicated power\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#serverspeed",
+      "#hardwarefacts",
+      "#devopscommunity",
+      "#vpshosting",
+      "#cybersecurity",
+      "#dnsmanagement",
+      "#cloudhosting",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "Carousel showing why shared hosting fails SEO crawlers and recommending NVMe VPS or Windows RDP for reliable performance.",
+    "images": [
+      "media/2026-12-27/slot5-1.jpg",
+      "media/2026-12-27/slot5-2.jpg",
+      "media/2026-12-27/slot5-3.jpg",
+      "media/2026-12-27/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-27/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-27/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2026-12-27/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-25-ai1",
     "date": "2026-12-25",
     "slot": 101,

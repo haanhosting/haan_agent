@@ -6294,5 +6294,102 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-25"
+  },
+  {
+    "id": "bank-ai-20261226-1",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T08-browser-mockup",
+    "slides": [
+      {
+        "headline": "Still tracking orders in Excel and WhatsApp chats?",
+        "body": "Spreadsheets break when orders scale. Moving your inventory, billing, and team tasks into a custom web dashboard stops the daily chaos.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "urlDomain": "haanhosting.store",
+        "contentTitle": "Custom Software for Operations"
+      }
+    ],
+    "caption": "Is manual data entry slowing down your growing business?\n\n• Centralize inventory, billing, and client tracking in one web app\n• Replace scattered WhatsApp chats with a real team dashboard\n• Built entirely around how your specific business operates\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your custom software requirements.\n\n#HaanHosting #CustomSoftware #BusinessAutomation #WebDevelopment #SoftwareCompany #OperationsManagement #BusinessApp #AppDevelopment #LahoreTech #SoftwareSolutions",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#BusinessAutomation",
+      "#WebDevelopment",
+      "#SoftwareCompany",
+      "#OperationsManagement",
+      "#BusinessApp",
+      "#AppDevelopment",
+      "#LahoreTech",
+      "#SoftwareSolutions"
+    ],
+    "altText": "A browser mockup displaying a custom software development concept for replacing Excel sheets with web dashboards.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "bank-ai-20261226-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "Deploy client sites on dedicated resources",
+        "body": "Keep multiple client WordPress sites and web apps isolated and fast on your own Starter Cloud VPS with 4 Cores and 8 GB RAM.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Host your client projects on servers you control completely.\n\n• Dedicated resources mean no noisy neighbors slowing down your stack\n• Scale up your CPU and RAM as your client base grows\n• Keep your development workflows smooth and predictable\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDeveloper #FreelanceDeveloper #NVMeVPS #ServerHosting #WebDevLife #DeveloperTools #LinuxVPS #CloudInfrastructure #DevOps",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloper",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerHosting",
+      "#WebDevLife",
+      "#DeveloperTools",
+      "#LinuxVPS",
+      "#CloudInfrastructure",
+      "#DevOps"
+    ],
+    "altText": "Minimal editorial slide for Haan Hosting explaining how freelance web developers can host client sites on dedicated Cloud VPS resources.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "bank-ai-20261226-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Launch your next product without hiring full-time staff",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "beforeText": "Building an in-house engineering team for a single web app or mobile project delays your timeline and raises overhead costs.",
+        "afterText": "Outsource your build to our experienced development team in Lahore to ship clean code on schedule."
+      }
+    ],
+    "caption": "You will be able to ship your web app or mobile product without expanding your permanent payroll.\n\n• Dedicated developers handling front-end, back-end, and mobile builds\n• Clean, maintainable code structured for long-term scalability\n• Transparent communication through WhatsApp and direct developer contact\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project scope.\n\n#HaanHosting #WebDevelopment #MobileAppDevelopment #CustomSoftware #SoftwareOutsourcing #StartupTech #AppBuilders #TechPartners #CodeQuality #RemoteDevelopment",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#MobileAppDevelopment",
+      "#CustomSoftware",
+      "#SoftwareOutsourcing",
+      "#StartupTech",
+      "#AppBuilders",
+      "#TechPartners",
+      "#CodeQuality",
+      "#RemoteDevelopment"
+    ],
+    "altText": "A comparison slide showing how outsourcing web and mobile app development to HAAN HOSTING saves time and overhead compared to building an in-house team.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-26"
   }
 ]
