@@ -581,5 +581,16 @@
     "headline": "Your laptop cannot host a live portfolio",
     "pillar": "offers",
     "captionHash": "4261550829"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": 4,
+    "template": "T20-stat-dashboard",
+    "palette": "slate-cyan",
+    "decoration": "diagonal-stripes",
+    "layoutVariant": 2,
+    "headline": "A free tier will drop your database.",
+    "pillar": "offers",
+    "captionHash": "303512851"
   }
 ]
