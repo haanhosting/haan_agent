@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-25-ai1",
+    "date": "2026-12-25",
+    "slot": 101,
+    "scheduledAt": "2026-12-25T10:05:24Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T23-pricing-tier",
+    "design": {
+      "palette": "slate-cyan",
+      "seed": 3921092567,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Host client sites on your own VPS",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "planName": "Starter Cloud VPS",
+        "price": "$11.99/mo",
+        "items": [
+          "4 Cores CPU",
+          "8 GB RAM",
+          "50 GB NVMe",
+          "10 Gbps Port"
+        ]
+      }
+    ],
+    "caption": "Move your client projects off shared hosting today\n\n• 4 Cores CPU and 8 GB RAM for multiple sites\n• Fast NVMe storage prevents slow load times\n• DDoS protection keeps your servers secure\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDeveloper #FreelanceDeveloper #NVMeVPS #ServerHosting #WebHosting #DevOpsLife #ClientSites #TechInfrastructure",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloper",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerHosting",
+      "#WebHosting",
+      "#DevOpsLife",
+      "#ClientSites",
+      "#TechInfrastructure"
+    ],
+    "altText": "Instagram post template showing Starter Cloud VPS pricing details including 4 CPU cores, 8 GB RAM, and 50 GB NVMe storage for freelance developers.",
+    "images": [
+      "media/2026-12-25/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-25/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain",
+    "aiBgImage": null,
+    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-flash is no longer available. Please u"
+  },
+  {
     "id": "2026-12-26-slot1",
     "date": "2026-12-26",
     "slot": 1,
