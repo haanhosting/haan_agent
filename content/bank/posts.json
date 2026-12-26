@@ -6391,5 +6391,106 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "bank-ai-20261227-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "Shared hosting or a real store server",
+        "body": "Many new online shops start on overloaded shared servers and crash when visitors arrive. Give your business dedicated resources that handle traffic smoothly.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "highlight": "Built for real traffic"
+      }
+    ],
+    "caption": "Is your online shop ready for its first visitors?\n\n• Start with reliable NVMe storage and free SSL\n• Keep your checkout fast and dependable\n• 24/7 technical support via WhatsApp and tickets\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHostingPakistan #OnlineStore #SmallBusinessPk #ECommercePakistan #CloudHosting #WordPressHosting #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHostingPakistan",
+      "#OnlineStore",
+      "#SmallBusinessPk",
+      "#ECommercePakistan",
+      "#CloudHosting",
+      "#WordPressHosting",
+      "#BusinessGrowth",
+      "#WebHosting"
+    ],
+    "altText": "A clean visual comparing shared hosting limits with reliable NVMe web hosting for small business owners in Pakistan.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "bank-ai-20261227-2",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "A broken app loses users in seconds.",
+        "body": "Your mobile app or web platform needs clean code and solid architecture to keep users engaged and your business running smoothly without constant bug fixes.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Build reliable digital products"
+      }
+    ],
+    "caption": "Your users notice bad software immediately.\n\n• Custom web apps and mobile solutions built around your exact business workflows\n• Clean, scalable code that handles growth without unexpected crashes\n• Dedicated team available via WhatsApp (+92 317 7109812) for clear communication\n\nMessage us on WhatsApp to discuss your project.\n\n#HaanHosting #AppDevelopment #WebDevelopment #CustomSoftware #MobileAppDevelopment #SoftwareEngineer #TechOutsourcing #WebDesignAgency #StartupLife #BusinessTech #AppDeveloper",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#WebDevelopment",
+      "#CustomSoftware",
+      "#MobileAppDevelopment",
+      "#SoftwareEngineer",
+      "#TechOutsourcing",
+      "#WebDesignAgency",
+      "#StartupLife",
+      "#BusinessTech",
+      "#AppDeveloper"
+    ],
+    "altText": "A dark tech background with bold text stating that a broken app loses users in seconds, and an invitation to contact HAAN Hosting for software development.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-27"
+  },
+  {
+    "id": "bank-ai-20261227-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Closing your laptop during an SEO crawl",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "items": [
+          "Keep audit tools running overnight safely",
+          "Avoid interrupted site data scrapes",
+          "Use remote desktop for heavy tasks",
+          "Protect long runs from local disconnects"
+        ]
+      }
+    ],
+    "caption": "Leaving your audit tools running on local Wi-Fi is asking for a dropped connection.\n\n• Run audit tools on a dedicated remote server\n• Keep your SEO crawlers active 24/7 without drops\n• Access your setup from USA, UK, or Singapore IPs\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #CloudHosting #RemoteDesktop #ServerManagement #TechnicalSEO #DigitalMarketing #USARDP #UKRDP",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#CloudHosting",
+      "#RemoteDesktop",
+      "#ServerManagement",
+      "#TechnicalSEO",
+      "#DigitalMarketing",
+      "#USARDP",
+      "#UKRDP",
+      "#NVMeVPS"
+    ],
+    "altText": "An Instagram checklist slide detailing why closing a local laptop ruins long SEO crawls and how Windows RDP keeps tools running 24/7.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-27"
   }
 ]
