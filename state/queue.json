@@ -1,5 +1,56 @@
 [
   {
+    "id": "2026-12-26-ai1",
+    "date": "2026-12-26",
+    "slot": 101,
+    "scheduledAt": "2026-12-26T09:38:07Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T14-datacenter-spotlight",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1182645108,
+      "decoration": "wave-curves",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "How to Pick the Right Data Center",
+        "body": "Choose New York, London, or Singapore based on where your users or brokers are located to keep connection times as low as possible.",
+        "badge": "Server Locations",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "🚀 Dependable Infrastructure & Real Support You Can Rely On\n\nNeed a hosting provider that actually answers your support tickets and keeps your systems online? We combine robust NVMe hardware with genuine 24/7 technical assistance to keep your workloads running smoothly.\n\n✅ 99.9% Uptime SLA\n✅ 24/7 Expert Support via WhatsApp & Tickets\n✅ High-Speed NVMe Storage & 10 Gbps Ports\n✅ Datacenters in USA, UK & Singapore\n\n🌐 Visit: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#VPSHosting",
+      "#WebHosting",
+      "#CloudServer",
+      "#ServerHosting",
+      "#HostingProvider",
+      "#TechSupport",
+      "#NVMeSSD",
+      "#BusinessHosting"
+    ],
+    "altText": "Graphic highlighting reliable infrastructure, 99.9% uptime, and 24/7 technical support by Haan Hosting.",
+    "images": [
+      "media/2026-12-26/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-26/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-27-slot1",
     "date": "2026-12-27",
     "slot": 1,
