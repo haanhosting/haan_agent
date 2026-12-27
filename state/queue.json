@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-27-ai1",
+    "date": "2026-12-27",
+    "slot": 101,
+    "scheduledAt": "2026-12-27T10:02:47Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T14-datacenter-spotlight",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 2823558029,
+      "decoration": "wave-curves",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Why Server Location Directly Impacts Your Site Speed",
+        "body": "Choosing a datacentre close to your actual audience cuts down network hops and makes your pages load faster for local visitors.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "🚀 Why NVMe SSD Outperforms Traditional Storage For Your Server\n\nSlow loading databases and lagging applications can hurt your user experience. Upgrading to NVMe storage transforms how fast your data reads, writes, and processes.\n\n✅ Blazing Fast Read/Write Speeds\n✅ Reduced Latency for Databases\n✅ Better Performance Under Load\n✅ Available on all Starter Cloud VPS & RDP plans\n\nExperience high-performance storage starting at just $11.99/mo.\n\n🌐 Visit: haanhosting.store\n\nHashtags:\n#NVMeSSD #VPSHosting #CloudServer #ServerPerformance #HostingProvider #TechTips #VirtualPrivateServer #CloudComputing #HAANHosting #ServerHosting",
+    "hashtags": [
+      "#NVMeSSD",
+      "#VPSHosting",
+      "#CloudServer",
+      "#ServerPerformance",
+      "#HostingProvider",
+      "#TechTips",
+      "#VirtualPrivateServer",
+      "#CloudComputing",
+      "#HAANHosting",
+      "#ServerHosting"
+    ],
+    "altText": "An educational graphic explaining the performance benefits of NVMe SSD storage for servers and websites by HAAN Hosting.",
+    "images": [
+      "media/2026-12-27/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-27/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-28-slot1",
     "date": "2026-12-28",
     "slot": 1,
