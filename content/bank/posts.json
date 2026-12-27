@@ -6492,5 +6492,224 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-27"
+  },
+  {
+    "id": "bank-ai-20261228-1",
+    "pillar": "educational",
+    "format": "single",
+    "template": "T07-myth-fact",
+    "slides": [
+      {
+        "headline": "Move from DMs to a web store",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "myth": "Managing customer orders entirely through Instagram DMs is enough for a growing business",
+        "fact": "A real e-commerce website automates checkout, tracks stock, and lets customers buy while you sleep"
+      }
+    ],
+    "caption": "Turn every Instagram visitor into an actual customer with a real web store.\n\n• Centralize your product catalog in one organized place instead of sending price lists in chat\n• Accept direct online payments and let buyers check out without asking for your bank details\n• Track every order automatically from payment to doorstep delivery\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#EcommerceStore",
+      "#OnlineShop",
+      "#WebDesign",
+      "#BusinessWebsite",
+      "#ShopifyAlternative",
+      "#WebDeveloper",
+      "#StartupPakistan",
+      "#CustomWebsite",
+      "#DigitalStore"
+    ],
+    "altText": "A myth versus fact slide comparing managing orders through Instagram DMs to having a fully automated e-commerce web store.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "bank-ai-20261228-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "How to launch your first online shop without server stress",
+        "body": "Keep your new store online with 99.9% uptime SLA, free SSL, and reliable web hosting built for growing businesses.",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Launch your shop with reliable hosting\n\n• Get started with Starter Web Hosting at just $3.99/mo\n• Includes 1 website, 10 GB SSD, and free SSL for secure checkouts\n• Manage your files easily with cPanel and 1-click WordPress installation\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#OnlineShop",
+      "#SmallBusiness",
+      "#WordPressHosting",
+      "#EcommercePakistan",
+      "#WebsiteHosting",
+      "#CloudHosting",
+      "#BusinessGrowth",
+      "#WebDevelopment"
+    ],
+    "altText": "A clean typography slide displaying how to launch an online shop using reliable web hosting with free SSL.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "bank-ai-20261228-3",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Still waiting on your current dev team to ship updates?",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Yes, always delayed"
+          },
+          {
+            "letter": "B",
+            "text": "No, they deliver fast"
+          }
+        ],
+        "promptText": "Vote in our poll"
+      }
+    ],
+    "caption": "Struggling to find reliable developers who actually finish the job on time?\n\n• Custom web and mobile app development built for your business needs\n• Clear communication and straightforward timelines from our Lahore team\n• Full support for Android, iOS, and complex web applications\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#MobileApps",
+      "#WebDeveloper",
+      "#SoftwareEngineer",
+      "#StartupLife",
+      "#Outsourcing",
+      "#TechSolutions",
+      "#BusinessGrowth",
+      "#DevTeam"
+    ],
+    "altText": "An Instagram poll slide asking if your current development team is delaying updates, with voting options.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "bank-ai-20261228-4",
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Run SEO audit tools 24/7 without laptop shutdowns",
+        "body": "Keep heavy web crawlers running around the clock on a remote Windows RDP without tying up your local machine.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Continuous 24/7 crawler uptime",
+          "Keep local laptop free",
+          "Run tasks in background"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why local Wi-Fi drops long SEO crawls",
+        "body": "Running deep site audits from a home or office internet connection often fails due to network drops or computer sleep mode.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Avoid interrupted site audits",
+          "Bypass local Wi-Fi drops",
+          "Stable datacenter connection"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Handle heavy site data with dedicated server specs",
+        "body": "Process thousands of URLs and large log files quickly using dedicated RAM and fast NVMe storage assigned entirely to your tasks.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Fast NVMe storage access",
+          "Dedicated CPU allocation",
+          "Reliable 99.9% uptime SLA"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Set up your remote SEO audit environment today",
+        "body": "Get a dedicated Windows RDP with full admin access and clean IPs in USA, UK, or Singapore starting at $11.99/mo.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full administrator access",
+          "Clean dedicated IP addresses",
+          "Plans starting at $11.99/mo"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Run heavy SEO crawler tools 24/7 without keeping your personal laptop awake.\n\n• Keep automated website audits running smoothly around the clock\n• Avoid interrupted crawls caused by local Wi-Fi drops\n• Process large site data using dedicated NVMe storage\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOAudit #SEOTools #CloudHosting #ServerHosting #WebCrawler #NVMeVPS #RemoteDesktop #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOAudit",
+      "#SEOTools",
+      "#CloudHosting",
+      "#ServerHosting",
+      "#WebCrawler",
+      "#NVMeVPS",
+      "#RemoteDesktop",
+      "#TechTips"
+    ],
+    "altText": "A carousel post detailing how SEO professionals can run 24/7 automated site audits and crawlers on a dedicated Windows RDP.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-28"
+  },
+  {
+    "id": "bank-ai-20261228-5",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "How to build an app that users actually keep",
+        "body": "Turn your startup idea into a stable Android and iOS app with clean code, secure databases, and an interface built around your users.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "How to turn a rough app idea into a polished product users trust.\n\n• Custom Android and iOS mobile apps built for performance\n• Scalable architecture designed to grow with your startup\n• Dedicated development team handling design to launch\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #AppDevelopment #MobileApp #AndroidDev #iOSDev #StartupLife #SoftwareDevelopment #TechStartup #AppDesign #CustomSoftware",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileApp",
+      "#AndroidDev",
+      "#iOSDev",
+      "#StartupLife",
+      "#SoftwareDevelopment",
+      "#TechStartup",
+      "#AppDesign",
+      "#CustomSoftware"
+    ],
+    "altText": "A minimal editorial style slide explaining how to build a reliable mobile app for your startup with Haan Hosting development services.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-28"
   }
 ]
