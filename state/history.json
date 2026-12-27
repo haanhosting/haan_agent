@@ -603,5 +603,16 @@
     "headline": "Building an app without user testing first",
     "pillar": "engagement",
     "captionHash": "1390875007"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": 4,
+    "template": "T24-global-locations",
+    "palette": "navy-sky",
+    "decoration": "dots-grid",
+    "layoutVariant": 1,
+    "headline": "Your users are not all in the same time zone.",
+    "pillar": "offers",
+    "captionHash": "379652220"
   }
 ]
