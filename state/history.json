@@ -592,5 +592,16 @@
     "headline": "A free tier will drop your database.",
     "pillar": "offers",
     "captionHash": "303512851"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": 2,
+    "template": "T13-cyber-hero-bg",
+    "palette": "ocean-blue",
+    "decoration": "none",
+    "layoutVariant": 1,
+    "headline": "Building an app without user testing first",
+    "pillar": "engagement",
+    "captionHash": "1390875007"
   }
 ]
