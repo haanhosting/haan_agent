@@ -614,5 +614,16 @@
     "headline": "Your users are not all in the same time zone.",
     "pillar": "offers",
     "captionHash": "379652220"
+  },
+  {
+    "date": "2026-12-28",
+    "slot": 1,
+    "template": "T02-split-card",
+    "palette": "ocean-blue",
+    "decoration": "mesh-gradient",
+    "layoutVariant": 2,
+    "headline": "Your competitor just took your customer.",
+    "pillar": "tips",
+    "captionHash": "2800684445"
   }
 ]
