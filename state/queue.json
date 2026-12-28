@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-28-ai1",
+    "date": "2026-12-28",
+    "slot": 101,
+    "scheduledAt": "2026-12-28T11:06:41Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T24-global-locations",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 1435229530,
+      "decoration": "glow-orb",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How to pick the right server location",
+        "body": "Choose a data center close to your primary audience to reduce page load times and improve connection stability.",
+        "badge": "Global Locations",
+        "cta": "haanhosting.store",
+        "items": [
+          "USA · New York",
+          "UK · London",
+          "Singapore"
+        ]
+      }
+    ],
+    "caption": "🔥 STILL HOSTING ON SLOW SATA DRIVES? Here is why IOPS matter.\n\nTraditional SATA SSDs max out around 550 MB/s and handle only a single command queue. NVMe communicates directly through high-speed PCIe lanes, running up to 64,000 queues simultaneously.\n\nWhat this means for your daily production workload:\n✅ Near-zero read and write latency for SQL queries\n✅ Faster page loads during high traffic surges\n✅ Instant container launches and code compilation\n✅ No disk I/O bottlenecks under heavy read/write stress\n\nExperience pure NVMe enterprise performance on HAAN Cloud VPS:\n✅ 4 Cores CPU\n✅ 8 GB RAM\n✅ 50 GB NVMe SSD\n✅ 10 Gbps Port\n✅ DDoS Protection\n\n💰 Only $11.99/Month\n\n🌐 Deploy your high-speed server now: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#NVMeSSD",
+      "#VPSHosting",
+      "#CloudServer",
+      "#ServerTech",
+      "#WebHosting",
+      "#DevOps",
+      "#HostingProvider",
+      "#TechEducation",
+      "#LinuxVPS",
+      "#CloudInfrastructure"
+    ],
+    "altText": "Infographic comparing high-speed NVMe storage architecture to traditional SATA drives with HAAN Hosting server specifications.",
+    "images": [
+      "media/2026-12-28/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-28/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.8-flash+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-29-slot1",
     "date": "2026-12-29",
     "slot": 1,
