@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-29-ai1",
+    "date": "2026-12-29",
+    "slot": 101,
+    "scheduledAt": "2026-12-29T10:39:52Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "single",
+    "template": "T17-forex-telemetry",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 3250163171,
+      "decoration": "wave-curves",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How to run MT4 and MT5 24/7 without laptop drops",
+        "body": "Keep your trading robots connected to the market around the clock using dedicated cloud infrastructure instead of your home computer.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "🚀 NVMe vs SATA: Why Your Server Storage Matters for Speed and Performance\n\nAre you still running your applications on legacy HDD or standard SATA SSD storage? Upgrading to NVMe SSD infrastructure completely changes how fast your files load, queries execute, and pages render.\n\n✅ Blazing Fast Read/Write Speeds\n✅ Dramatically Reduced I/O Latency\n✅ Better Handling of High Concurrency\n✅ Essential for Modern Web Apps & VPS\n\nExperience enterprise-grade speed starting from just $3.99/mo for web hosting or $11.99/mo for NVMe VPS.\n\n🌐 Visit: haanhosting.store",
+    "hashtags": [
+      "#NVMeSSD",
+      "#ServerHosting",
+      "#CloudServer",
+      "#VPSHosting",
+      "#WebHosting",
+      "#TechTips",
+      "#PerformanceHosting",
+      "#HAANHosting",
+      "#HostingProvider",
+      "#FastHosting"
+    ],
+    "altText": "An educational graphic comparing NVMe SSD performance benefits for servers and cloud infrastructure.",
+    "images": [
+      "media/2026-12-29/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-29/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-30-slot1",
     "date": "2026-12-30",
     "slot": 1,
