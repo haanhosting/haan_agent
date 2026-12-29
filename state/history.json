@@ -625,5 +625,16 @@
     "headline": "Your competitor just took your customer.",
     "pillar": "tips",
     "captionHash": "2800684445"
+  },
+  {
+    "date": "2026-12-29",
+    "slot": 4,
+    "template": "T18-vip-promo-poster",
+    "palette": "electric-indigo",
+    "decoration": "corner-brackets",
+    "layoutVariant": 1,
+    "headline": "Your portfolio needs real server power",
+    "pillar": "offers",
+    "captionHash": "2125956469"
   }
 ]
