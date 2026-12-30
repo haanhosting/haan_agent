@@ -613,7 +613,7 @@
     "date": "2026-12-30",
     "slot": 5,
     "scheduledAt": "2026-12-30T21:30:00+05:00",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "educational",
     "format": "carousel",
@@ -708,10 +708,11 @@
       "https://haan-agent.pages.dev/media/2026-12-30/slot5-3.jpg",
       "https://haan-agent.pages.dev/media/2026-12-30/slot5-4.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "17924505261494530",
     "attempts": 0,
     "error": null,
-    "focus": "development"
+    "focus": "development",
+    "postedAt": "2026-12-30T17:29:58.658Z"
   },
   {
     "id": "2026-12-28-ai1",

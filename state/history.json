@@ -636,5 +636,16 @@
     "headline": "Your portfolio needs real server power",
     "pillar": "offers",
     "captionHash": "2125956469"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "slate-cyan",
+    "decoration": "diagonal-stripes",
+    "layoutVariant": 2,
+    "headline": "Selling only through chat DMs",
+    "pillar": "educational",
+    "captionHash": "256205487"
   }
 ]
