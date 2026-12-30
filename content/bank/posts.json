@@ -6892,5 +6892,176 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-29"
+  },
+  {
+    "id": "bank-ai-20261230-1",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "How to scale client work without hiring full-time devs",
+        "body": "Partner with an external development team that delivers clean code, handles your web and app builds, and scales your agency capacity instantly.",
+        "badge": "Agency Outsourcing",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Outsource development to a reliable team"
+      }
+    ],
+    "caption": "How to scale client projects without the hiring overhead.\n\n• Offload custom web and mobile app builds to an experienced development team\n• Keep communication clear with direct access via WhatsApp and support tickets\n• Deliver clean, maintainable code on time for your agency clients\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your upcoming project.\n\n#HaanHosting #WebDevelopment #AppDevelopment #SoftwareDevelopment #AgencyLife #Outsourcing #TechTeam #CodeQuality #MobileApps #CustomSoftware #WebApps #DigitalAgency",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#SoftwareDevelopment",
+      "#AgencyLife",
+      "#Outsourcing",
+      "#TechTeam",
+      "#CodeQuality",
+      "#MobileApps",
+      "#CustomSoftware",
+      "#WebApps",
+      "#DigitalAgency"
+    ],
+    "altText": "A split-card design highlighting how agencies can outsource web and mobile app development to scale client deliverables without full-time hiring.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "bank-ai-20261230-2",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "slides": [
+      {
+        "headline": "Still crawling sites on your local laptop?",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "beforeText": "Local CPU spikes during heavy audits, tying up your machine and risking IP blocks.",
+        "afterText": "Run automated SEO tools 24/7 on a dedicated Windows RDP with clean IPs."
+      }
+    ],
+    "caption": "Are heavy SEO audits slowing down your local machine every single day?\n\n• Offload continuous site crawls to a dedicated remote desktop\n• Keep tools running 24/7 with 4 Cores CPU and 8 GB RAM starting at $11.99/mo\n• Protect your local workflow from constant CPU spikes\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #RemoteDesktop #NVMeVPS #CloudHosting #DigitalMarketing #ServerHosting #WebHosting #USAServer #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#RemoteDesktop",
+      "#NVMeVPS",
+      "#CloudHosting",
+      "#DigitalMarketing",
+      "#ServerHosting",
+      "#WebHosting",
+      "#USAServer",
+      "#TechTips"
+    ],
+    "altText": "A side-by-side comparison showing the contrast between running heavy SEO crawlers on a local laptop versus a dedicated Windows RDP from Haan Hosting.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "bank-ai-20261230-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T21-steps-timeline",
+    "slides": [
+      {
+        "headline": "Turn your app idea into a real product",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Plan core user flows",
+          "Design Android and iOS screens",
+          "Build secure backend APIs",
+          "Test on real devices"
+        ]
+      }
+    ],
+    "caption": "Take your app concept from a rough sketch to a fully working Android and iOS application for your startup.\n\n• Map out user journeys before writing code\n• Design clean interfaces for mobile screens\n• Develop stable iOS and Android apps\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea to get started.",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#StartupFounders",
+      "#AndroidApp",
+      "#iOSApp",
+      "#MobileApp",
+      "#SoftwareDevelopment",
+      "#TechStartup",
+      "#AppDesign",
+      "#CustomSoftware"
+    ],
+    "altText": "A timeline graphic outlining the steps to turn a startup app idea into a functional Android and iOS application.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "bank-ai-20261230-4",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T16-bento-grid",
+    "slides": [
+      {
+        "headline": "How to isolate every client website on its own VPS",
+        "badge": "Developer Setup",
+        "cta": "haanhosting.store",
+        "items": [
+          "4 Cores CPU power",
+          "8 GB RAM per instance",
+          "50 GB NVMe storage",
+          "10 Gbps port connection"
+        ]
+      }
+    ],
+    "caption": "How to host multiple client sites without sharing resources.\n\n• Deploy clean VPS in minutes\n• Full control over server environment\n• Dependable 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #DeveloperLife #ServerManagement #NVMeVPS #TechSupport #HostingProvider",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDevelopment",
+      "#DeveloperLife",
+      "#ServerManagement",
+      "#NVMeVPS",
+      "#TechSupport",
+      "#HostingProvider",
+      "#FreelanceDeveloper"
+    ],
+    "altText": "A bento grid style infographic showing how freelance web developers can isolate client sites using Haan Hosting NVMe Cloud VPS.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-30"
+  },
+  {
+    "id": "bank-ai-20261230-5",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "slides": [
+      {
+        "headline": "Still taking appointments by phone call?",
+        "body": "When your clinic, school or restaurant relies on manual calls, you miss clients while your team is busy. A custom booking or ordering system fixes that.",
+        "badge": "Custom Software",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Automate client bookings online"
+      }
+    ],
+    "caption": "Are phone calls and manual notes holding back your clinic, school, or restaurant?\n\n• Let clients book appointments or place orders directly online\n• Replace scattered message threads with a centralized management dashboard\n• Give your business a reliable digital tool built around your exact workflow\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #CustomSoftware #WebDevelopment #AppDevelopment #BusinessAutomation #ClinicManagement #RestaurantTech #SoftwareSolutions #LahoreTech #DigitalTransformation #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#CustomSoftware",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#BusinessAutomation",
+      "#ClinicManagement",
+      "#RestaurantTech",
+      "#SoftwareSolutions",
+      "#LahoreTech",
+      "#DigitalTransformation",
+      "#BusinessGrowth"
+    ],
+    "altText": "A clean business dashboard mockup on a laptop screen showing online bookings for a service business.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-30"
   }
 ]
