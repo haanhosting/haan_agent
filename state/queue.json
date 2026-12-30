@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-30-ai1",
+    "date": "2026-12-30",
+    "slot": 101,
+    "scheduledAt": "2026-12-30T10:31:09Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T18-vip-promo-poster",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 38136605,
+      "decoration": "glow-orb",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "How to host client sites on your own VPS",
+        "body": "Stop letting shared hosts slow down your clients. Put their sites on dedicated NVMe storage with full control and a 99.9% uptime SLA.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "priceBadge": "Starter Cloud VPS · $11.99/mo"
+      }
+    ],
+    "caption": "🚀 Real Technical Support Whenever You Need It – 24/7 Expert Assistance\n\nGot a server question, need configuration help, or troubleshooting an issue? Our real technical team based in Lahore, Pakistan is online around the clock via WhatsApp and our ticket system to keep your projects running smoothly.\n\n✅ 24/7 Technical Support\n✅ Expert Engineering Team\n✅ Fast Response Times\n✅ WhatsApp & Ticket Assistance\n✅ 99.9% Uptime SLA\n\n🌐 Visit: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#HostingSupport",
+      "#TechSupport",
+      "#ServerHosting",
+      "#CloudHosting",
+      "#VPSHosting",
+      "#WebHosting",
+      "#HostingProvider",
+      "#TechPakistan",
+      "#BusinessHosting"
+    ],
+    "altText": "A clean, professional graphic highlighting 24/7 expert technical support by Haan Hosting with Lahore-based engineering team assistance via WhatsApp and tickets.",
+    "images": [
+      "media/2026-12-30/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2026-12-30/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2026-12-31-slot1",
     "date": "2026-12-31",
     "slot": 1,
