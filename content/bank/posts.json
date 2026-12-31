@@ -7063,5 +7063,149 @@
     "focus": "development",
     "source": "ai",
     "addedAt": "2026-12-30"
+  },
+  {
+    "id": "bank-ai-20261231-1",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T13-cyber-hero-bg",
+    "slides": [
+      {
+        "headline": "Crawling SEO links on a laptop vs a remote RDP",
+        "body": "Running daily site audits on your local machine drains battery and drops connections when Wi-Fi fluctuates. A dedicated remote server keeps heavy SEO crawlers active 24/7 without tying up your personal hardware.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store",
+        "highlight": "Keep SEO crawlers running 24/7"
+      }
+    ],
+    "caption": "Stop closing your laptop during a heavy SEO audit.\n\n• Deploy a Starter Windows RDP with 4 Cores CPU, 8 GB RAM, and 50 GB NVMe\n• Keep automated site crawlers and ranking checkers running without local lag\n• Connect securely from USA, UK, or Singapore data centers with a dedicated clean IP\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #SEOAudit #CloudHosting #RemoteDesktop #ServerHosting #DigitalMarketing #TechTips",
+    "hashtags": [
+      "#HaanHosting",
+      "#WindowsRDP",
+      "#SEOTools",
+      "#SEOAudit",
+      "#CloudHosting",
+      "#RemoteDesktop",
+      "#ServerHosting",
+      "#DigitalMarketing",
+      "#TechTips"
+    ],
+    "altText": "A minimalist dark technical background highlighting the difference between running SEO tools locally versus on a dedicated Windows RDP.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "bank-ai-20261231-2",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T03-checklist",
+    "slides": [
+      {
+        "headline": "Most startup apps fail before writing any code",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "items": [
+          "Define core user workflows first",
+          "Build a simple prototype for testing",
+          "Design for both Android and iOS",
+          "Plan database scaling from day one"
+        ]
+      }
+    ],
+    "caption": "Most app ideas fail because the planning stops at the wireframe stage.\n\n• Focus on core features that solve a real problem\n• Test user flows before writing production code\n• Build a solid backend to handle future growth\n\nMessage us on WhatsApp (+92 317 7109812) or DM us your idea to discuss your project.\n\n#HaanHosting #AppDevelopment #AndroidApp #IOSApp #StartupLife #MobileAppDevelopment #SoftwareEngineer #TechStartup #CustomSoftware #AppDesign",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#AndroidApp",
+      "#IOSApp",
+      "#StartupLife",
+      "#MobileAppDevelopment",
+      "#SoftwareEngineer",
+      "#TechStartup",
+      "#CustomSoftware",
+      "#AppDesign"
+    ],
+    "altText": "An Instagram checklist slide outlining key steps for startup app development, emphasizing planning user workflows and cross-platform design.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "bank-ai-20261231-3",
+    "pillar": "growth",
+    "format": "single",
+    "template": "T01-bold-statement",
+    "slides": [
+      {
+        "headline": "Phone calls miss bookings. A web portal doesn't.",
+        "body": "While you are busy treating patients or serving tables, phone bookings get dropped. Give your clinic or restaurant a clean online booking system.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp"
+      }
+    ],
+    "caption": "Turn missed phone calls into confirmed bookings.\n\n• Let clients book appointments or tables directly from their phones\n• Reduce front desk errors with structured online forms\n• Give your business a reliable digital front door\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #AppDevelopment #CustomSoftware #ClinicBooking #RestaurantTech #LahoreTech #SmallBusinessTech #SoftwareCompany #WebDesignPakistan #BusinessGrowth",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#AppDevelopment",
+      "#CustomSoftware",
+      "#ClinicBooking",
+      "#RestaurantTech",
+      "#LahoreTech",
+      "#SmallBusinessTech",
+      "#SoftwareCompany",
+      "#WebDesignPakistan",
+      "#BusinessGrowth"
+    ],
+    "altText": "A bold text slide stating that phone calls miss bookings while web portals secure them, created by Haan Hosting.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2026-12-31"
+  },
+  {
+    "id": "bank-ai-20261231-4",
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "slides": [
+      {
+        "headline": "Most local online shops fail in their first year.",
+        "badge": "Online Shop Tips",
+        "cta": "haanhosting.store",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Slow website speed"
+          },
+          {
+            "letter": "B",
+            "text": "Poor server uptime"
+          },
+          {
+            "letter": "C",
+            "text": "High hosting costs"
+          }
+        ],
+        "promptText": "Vote in the poll below"
+      }
+    ],
+    "caption": "Why do most new online shops struggle to keep customers coming back?",
+    "hashtags": [
+      "#HaanHosting",
+      "#OnlineShop",
+      "#EcommercePakistan",
+      "#WebHosting",
+      "#SmallBusinessPK",
+      "#CloudVPS",
+      "#WordPressHosting",
+      "#BusinessOwner",
+      "#WebsiteSpeed",
+      "#LahoreTech"
+    ],
+    "altText": "An interactive poll post asking users about the main reason online shops struggle, featuring Haan Hosting branding.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2026-12-31"
   }
 ]
