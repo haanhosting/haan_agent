@@ -647,5 +647,16 @@
     "headline": "Selling only through chat DMs",
     "pillar": "educational",
     "captionHash": "256205487"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 101,
+    "template": "T23-pricing-tier",
+    "palette": "navy-sky",
+    "decoration": "isometric-cube",
+    "layoutVariant": 0,
+    "headline": "How to host client sites without shared hosting limits",
+    "pillar": "offers",
+    "captionHash": "4127211332"
   }
 ]

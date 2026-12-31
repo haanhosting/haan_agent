@@ -4,7 +4,7 @@
     "date": "2026-12-31",
     "slot": 101,
     "scheduledAt": "2026-12-31T10:21:52Z",
-    "status": "queued",
+    "status": "posted",
     "approved": true,
     "pillar": "offers",
     "format": "single",
@@ -50,13 +50,14 @@
     "imageUrls": [
       "https://haan-agent.pages.dev/media/2026-12-31/ai1.jpg"
     ],
-    "igMediaId": null,
+    "igMediaId": "18226521634347626",
     "attempts": 0,
     "error": null,
     "source": "ai",
     "aiTextVia": "fallback-chain",
     "aiBgImage": null,
-    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-flash is no longer available. Please u"
+    "aiRefNote": "Reference style failed: OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-flash is no longer available. Please u",
+    "postedAt": "2026-12-31T11:29:20.569Z"
   },
   {
     "id": "2027-01-01-slot1",
