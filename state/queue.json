@@ -1,5 +1,320 @@
 [
   {
+    "id": "2027-01-02-slot1",
+    "date": "2027-01-02",
+    "slot": 1,
+    "scheduledAt": "2027-01-02T09:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "tips",
+    "format": "single",
+    "template": "T19-photo-diagonal-hero",
+    "design": {
+      "palette": "berry-cream",
+      "seed": 425759275,
+      "decoration": "none",
+      "layoutVariant": 1
+    },
+    "slides": [
+      {
+        "headline": "Shared hosting ruins client trust",
+        "body": "When a client site goes down because of a noisy neighbor on shared hosting, your reputation takes the hit. Give every project its own isolated environment.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store",
+        "highlight": "Move client sites to VPS"
+      }
+    ],
+    "caption": "Cheap shared hosting puts your hard work at risk when neighbor sites overload the server.\n\n• Host multiple client projects with full root access\n• Scale server resources in minutes without data migration\n• Deploy on NVMe storage with a 10 Gbps port speed\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #CloudVPS #WebDevelopment #DeveloperLife #NVMeVPS #ServerManagement #WebHosting #FreelanceDeveloper",
+    "hashtags": [
+      "#HaanHosting",
+      "#techtricks",
+      "#sslcertificate",
+      "#webdesign",
+      "#cpanelhosting",
+      "#servermanagement",
+      "#wordpresstips",
+      "#pakistantech",
+      "#webhosting",
+      "#cloudhosting"
+    ],
+    "altText": "A clean server dashboard interface displayed on a laptop screen, representing reliable cloud VPS hosting for freelance developers.",
+    "images": [
+      "media/2027-01-02/slot1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/slot1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2027-01-02-slot2",
+    "date": "2027-01-02",
+    "slot": 2,
+    "scheduledAt": "2027-01-02T12:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "engagement",
+    "format": "single",
+    "template": "T10-question-poll",
+    "design": {
+      "palette": "mint-fresh",
+      "seed": 442536894,
+      "decoration": "wave-curves",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Building an app without user testing first",
+        "badge": "App Development",
+        "cta": "DM us your idea",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Huge mistake"
+          },
+          {
+            "letter": "B",
+            "text": "Done it before"
+          },
+          {
+            "letter": "C",
+            "text": "Always test first"
+          }
+        ],
+        "promptText": "Tap your answer above"
+      }
+    ],
+    "caption": "Skipping user testing before building your Android or iOS app wastes months of development time.\n\n• Validate your startup idea with real users before writing full code\n• Design clean interfaces that users actually understand\n• Build production apps for both Android and iOS smoothly\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your app project.\n\n#HaanHosting #AppDevelopment #StartupFounder #MobileApp #AndroidApp #iOSApp #SoftwareCompany #StartupTips #TechPakistan #AppDesign #CustomSoftware",
+    "hashtags": [
+      "#HaanHosting",
+      "#businesswebsite",
+      "#customsoftware",
+      "#androiddevelopment",
+      "#ecommercewebsite",
+      "#digitaltransformation",
+      "#mobileappdevelopment",
+      "#onlinebusiness",
+      "#webdeveloper"
+    ],
+    "altText": "A single Instagram slide asking a question about building an app without user testing first, with poll options for startup founders.",
+    "images": [
+      "media/2027-01-02/slot2.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/slot2.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "development"
+  },
+  {
+    "id": "2027-01-02-slot3",
+    "date": "2027-01-02",
+    "slot": 3,
+    "scheduledAt": "2027-01-02T16:00:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T15-vs-comparison",
+    "design": {
+      "palette": "coral-pop",
+      "seed": 459314513,
+      "decoration": "circuit-lines",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Managing your first shop in DMs vs a real web store",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "beforeText": "Manually replying to prices in chat and losing track of orders all day.",
+        "afterText": "Running on Starter Web Hosting with 1-click WordPress and free SSL."
+      }
+    ],
+    "caption": "Selling in chat takes hours. A real store runs 24/7.\n\n• Get cPanel web hosting starting at just $3.99/mo\n• Set up WordPress in one click with free SSL included\n• Rely on 24/7 technical support whenever you need help\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #SmallBusinessPakistan #OnlineStore #WordPressHosting #EcommercePakistan #cPanelHosting #WebDevelopment",
+    "hashtags": [
+      "#HaanHosting",
+      "#startuptips",
+      "#smallbusinesspakistan",
+      "#localseo",
+      "#freelancepakistan",
+      "#businessonline",
+      "#digitalmarketing",
+      "#pakistantech",
+      "#cloudhosting",
+      "#webhosting"
+    ],
+    "altText": "A comparison card showing the difference between managing orders in chat DMs versus running a professional online store on cPanel web hosting.",
+    "images": [
+      "media/2027-01-02/slot3.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/slot3.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2027-01-02-slot4",
+    "date": "2027-01-02",
+    "slot": 4,
+    "scheduledAt": "2027-01-02T19:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "offers",
+    "format": "single",
+    "template": "T17-forex-telemetry",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 476092132,
+      "decoration": "mesh-gradient",
+      "layoutVariant": 0
+    },
+    "slides": [
+      {
+        "headline": "Home internet drops kill trades.",
+        "body": "Keep your MT4 or MT5 robots running 24/7 on a Windows RDP in New York, London, or Singapore with full admin access.",
+        "badge": "Windows RDP",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Your trading robot needs an internet connection that never drops.\n\n• 4 Cores CPU and 8 GB RAM\n• 50 GB NVMe SSD storage\n• Dedicated clean IP address\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #ForexVPS #MT4 #MT5 #TradingRobot #CloudHosting #NVMeVPS #ServerHosting #RemoteDesktop",
+    "hashtags": [
+      "#HaanHosting",
+      "#webhostingpakistan",
+      "#hostingoffer",
+      "#nvmehosting",
+      "#windowsrdp",
+      "#vpsdeal",
+      "#forexvps",
+      "#webdeveloper",
+      "#onlinebusiness"
+    ],
+    "altText": "A minimalist dark technical layout displaying Windows RDP server telemetry specs for forex traders.",
+    "images": [
+      "media/2027-01-02/slot4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/slot4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
+    "id": "2027-01-02-slot5",
+    "date": "2027-01-02",
+    "slot": 5,
+    "scheduledAt": "2027-01-02T21:30:00+05:00",
+    "status": "queued",
+    "approved": true,
+    "pillar": "educational",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "design": {
+      "palette": "navy-sky",
+      "seed": 492869751,
+      "decoration": "diagonal-stripes",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "Running heavy SEO crawlers on shared hosting",
+        "body": "Running automated site audits and continuous web scraping tools on cheap shared servers almost always hits hidden resource limits.",
+        "badge": "SEO Audit VPS",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "CPU throttling starts fast",
+          "Processes get killed randomly",
+          "Shared IPs get blocked"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Why local laptops drop audit jobs",
+        "body": "Your home or office workstation is not built for uninterrupted background data processing over multiple days.",
+        "badge": "Remote Work",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Power cuts stop scripts",
+          "Wi-Fi disconnects ruin runs",
+          "Thermal limits slow down CPU"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "The Windows RDP advantage",
+        "body": "Running your audit suites inside a dedicated Windows RDP gives you a stable desktop environment that stays online 24/7.",
+        "badge": "Admin RDP",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Full administrator access",
+          "Dedicated clean IP address",
+          "Fast NVMe data storage"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Set up your crawler server today",
+        "body": "Get a reliable USA, UK, or Singapore remote desktop starting at $11.99/mo with full admin control and fast port speed.",
+        "badge": "Get Started",
+        "cta": "haanhosting.store",
+        "bullets": [
+          "Starter plan has 4 CPU cores",
+          "8 GB RAM for heavy tasks",
+          "99.9% uptime SLA backed"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Stop letting slow shared limits break your daily SEO crawler runs.\n\n• Keep scripts running 24/7 without local power cuts\n• Enjoy full admin access on a dedicated clean IP\n• Choose datacenters in USA, UK, or Singapore\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WindowsRDP #SEOTools #RemoteDesktop #CloudVPS #WebHosting #ServerHosting #NVMeVPS #TechTips #DeveloperLife #UptimeSLA",
+    "hashtags": [
+      "#HaanHosting",
+      "#sysadmin",
+      "#devopscommunity",
+      "#serverspeed",
+      "#cybersecurity",
+      "#techlearning",
+      "#dnsmanagement",
+      "#webhosting",
+      "#pakistantech",
+      "#cloudhosting"
+    ],
+    "altText": "A 4-slide carousel explaining why running SEO crawlers on shared hosting or local laptops fails, and how a dedicated Windows RDP solves it.",
+    "images": [
+      "media/2027-01-02/slot5-1.jpg",
+      "media/2027-01-02/slot5-2.jpg",
+      "media/2027-01-02/slot5-3.jpg",
+      "media/2027-01-02/slot5-4.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/slot5-1.jpg",
+      "https://haan-agent.pages.dev/media/2027-01-02/slot5-2.jpg",
+      "https://haan-agent.pages.dev/media/2027-01-02/slot5-3.jpg",
+      "https://haan-agent.pages.dev/media/2027-01-02/slot5-4.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "focus": "hosting"
+  },
+  {
     "id": "2026-12-31-ai1",
     "date": "2026-12-31",
     "slot": 101,

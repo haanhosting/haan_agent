@@ -7207,5 +7207,180 @@
     "focus": "hosting",
     "source": "ai",
     "addedAt": "2026-12-31"
+  },
+  {
+    "id": "bank-ai-20270101-1",
+    "pillar": "tips",
+    "format": "carousel",
+    "template": "T11-carousel",
+    "slides": [
+      {
+        "headline": "Got an app idea but no dev team?",
+        "body": "Turning a concept into a working Android and iOS app takes the right architecture, clean code, and careful planning.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Plan product scope",
+          "Choose native tech",
+          "Build for scale"
+        ],
+        "slideIndex": 1,
+        "totalSlides": 4,
+        "isCover": true
+      },
+      {
+        "headline": "Designing for both Android and iOS",
+        "body": "Your users expect smooth navigation whether they are on a phone or tablet. Platform-specific design standards keep them engaged.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Native UI components",
+          "Fast screen transitions",
+          "Clean user flows"
+        ],
+        "slideIndex": 2,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Writing clean and reliable code",
+        "body": "A stable app backend and solid frontend architecture prevent crashes and make future feature updates much simpler to launch.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Secure APIs",
+          "Thorough testing",
+          "Scalable database"
+        ],
+        "slideIndex": 3,
+        "totalSlides": 4,
+        "isCover": false
+      },
+      {
+        "headline": "Ready to build your mobile app?",
+        "body": "Share your product requirements with our development team in Lahore and let us help bring your startup idea to life.",
+        "badge": "App Development",
+        "cta": "Message us on WhatsApp",
+        "bullets": [
+          "Custom development",
+          "Direct team access",
+          "Clear timelines"
+        ],
+        "slideIndex": 4,
+        "totalSlides": 4,
+        "isCover": false
+      }
+    ],
+    "caption": "Have you been carrying around a solid app idea without a technical team to build it?\n\n• Turn wireframes into real Android and iOS products\n• Build stable backends that handle user growth\n• Work directly with developers who listen to your goals\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #AppDevelopment #MobileApps #AndroidDev #iOSDeveloper #StartupIdea #CustomSoftware #AppBuilder #TechStartup #SoftwareDevelopment #AppDesign #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#AppDevelopment",
+      "#MobileApps",
+      "#AndroidDev",
+      "#iOSDeveloper",
+      "#StartupIdea",
+      "#CustomSoftware",
+      "#AppBuilder",
+      "#TechStartup",
+      "#SoftwareDevelopment",
+      "#AppDesign",
+      "#LahoreTech"
+    ],
+    "altText": "A four-slide carousel about turning an app idea into a real Android and iOS application with a professional development team.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "bank-ai-20270101-2",
+    "pillar": "trust",
+    "format": "single",
+    "template": "T12-minimal-editorial",
+    "slides": [
+      {
+        "headline": "Run client sites without server slowdowns",
+        "body": "When you manage multiple client projects, you need predictable performance. Our Starter Cloud VPS gives you dedicated resources on NVMe storage to keep every site responsive.",
+        "badge": "Cloud VPS",
+        "cta": "haanhosting.store"
+      }
+    ],
+    "caption": "Host your client websites on infrastructure you can actually trust.\n\n• 4 Cores CPU and 8 GB RAM on Starter Cloud VPS\n• 50 GB NVMe storage for fast file reads and writes\n• 24/7 technical support via WhatsApp and ticket system\n\nLink in bio to order at haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#CloudVPS",
+      "#WebDeveloper",
+      "#FreelanceDeveloper",
+      "#NVMeVPS",
+      "#ServerHosting",
+      "#DeveloperLife",
+      "#WebHosting"
+    ],
+    "altText": "Minimal editorial slide for Haan Hosting highlighting Cloud VPS performance for freelance web developers.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "bank-ai-20270101-3",
+    "pillar": "tips",
+    "format": "single",
+    "template": "T02-split-card",
+    "slides": [
+      {
+        "headline": "How to set up online table reservations for your restaurant",
+        "body": "Stop losing guests to missed calls. A direct booking system on your website keeps tables full without manual DMs.",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "highlight": "Automate your daily reservations"
+      }
+    ],
+    "caption": "How to get more bookings without answering DMs all night\n\n• Let customers pick their date and time directly on your site\n• Reduce missed appointments with automated confirmation reminders\n• Keep all your daily client records in one clean dashboard\n\nMessage us on WhatsApp at +92 317 7109812 to discuss your project.\n\n#HaanHosting #WebDevelopment #RestaurantTech #ClinicManagement #CustomSoftware #MobileApps #StartupPakistan #SmallBusinessTech #LahoreTech",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebDevelopment",
+      "#RestaurantTech",
+      "#ClinicManagement",
+      "#CustomSoftware",
+      "#MobileApps",
+      "#StartupPakistan",
+      "#SmallBusinessTech",
+      "#LahoreTech"
+    ],
+    "altText": "A split-card graphic for HAAN HOSTING development services showing how restaurants and clinics can set up online booking systems.",
+    "focus": "development",
+    "source": "ai",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "bank-ai-20270101-4",
+    "pillar": "quotes",
+    "format": "single",
+    "template": "T06-quote-card",
+    "slides": [
+      {
+        "headline": "Are you still managing orders on WhatsApp instead of a proper online shop?",
+        "badge": "Web Hosting",
+        "cta": "haanhosting.store",
+        "author": "Haan Hosting",
+        "role": "Hosting Team"
+      }
+    ],
+    "caption": "Tired of tracking customer orders manually in your chat messages?\n\n• Launch a proper website with 1-Click WordPress installation\n• Secure customer data with free SSL included on every web hosting plan\n• Keep your store online reliably with our 99.9% uptime SLA\n\nLink in bio to order at haanhosting.store\n\n#HaanHosting #WebHosting #PakistanBusiness #SmallBusinessPK #EcommercePakistan #WordPressHosting #OnlineStore #CloudHosting",
+    "hashtags": [
+      "#HaanHosting",
+      "#WebHosting",
+      "#PakistanBusiness",
+      "#SmallBusinessPK",
+      "#EcommercePakistan",
+      "#WordPressHosting",
+      "#OnlineStore",
+      "#CloudHosting",
+      "#WebDevelopment",
+      "#BusinessOwner"
+    ],
+    "altText": "A quote card for Haan Hosting asking a small business owner if they are still managing orders manually.",
+    "focus": "hosting",
+    "source": "ai",
+    "addedAt": "2027-01-01"
   }
 ]
