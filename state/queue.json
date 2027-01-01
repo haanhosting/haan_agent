@@ -1,5 +1,63 @@
 [
   {
+    "id": "2027-01-01-ai1",
+    "date": "2027-01-01",
+    "slot": 101,
+    "scheduledAt": "2027-01-01T10:52:01Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "growth",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "electric-indigo",
+      "seed": 1448842920,
+      "decoration": "wave-curves",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How freelance developers host fast client sites",
+        "badge": "NVMe VPS",
+        "cta": "haanhosting.store",
+        "statNumber": "99.9%",
+        "statLabel": "uptime SLA commitment",
+        "items": [
+          "NVMe storage for speed",
+          "Full root access control",
+          "Choose USA, UK or Singapore"
+        ]
+      }
+    ],
+    "caption": "🚀 Ready to scale your business operations, applications, and websites with zero lag?\n\nOur Starter Cloud VPS is engineered to give your digital projects the enterprise-grade speed and reliability they need to grow without limits. Powered by fast NVMe SSDs and robust dedicated resources.\n\n✅ 4 Cores CPU\n✅ 8 GB RAM\n✅ 50 GB NVMe Storage\n✅ 10 Gbps Port\n✅ DDoS Protection\n✅ USA, UK & Singapore Datacenters\n\n💰 Only $11.99/Month\n\n🌐 Order Now: haanhosting.store\n\n#VPSHosting #CloudServer #NVMeSSD #VirtualPrivateServer #BusinessHosting #ServerHosting #CloudComputing #HaanHosting #FastHosting #TechGrowth",
+    "hashtags": [
+      "#VPSHosting",
+      "#CloudServer",
+      "#NVMeSSD",
+      "#VirtualPrivateServer",
+      "#BusinessHosting",
+      "#ServerHosting",
+      "#CloudComputing",
+      "#HaanHosting",
+      "#FastHosting",
+      "#TechGrowth"
+    ],
+    "altText": "An advertisement for HAAN Hosting Starter Cloud VPS featuring 4 CPU Cores, 8 GB RAM, and 50 GB NVMe storage starting at $11.99 per month.",
+    "images": [
+      "media/2027-01-01/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-01/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2027-01-02-slot1",
     "date": "2027-01-02",
     "slot": 1,
