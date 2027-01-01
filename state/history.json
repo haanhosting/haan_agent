@@ -658,5 +658,16 @@
     "headline": "How to host client sites without shared hosting limits",
     "pillar": "offers",
     "captionHash": "4127211332"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 4,
+    "template": "T08-browser-mockup",
+    "palette": "sunset-violet",
+    "decoration": "mesh-gradient",
+    "layoutVariant": 1,
+    "headline": "A free tier will drop your database.",
+    "pillar": "offers",
+    "captionHash": "582825441"
   }
 ]
