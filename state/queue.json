@@ -1,5 +1,62 @@
 [
   {
+    "id": "2027-01-02-ai1",
+    "date": "2027-01-02",
+    "slot": 101,
+    "scheduledAt": "2027-01-02T10:08:35Z",
+    "status": "queued",
+    "approved": true,
+    "pillar": "trust",
+    "format": "single",
+    "template": "T22-guarantee-seal",
+    "design": {
+      "palette": "ocean-blue",
+      "seed": 1509480123,
+      "decoration": "wave-curves",
+      "layoutVariant": 2
+    },
+    "slides": [
+      {
+        "headline": "How to get a website when competitors take leads",
+        "badge": "Web Development",
+        "cta": "Message us on WhatsApp",
+        "statNumber": "24/7",
+        "statLabel": "Project Support",
+        "items": [
+          "Custom websites built for local businesses",
+          "Mobile apps for Android and iOS",
+          "Reliable software built for your workflow"
+        ]
+      }
+    ],
+    "caption": "🚀 Real Technical Support Available 24/7 When You Need It Most\n\nTechnical issues don't follow a 9-to-5 schedule. That is why our expert support team is always online to help you keep your infrastructure running smoothly.\n\n✅ 24/7 Technical Assistance\n✅ Direct WhatsApp Support (+92 317 7109812)\n✅ Experienced Team Based in Lahore\n✅ Fast Ticket Response Times\n\n🌐 Visit: haanhosting.store",
+    "hashtags": [
+      "#HaanHosting",
+      "#TechSupport",
+      "#CloudHosting",
+      "#VPSHosting",
+      "#ServerHosting",
+      "#WebHosting",
+      "#HostingProvider",
+      "#DevOpsSupport",
+      "#BusinessHosting"
+    ],
+    "altText": "Graphic highlighting 24/7 technical support by Haan Hosting with direct WhatsApp and ticket assistance.",
+    "images": [
+      "media/2027-01-02/ai1.jpg"
+    ],
+    "imageUrls": [
+      "https://haan-agent.pages.dev/media/2027-01-02/ai1.jpg"
+    ],
+    "igMediaId": null,
+    "attempts": 0,
+    "error": null,
+    "source": "ai",
+    "aiTextVia": "fallback-chain + caption gemini:gemini-3.5-flash-lite+refs",
+    "aiBgImage": null,
+    "aiRefNote": "Reference-style caption used; image fell back to template. OpenAI: OpenAI quota/billing: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. | Gemini gemini-2.5-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-l | Gemini gemini-2.0-flash: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.0-fla"
+  },
+  {
     "id": "2027-01-03-slot1",
     "date": "2027-01-03",
     "slot": 1,
