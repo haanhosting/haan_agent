@@ -669,5 +669,16 @@
     "headline": "A free tier will drop your database.",
     "pillar": "offers",
     "captionHash": "582825441"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 5,
+    "template": "T11-carousel",
+    "palette": "navy-sky",
+    "decoration": "diagonal-stripes",
+    "layoutVariant": 2,
+    "headline": "Running heavy SEO crawlers on shared hosting",
+    "pillar": "educational",
+    "captionHash": "4269002707"
   }
 ]
